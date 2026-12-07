@@ -436,8 +436,7 @@ def build():
         sitemap_urls += [
             (p["url"], p["date"] if len(p["date"]) == 10 else build_day),
             (f"{p['url']}paper.pdf", build_day),
-            (f"{p['url']}index.md", build_day),
-        ]
+        ]  # index.md is a duplicate of the page: linked for LLMs, not in the sitemap
 
     # CV: simple page + preserve URL
     cv = data.get("cv")
@@ -476,20 +475,37 @@ def build():
     (OUT / ".nojekyll").write_text("")  # serve artifact as-is, no Jekyll processing
 
     # robots.txt / sitemap.xml / llms.txt / llms-full.txt
-    write_robots(OUT)
+    legacy = [p["legacy_pdf"] for p in papers if p.get("legacy_pdf")]
+    if cv and cv.get("legacy_pdf"):
+        legacy.append(cv["legacy_pdf"])
+    write_robots(OUT, legacy)
     write_sitemap(OUT, sitemap_urls)
     write_llms(OUT, site, papers)
 
     print(f"Built {len(papers)} papers -> {OUT}")
 
 
-def write_robots(out: Path):
+def write_robots(out: Path, legacy_pdfs: list[str]):
+    """Keep search engines off files that duplicate a canonical URL.
+
+    GitHub Pages can't send a Link: rel=canonical header, and PDFs / markdown
+    have no <head>, so duplicates can only be steered with robots.txt (else
+    Search Console reports "Duplicate without user-selected canonical"):
+      - legacy root PDFs (/CMPS.pdf) duplicate /papers/<slug>/paper.pdf; they
+        stay served so old links work, but no crawler needs them;
+      - /papers/<slug>/index.md duplicates the HTML page; search engines skip
+        it, AI crawlers (their own groups below, or *) still read it.
+    """
+    no_legacy = [f"Disallow: /{f}$" for f in legacy_pdfs]
+    search_bots = ["Googlebot", "Bingbot", "Applebot", "DuckDuckBot"]
     ai_bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-Web",
                "anthropic-ai", "PerplexityBot", "Perplexity-User", "Google-Extended",
                "Applebot-Extended", "Bytespider", "CCBot"]
-    lines = ["User-agent: *", "Allow: /", ""]
+    lines = ["User-agent: *", "Allow: /", *no_legacy, ""]
+    lines += [f"User-agent: {b}" for b in search_bots]
+    lines += ["Allow: /", *no_legacy, "Disallow: /papers/*/index.md$", ""]
     for bot in ai_bots:
-        lines += [f"User-agent: {bot}", "Allow: /", ""]
+        lines += [f"User-agent: {bot}", "Allow: /", *no_legacy, ""]
     lines.append(f"Sitemap: {SITE_URL}/sitemap.xml")
     (out / "robots.txt").write_text("\n".join(lines) + "\n")
 

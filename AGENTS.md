@@ -134,6 +134,11 @@ Verify live: `curl -s -o /dev/null -w "%{http_code}\n" https://jamesparon.github
 - **Custom column types** (`\newcolumntype{Y}{...}` used in `tabular`) make
   pandoc drop the table and leave its `\ref` unnumbered ("Table presents…");
   `_normalize_tables` maps them to `c`.
+- **Duplicate URLs are steered with robots.txt**, since GitHub Pages can't send
+  canonical headers: legacy root PDFs are disallowed for all crawlers (still
+  served for old links), and `index.md` is disallowed for search engines and
+  kept out of the sitemap (AI crawlers still read it). This answers Search
+  Console's "Duplicate without user-selected canonical". See `write_robots`.
 - **Figure images are not published** (only captions); the PDF is authoritative.
 - **`sources/` is deleted after each update.** You can only regenerate a paper's
   content by re-uploading its sources. To fix a small committed-content artifact
