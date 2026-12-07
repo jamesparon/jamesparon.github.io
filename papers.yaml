@@ -29,14 +29,14 @@ papers:
   title: 'The Wealth of Stagnation: Falling Growth, Rising Valuations'
   authors:
   - James D. Paron
-  date: '2026-01-19'
-  date_display: January 19, 2026
+  date: '2026-12-06'
+  date_display: December 6, 2026
   keywords: []
   jel: []
   pdf: pdfs/WealthofStagnation.pdf
   legacy_pdf: WealthofStagnation.pdf
-  tex_dir: _work/wealth-of-stagnation/Decomposition/Paper
-  tex_main: decomp_v04.tex
+  tex_dir: wealth_of_stagnation/paper
+  tex_main: WealthofStagnation.tex
   status: working
 - slug: who-gains-interest-rates
   title: Who Gains When Interest Rates Fall?

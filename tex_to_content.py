@@ -28,6 +28,9 @@ ROOT = Path(__file__).parent.resolve()
 SOURCES = ROOT / "sources"
 CONTENT = ROOT / "content"
 MIN_OVERLAP = 0.55  # fraction of PDF vocabulary that must appear in the tex text
+PANDOC_TIMEOUT = 900  # seconds; a runaway macro expansion fails loudly instead of hanging
+# Paper-defined macros whose one argument is a file to \input (table sizers etc.).
+INPUT_WRAPPERS = ("fullwidthtable",)
 
 
 def flatten(path: Path, root: Path, seen: set[Path] | None = None) -> str:
@@ -49,12 +52,15 @@ def flatten(path: Path, root: Path, seen: set[Path] | None = None) -> str:
                     return "\n" + flatten(cand, root, seen) + "\n"
         return ""  # missing include -> drop
 
-    # only act on non-commented lines
+    # only act on non-commented lines. INPUT_WRAPPERS are paper macros that
+    # wrap \input (e.g. \fullwidthtable{file}); inlining their file directly
+    # keeps pandoc from expanding the macro body, which can recurse forever.
     out = []
+    pat = r"\\(?:" + "|".join(("input", "include", *INPUT_WRAPPERS)) + r")\{([^}]+)\}"
     for line in text.splitlines():
         if re.match(r"\s*%", line):
             continue
-        out.append(re.sub(r"\\(?:input|include)\{([^}]+)\}", repl, line))
+        out.append(re.sub(pat, repl, line))
     return "\n".join(out)
 
 
@@ -126,13 +132,52 @@ def fix_tex(t: str) -> str:
     t = _unwrap_n(t, "adjustbox", 1)
     for cmd in ("centerline", "mbox", "hbox"):               # wrappers around block envs
         t = _unwrap(t, cmd)
+    # Figure layout macros (wealth-of-stagnation): images aren't published, so
+    # \panelgraphic{graphic}{headings} keeps just its panel headings, each
+    # \panelheading{pos}{T} becomes bold T, and \exhibitnote{X} a "Notes:" line.
+    t = _replace_macro(t, "panelgraphic", 2, lambda a: a[1])
+    t = _replace_macro(t, "panelheading", 2, lambda a: r"\textbf{" + a[1] + "} ")
+    t = _replace_macro(t, "exhibitnote", 1, lambda a: "\n\n\\emph{Notes:} " + a[0] + "\n\n")
     return t
+
+
+def _replace_macro(t: str, cmd: str, nargs: int, fn) -> str:
+    """Replace each use \\cmd{a1}...{an} with fn([a1..an]) (brace-matched args).
+
+    Only exact uses followed by `nargs` brace groups are touched, so the
+    macro's own \\newcommand{\\cmd} and longer names (\\cmdbox) are left alone.
+    """
+    head = re.compile(r"\\" + cmd + r"(?![A-Za-z])")
+    out, i = [], 0
+    while m := head.search(t, i):
+        k, args = m.end(), []
+        while len(args) < nargs:
+            while k < len(t) and t[k] in " \t\n":
+                k += 1
+            if k >= len(t) or t[k] != "{":
+                break
+            depth, start = 1, k + 1
+            k += 1
+            while k < len(t) and depth:
+                depth += (t[k] == "{") - (t[k] == "}")
+                k += 1
+            args.append(t[start:k - 1])
+        if len(args) < nargs:                  # not a use (e.g. \newcommand{\cmd})
+            out.append(t[i:m.end()])
+            i = m.end()
+            continue
+        out.append(t[i:m.start()])
+        out.append(fn(args))
+        i = k
+    out.append(t[i:])
+    return "".join(out)
 
 
 def pandoc(main: str, cwd: Path, to: str, extra: list[str]) -> str:
     src = fix_tex(flatten(cwd / main, cwd))
     cmd = ["pandoc", "-f", "latex", "-t", to, "--wrap=none", *extra]
-    r = subprocess.run(cmd, cwd=cwd, input=src, capture_output=True, text=True)
+    r = subprocess.run(cmd, cwd=cwd, input=src, capture_output=True, text=True,
+                       timeout=PANDOC_TIMEOUT)
     if r.returncode != 0:
         raise RuntimeError(f"pandoc failed ({to}):\n{r.stderr[:1200]}")
     return r.stdout

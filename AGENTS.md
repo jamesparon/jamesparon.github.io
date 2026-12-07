@@ -121,6 +121,12 @@ Verify live: `curl -s -o /dev/null -w "%{http_code}\n" https://jamesparon.github
   the PDF (`gen_supplement_bib.py`), or add MathJax macros in `templates/paper.html`.
 - **`tabularx`/`tabu`/`\resizebox` tables** are normalized in `fix_tex`
   (`_normalize_tables`, `_unwrap_n`). New table wrappers → extend those.
+- **Custom layout macros can hang pandoc.** A paper macro that wraps `\input`
+  with TeX arithmetic (e.g. wealth-of-stagnation's recursive `\fullwidthtable`)
+  makes pandoc expand forever and eat memory. List such macros in
+  `INPUT_WRAPPERS` (inlined like `\input`); rewrite other figure-layout macros
+  in `fix_tex` with `_replace_macro`. `pandoc()` times out after
+  `PANDOC_TIMEOUT` seconds instead of hanging.
 - **Figure images are not published** (only captions); the PDF is authoritative.
 - **`sources/` is deleted after each update.** You can only regenerate a paper's
   content by re-uploading its sources. To fix a small committed-content artifact
