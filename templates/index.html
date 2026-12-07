@@ -36,7 +36,8 @@
     {% if p.abstract %}<p class="abstract-snippet">{{ p.abstract_short }}</p>{% endif %}
     <p class="links">
       <a href="{{ p.url }}">Details &amp; full text</a> ·
-      <a href="{{ p.url }}paper.pdf">PDF</a>
+      <a href="{{ p.url }}paper.pdf">PDF</a>{% for s in p.supplements %} ·
+      <a href="{{ s.url }}">{{ s.label }}</a>{% endfor %}
     </p>
   </li>
   {% endfor %}

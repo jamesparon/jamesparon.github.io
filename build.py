@@ -375,6 +375,12 @@ def build():
         p["abstract_short"] = (abstract[:297] + "…") if len(abstract) > 300 else abstract
         p["url"] = f"{SITE_URL}/papers/{p['slug']}/"
         p["authors_str"] = ", ".join(p["authors"])
+        # Supplementary PDFs (e.g. a codebook): linked only, no full text.
+        p["supplements"] = p.get("supplements") or []
+        for s in p["supplements"]:
+            if not (ROOT / s["pdf"]).exists():
+                raise SystemExit(f"Missing supplement for {p['slug']}: {s['pdf']}")
+            s["url"] = p["url"] + s["file"]
 
         html_frag = CONTENT / f"{p['slug']}.html"
         md_file = CONTENT / f"{p['slug']}.md"
@@ -401,6 +407,8 @@ def build():
         pdir.mkdir(parents=True, exist_ok=True)
         # PDF copied into the paper's own subdir (Google Scholar requires this)
         shutil.copy2(ROOT / p["pdf"], pdir / "paper.pdf")
+        for s in p["supplements"]:
+            shutil.copy2(ROOT / s["pdf"], pdir / s["file"])
         # Preserve the original root URL (e.g. /CLP.pdf) as a real PDF copy
         if p.get("legacy_pdf"):
             shutil.copy2(ROOT / p["pdf"], OUT / p["legacy_pdf"])
@@ -513,6 +521,8 @@ def write_llms(out: Path, site: dict, papers: list[dict]):
               f"- [ORCID]({site['orcid']})", "", "## PDFs", ""]
     for p in papers:
         lines.append(f"- [{p['title']} (PDF)]({p['url']}paper.pdf)")
+        for s in p["supplements"]:
+            lines.append(f"- [{s['label']} for {p['title']} (PDF)]({s['url']})")
     (out / "llms.txt").write_text("\n".join(lines) + "\n")
 
     # /llms-full.txt — everything in one file
@@ -524,6 +534,7 @@ def write_llms(out: Path, site: dict, papers: list[dict]):
         chunks += ["=" * 78, f"TITLE: {p['title']}",
                    f"AUTHORS: {p['authors_str']}", f"DATE: {p['date_display']}",
                    f"URL: {p['url']}", f"PDF: {p['url']}paper.pdf"]
+        chunks += [f"{s['label'].upper()} (PDF): {s['url']}" for s in p["supplements"]]
         if p["keywords"]:
             chunks.append(f"KEYWORDS: {', '.join(p['keywords'])}")
         if p["jel"]:

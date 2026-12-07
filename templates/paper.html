@@ -38,7 +38,8 @@ window.MathJax = {
 
   <p class="cta-row">
     <a class="btn" href="{{ paper.url }}paper.pdf">Read the PDF (definitive version)</a>
-    <a class="btn btn-secondary" href="{{ site.homepage }}">More at jamesparon.com</a>
+    {% for s in paper.supplements %}<a class="btn btn-secondary" href="{{ s.url }}">{{ s.label }} (PDF)</a>
+    {% endfor %}    <a class="btn btn-secondary" href="{{ site.homepage }}">More at jamesparon.com</a>
   </p>
 
   {% if paper.abstract %}

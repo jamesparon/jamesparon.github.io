@@ -116,6 +116,21 @@ def _normalize_tables(t: str) -> str:
     t = re.sub(r"\\begin\{tabu\}(?:\s*to\s*[^\{]*?)?\{([^}]*)\}",
                lambda m: r"\begin{tabular}{" + re.sub(r"X(\[[^\]]*\])?", "l", m.group(1)) + "}", t)
     t = t.replace(r"\end{tabu}", r"\end{tabular}")
+    # Custom column types (\newcolumntype{Y}{...}) make pandoc give up on the
+    # table, which also leaves its \label unnumbered; treat them as centered.
+    custom = "".join(sorted(set(re.findall(r"\\newcolumntype\{([A-Za-z])\}", t))))
+    if custom:
+        letter = re.compile(r"(?<![\\A-Za-z])[" + custom + r"](?![A-Za-z])")
+        out, i, tag = [], 0, r"\begin{tabular}{"
+        while (j := t.find(tag, i)) >= 0:
+            k, depth = j + len(tag), 1
+            while k < len(t) and depth:
+                depth += (t[k] == "{") - (t[k] == "}")
+                k += 1
+            out.append(t[i:j + len(tag)] + letter.sub("c", t[j + len(tag):k - 1]) + "}")
+            i = k
+        out.append(t[i:])
+        t = "".join(out)
     return t
 
 
@@ -124,6 +139,9 @@ def fix_tex(t: str) -> str:
     t = re.sub(r"\\cite[a-zA-Z]*<[^>]*>", r"\\cite", t)      # \cite<see>{k} -> \cite{k}
     # apacite textual citations pandoc drops -> natbib \citet (author (year))
     t = re.sub(r"\\(shortciteA|citeA|citeN)\b", r"\\citet", t)
+    # pandoc can't resolve label keys with spaces (\label{tab:duration averages})
+    t = re.sub(r"\\(label|ref|eqref|autoref|cref|Cref)\{([^}]*\s[^}]*)\}",
+               lambda m: "\\" + m.group(1) + "{" + re.sub(r"\s+", "_", m.group(2).strip()) + "}", t)
     t = re.sub(r"\\cmidrule(\([^)]*\))?\s*\{[^}]*\}", "", t)  # partial rules leak as cells
     t = re.sub(r"\\cline\{[^}]*\}", "", t)
     t = _normalize_tables(t)

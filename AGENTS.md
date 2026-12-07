@@ -66,6 +66,10 @@ preserved), and the **`.bib`**. See `sources/README.md`.
    - `tex_dir`: the folder under `sources/` that **contains** the main tex
      (e.g. `sources/<slug>` or `sources/<slug>/paper`).
    - `tex_main`: the main tex filename, relative to `tex_dir`.
+   - `supplements` (optional): extra PDFs linked from the paper (e.g. a
+     codebook), each `{label, pdf: pdfs/<file>.pdf, file: <name>.pdf}`. Served
+     at `papers/<slug>/<file>` with a button on the paper page and a link on the
+     home page; no full text is extracted.
    - Home-page order = papers.yaml order; working papers list first, then a
      Publications section (papers with `status: forthcoming`).
 4. **Convert:** `./.venv/bin/python tex_to_content.py <slug>`
@@ -127,6 +131,9 @@ Verify live: `curl -s -o /dev/null -w "%{http_code}\n" https://jamesparon.github
   `INPUT_WRAPPERS` (inlined like `\input`); rewrite other figure-layout macros
   in `fix_tex` with `_replace_macro`. `pandoc()` times out after
   `PANDOC_TIMEOUT` seconds instead of hanging.
+- **Custom column types** (`\newcolumntype{Y}{...}` used in `tabular`) make
+  pandoc drop the table and leave its `\ref` unnumbered ("Table presents…");
+  `_normalize_tables` maps them to `c`.
 - **Figure images are not published** (only captions); the PDF is authoritative.
 - **`sources/` is deleted after each update.** You can only regenerate a paper's
   content by re-uploading its sources. To fix a small committed-content artifact

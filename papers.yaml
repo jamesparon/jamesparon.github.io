@@ -45,8 +45,8 @@ papers:
   - Max Miller
   - James D. Paron
   - Natasha Sarin
-  date: '2026-03-20'
-  date_display: March 20, 2026
+  date: '2026-11-16'
+  date_display: November 16, 2026
   keywords:
   - Interest rates
   - Portfolio choices
@@ -59,9 +59,13 @@ papers:
   - H55
   pdf: pdfs/CMPS.pdf
   legacy_pdf: CMPS.pdf
-  tex_dir: _work/who-gains-interest-rates/CMPS/aer_revision/text
-  tex_main: CMPS_AER.tex
+  tex_dir: who-gains-interest-rates/paper
+  tex_main: CMPS_ECMA.tex
   status: working
+  supplements:
+  - label: Supplementary Codebook
+    pdf: pdfs/CMPS_Codebook.pdf
+    file: codebook.pdf
 - slug: treasury-ai
   title: U.S. Treasury Investors Are Long in AI
   authors:
