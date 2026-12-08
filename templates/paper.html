@@ -14,7 +14,7 @@ window.MathJax = {
       calr: "\\mathcal{r}", calS: "\\mathcal{S}", calT: "\\mathcal{T}",
       Phat: "\\hat{P}", Nhat: "\\hat{N}", Pti: "\\tilde{P}",
       lam: "\\lambda", cond: "\\mid", Prob: "\\mathbb{P}", Exp: "\\mathbb{E}",
-      textsc: ["\\text{#1}", 1],  // no small caps in MathJax math: upright text
+      textsc: ["\\text{ #1}", 1],  // no small caps in MathJax math: upright text. Keep the space: brace+hash opens a Jinja comment
       norm: ["\\left\\lVert #1 \\right\\rVert", 1],
       abs: ["\\left\\lvert #1 \\right\\rvert", 1],
       myvectorii: ["\\begin{pmatrix}#1\\\\#2\\end{pmatrix}", 2],
