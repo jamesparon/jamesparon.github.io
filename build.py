@@ -21,6 +21,7 @@ import html
 import json
 import re
 import shutil
+import subprocess
 from collections import Counter
 from datetime import date, datetime
 from pathlib import Path
@@ -33,6 +34,22 @@ ROOT = Path(__file__).parent.resolve()
 SITE_URL = "https://jamesparon.github.io"
 OUT = ROOT / "site"
 CONTENT = ROOT / "content"  # committed LaTeX-derived text (see tex_to_content.py)
+
+
+def git_day(*paths) -> str | None:
+    """Day (YYYY-MM-DD) of the last commit touching any of `paths`, for the
+    sitemap's <lastmod>. None without git history (shallow clone, uncommitted
+    file, no git): the caller falls back to the build day."""
+    try:
+        if subprocess.run(["git", "rev-parse", "--is-shallow-repository"], cwd=ROOT,
+                          capture_output=True, text=True).stdout.strip() != "false":
+            return None
+        r = subprocess.run(["git", "log", "-1", "--format=%cs", "--", *map(str, paths)],
+                           cwd=ROOT, capture_output=True, text=True)
+    except OSError:
+        return None
+    return r.stdout.strip() or None
+
 
 env = Environment(
     loader=FileSystemLoader(str(ROOT / "templates")),
@@ -400,7 +417,10 @@ def build():
     paper_tpl = env.get_template("paper.html")
     md_tpl = env.get_template("paper.md.j2")
 
+    # <lastmod> = last commit of the files behind each URL, so a deploy that
+    # changes nothing doesn't claim every PDF changed today.
     sitemap_urls: list[tuple[str, str]] = [(f"{SITE_URL}/", build_day)]
+    page_days = [git_day("papers.yaml") or build_day]
 
     for p in papers:
         pdir = OUT / "papers" / p["slug"]
@@ -433,9 +453,13 @@ def build():
             site=site, site_url=SITE_URL, paper=p,
             keywords_str=", ".join(p["keywords"]), jel_str=", ".join(p["jel"]),
         ))
+        pdf_day = git_day(p["pdf"]) or build_day
+        page_day = max(pdf_day, git_day(f"content/{p['slug']}.md",
+                                        f"content/{p['slug']}.html") or build_day)
+        page_days.append(page_day)
         sitemap_urls += [
-            (p["url"], p["date"] if len(p["date"]) == 10 else build_day),
-            (f"{p['url']}paper.pdf", build_day),
+            (p["url"], page_day),
+            (f"{p['url']}paper.pdf", pdf_day),
         ]  # index.md is a duplicate of the page: linked for LLMs, not in the sitemap
 
     # CV: simple page + preserve URL
@@ -451,7 +475,7 @@ def build():
             page_description=f"Curriculum vitae of {site['author_name']}, {site['affiliation']}.",
             canonical=f"{SITE_URL}/cv/",
         ))
-        sitemap_urls.append((f"{SITE_URL}/cv/", build_day))
+        sitemap_urls.append((f"{SITE_URL}/cv/", git_day(cv["pdf"]) or build_day))
 
     # Landing page
     person_jsonld = safe_jsonld({"@context": "https://schema.org", **person_node(site)})
@@ -479,6 +503,7 @@ def build():
     if cv and cv.get("legacy_pdf"):
         legacy.append(cv["legacy_pdf"])
     write_robots(OUT, legacy)
+    sitemap_urls[0] = (f"{SITE_URL}/", max(page_days))   # home lists every paper
     write_sitemap(OUT, sitemap_urls)
     write_llms(OUT, site, papers)
 
