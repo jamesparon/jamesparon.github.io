@@ -423,9 +423,9 @@ To fit the model to (Bordalo et al. 2021), we estimate $\sigma$ by minimizing th
 
 In this experiment, subjects read a description of a woman named Linda and a man named Bill. About Linda, they read: "Linda is 31 years old, single, outspoken, and very bright. She majored in philosophy. As a student, she was deeply concerned with issues of discrimination and social justice, and also participated in anti-nuclear demonstrations." About Bill, they read: "Bill is 34 years old. He is intelligent, but unimaginative, compulsive, and generally lifeless. In school, he was strong in mathematics but weak in social studies and humanities." Subjects were then asked to rank, in order of likelihood, the possibilities given in Table 2. Over 80% of subjects rank the conjunction above one of its constituents: T&F above T for Linda and A&J above J for Bill.
 
-In the previous section, the possible targets were mutually exclusive: for example, a number could be either blue or orange, but not both. We now relax that assumption and show how the model explains the conjunction fallacy. We first give an example and then the general result. Consider subjects asked to rank the probability that Bill is an accountant (A), a jazz player (J), or both (A $\cap$ J) (see Table 2). While Bill as presented in the (Tversky and Kahneman 1983) experiment may be a composite representation, we simplify notation by representing Bill as a single feature, $f_{\textsc{ Bill}}$. Assume Bill is seen in a context that makes it clear that he is an accountant. Subjects see jazz players, and they also see accountants who are not Bill. With $M_0$ equal to the zero matrix, these memories fill three rows of $M$: $$
+In the previous section, the possible targets were mutually exclusive: for example, a number could be either blue or orange, but not both. We now relax that assumption and show how the model explains the conjunction fallacy. We first give an example and then the general result. Consider subjects asked to rank the probability that Bill is an accountant ([A]), a jazz player ([J]), or both ([A] $\cap$ [J]) (see Table 2). While Bill as presented in the (Tversky and Kahneman 1983) experiment may be a composite representation, we simplify notation by representing Bill as a single feature, $f_{\textsc{ Bill}}$. Assume Bill is seen in a context that makes it clear that he is an accountant. Subjects see jazz players, and they also see accountants who are not Bill. With $M_0$ equal to the zero matrix, these memories fill three rows of $M$: $$
 M = \begin{array}{rcccc}
- & \text{\sc Bill} & \text{\sc Accountant (A)} & \text{\sc Jazz player (J)} & \cdots \\
+ & \textsc{Bill} & \textsc{Accountant (A)} & \textsc{Jazz player (J)} & \cdots \\
 \hline 
 \text{Bill as accountant} & 1 & 1 & 0 & \cdots \\
 \text{an accountant} & 0 & 1 & 0 & \cdots \\
@@ -643,7 +643,7 @@ We now turn to our model. The question conditions on the list: the chosen word i
 
 The agent views each word in its own context. A word has the feature 'List' and the feature of its category: 'Animal' for an animal, 'Name' and 'Man's name' or 'Woman's name' for a name, and 'Word' for every other word. To see how the model treats the two lists, consider four words: two animals, 'cat' and 'dog,' and two other words. In the names treatment the other words are 'Ann' and 'Bob.' In the heterogeneous treatment they are 'sled' and 'pure,' whose category is 'Word.' Before the experiment, the agent has met 'Word' once, in a context of its own. This context fills the first row of $M$, and the words of the list fill the rows below it. In the names treatment, $$
 M = \begin{array}{rccccc}
- & \text{\sc List} & \text{\sc Animal} & \text{\sc Name} & \text{\sc Word} & \cdots \\
+ & \textsc{List} & \textsc{Animal} & \textsc{Name} & \textsc{Word} & \cdots \\
 \hline 
 \text{before: `Word'} & 0 & 0 & 0 & 1 & \cdots \\
 \text{`cat'} & 1 & 1 & 0 & 0 & \cdots \\
@@ -667,7 +667,7 @@ $$ The row from before the experiment represents nonzero entries in $M_0$. It ha
 
 In the heterogeneous treatment, $$
 M = \begin{array}{rcccc}
- & \text{\sc List} & \text{\sc Animal} & \text{\sc Word} & \cdots \\
+ & \textsc{List} & \textsc{Animal} & \textsc{Word} & \cdots \\
 \hline 
 \text{before: `Word'} & 0 & 0 & 1 & \cdots \\
 \text{`cat'} & 1 & 1 & 0 & \cdots \\

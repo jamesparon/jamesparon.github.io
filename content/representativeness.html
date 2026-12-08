@@ -423,9 +423,9 @@ M = \begin{array}{rccccc}
 </p>
 </div>
 <p>In this experiment, subjects read a description of a woman named Linda and a man named Bill. About Linda, they read: “Linda is 31 years old, single, outspoken, and very bright. She majored in philosophy. As a student, she was deeply concerned with issues of discrimination and social justice, and also participated in anti-nuclear demonstrations." About Bill, they read: “Bill is 34 years old. He is intelligent, but unimaginative, compulsive, and generally lifeless. In school, he was strong in mathematics but weak in social studies and humanities." Subjects were then asked to rank, in order of likelihood, the possibilities given in Table 2. Over 80% of subjects rank the conjunction above one of its constituents: T&amp;F above T for Linda and A&amp;J above J for Bill.</p>
-<p>In the previous section, the possible targets were mutually exclusive: for example, a number could be either blue or orange, but not both. We now relax that assumption and show how the model explains the conjunction fallacy. We first give an example and then the general result. Consider subjects asked to rank the probability that Bill is an accountant (<span>A</span>), a jazz player (<span>J</span>), or both (<span>A</span> <span class="math inline">\(\cap\)</span> <span>J</span>) (see Table 2). While Bill as presented in the <span class="citation" data-cites="TverKahn:83">(Tversky and Kahneman 1983)</span> experiment may be a composite representation, we simplify notation by representing Bill as a single feature, <span class="math inline">\(f_{\textsc{ Bill}}\)</span>. Assume Bill is seen in a context that makes it clear that he is an accountant. Subjects see jazz players, and they also see accountants who are not Bill. With <span class="math inline">\(M_0\)</span> equal to the zero matrix, these memories fill three rows of <span class="math inline">\(M\)</span>: <span class="math display">\[
+<p>In the previous section, the possible targets were mutually exclusive: for example, a number could be either blue or orange, but not both. We now relax that assumption and show how the model explains the conjunction fallacy. We first give an example and then the general result. Consider subjects asked to rank the probability that Bill is an accountant (<span class="smallcaps">A</span>), a jazz player (<span class="smallcaps">J</span>), or both (<span class="smallcaps">A</span> <span class="math inline">\(\cap\)</span> <span class="smallcaps">J</span>) (see Table 2). While Bill as presented in the <span class="citation" data-cites="TverKahn:83">(Tversky and Kahneman 1983)</span> experiment may be a composite representation, we simplify notation by representing Bill as a single feature, <span class="math inline">\(f_{\textsc{ Bill}}\)</span>. Assume Bill is seen in a context that makes it clear that he is an accountant. Subjects see jazz players, and they also see accountants who are not Bill. With <span class="math inline">\(M_0\)</span> equal to the zero matrix, these memories fill three rows of <span class="math inline">\(M\)</span>: <span class="math display">\[
 M = \begin{array}{rcccc}
- &amp; \text{\sc Bill} &amp; \text{\sc Accountant (A)} &amp; \text{\sc Jazz player (J)} &amp; \cdots \\
+ &amp; \textsc{Bill} &amp; \textsc{Accountant (A)} &amp; \textsc{Jazz player (J)} &amp; \cdots \\
 \hline 
 \text{Bill as accountant} &amp; 1 &amp; 1 &amp; 0 &amp; \cdots \\
 \text{an accountant} &amp; 0 &amp; 1 &amp; 0 &amp; \cdots \\
@@ -705,7 +705,7 @@ H_0:\quad
 <p>We now turn to our model. The question conditions on the list: the chosen word is one of the words that the subject just saw. The cue is ‘List,’ just as the cue is ‘Number’ in Section 4.2. The targets are ‘Animal’ and its alternative. The agent judges each target by its contextual similarity to the cue (see Model Summary). A target is a worse match when it retrieves contexts that the cue does not retrieve.</p>
 <p>The agent views each word in its own context. A word has the feature ‘List’ and the feature of its category: ‘Animal’ for an animal, ‘Name’ and ‘Man’s name’ or ‘Woman’s name’ for a name, and ‘Word’ for every other word. To see how the model treats the two lists, consider four words: two animals, ‘cat’ and ‘dog,’ and two other words. In the names treatment the other words are ‘Ann’ and ‘Bob.’ In the heterogeneous treatment they are ‘sled’ and ‘pure,’ whose category is ‘Word.’ Before the experiment, the agent has met ‘Word’ once, in a context of its own. This context fills the first row of <span class="math inline">\(M\)</span>, and the words of the list fill the rows below it. In the names treatment, <span class="math display">\[
 M = \begin{array}{rccccc}
- &amp; \text{\sc List} &amp; \text{\sc Animal} &amp; \text{\sc Name} &amp; \text{\sc Word} &amp; \cdots \\
+ &amp; \textsc{List} &amp; \textsc{Animal} &amp; \textsc{Name} &amp; \textsc{Word} &amp; \cdots \\
 \hline 
 \text{before: `Word&#39;} &amp; 0 &amp; 0 &amp; 0 &amp; 1 &amp; \cdots \\
 \text{`cat&#39;} &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; \cdots \\
@@ -728,7 +728,7 @@ M = \begin{array}{rccccc}
   \end{array}\]</span> The agent judges an animal and a name to be equally likely, as they are.</p>
 <p>In the heterogeneous treatment, <span class="math display">\[
 M = \begin{array}{rcccc}
- &amp; \text{\sc List} &amp; \text{\sc Animal} &amp; \text{\sc Word} &amp; \cdots \\
+ &amp; \textsc{List} &amp; \textsc{Animal} &amp; \textsc{Word} &amp; \cdots \\
 \hline 
 \text{before: `Word&#39;} &amp; 0 &amp; 0 &amp; 1 &amp; \cdots \\
 \text{`cat&#39;} &amp; 1 &amp; 1 &amp; 0 &amp; \cdots \\

@@ -162,6 +162,8 @@ def fix_tex(t: str) -> str:
     # layout lengths; a space between the arguments makes pandoc print "-2cm"
     t = re.sub(r"\\(addtolength|setlength)\s*\{[^{}]*\}\s*\{[^{}]*\}", "", t)
     t = re.sub(r"\\begin\{blockarray\}\{([^}]*)\}(.*?)\\end\{blockarray\}", _blockarray, t, flags=re.S)
+    # old-style small caps {\sc X} / \mbox{\sc X}: MathJax prints "\sc" raw
+    t = re.sub(r"(?:\\mbox|\\text)?\{\\sc\s+([^{}]*)\}", r"\\textsc{\1}", t)
     t = re.sub(r"\\cmidrule(\([^)]*\))?\s*\{[^}]*\}", "", t)  # partial rules leak as cells
     t = re.sub(r"\\cline\{[^}]*\}", "", t)
     t = _normalize_tables(t)
