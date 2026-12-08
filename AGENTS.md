@@ -50,7 +50,11 @@ brew install pandoc     # macOS; or: sudo apt-get install pandoc  (only tex_to_c
 
 For each paper, the user drops a folder `sources/<slug>/` containing the **final
 PDF**, the **main `.tex` + all its `\input` files** (unzipped, structure
-preserved), and the **`.bib`**. See `sources/README.md`.
+preserved), and the **`.bib`**. Optionally also the main tex's **`.aux`** from the
+build that made the PDF (plus the `.aux` of any `\externaldocument`, e.g. an online
+appendix): then equation/section/table references print with the PDF's numbers
+and displayed equations carry `\tag{n}`. Without it, pandoc leaves equation
+references blank ("Equation  shows"). See `sources/README.md`.
 
 ## Procedure: add or update a paper
 
@@ -134,6 +138,13 @@ Verify live: `curl -s -o /dev/null -w "%{http_code}\n" https://jamesparon.github
 - **Custom column types** (`\newcolumntype{Y}{...}` used in `tabular`) make
   pandoc drop the table and leave its `\ref` unnumbered ("Table presents…");
   `_normalize_tables` maps them to `c`.
+- **Path macros in `\input`** (`\newcommand{\alarpath}{../experiment/}` then
+  `\input{\alarpath tables/x.tex}`) are expanded by `flatten`; the files must be
+  uploaded at that relative path.
+- **Stale PDF builds.** A PDF compiled without the right shared `.bib` or without
+  an online appendix's `.aux` prints "(?)" and "??". Check the final PDF for these
+  (`pdftotext paper.pdf - | grep -c '??'`) and ask the user before publishing it.
+  Also check the shared `.bib` is the version the PDF was built with.
 - **Duplicate URLs are steered with robots.txt**, since GitHub Pages can't send
   canonical headers: legacy root PDFs are disallowed for all crawlers (still
   served for old links), and `index.md` is disallowed for search engines and

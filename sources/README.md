@@ -10,7 +10,9 @@ For each paper, make a subfolder named with the paper's **slug** and put inside:
 - the **final PDF** — the exact version you want published;
 - the **main manuscript `.tex`** and **every file it `\input`s** (sections,
   tables, figures' `.tex`) — unzipped, with the folder structure preserved;
-- the **`.bib`** file(s) the paper uses.
+- the **`.bib`** file(s) the paper uses;
+- optional: the main `.tex`'s **`.aux`** from the same build as the PDF (and an
+  online appendix's `.aux` if the paper cites into it), so equation numbers match.
 
 ```
 sources/

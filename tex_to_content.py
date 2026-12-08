@@ -19,6 +19,7 @@ from __future__ import annotations
 import re
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 import fitz  # PyMuPDF
@@ -33,23 +34,31 @@ PANDOC_TIMEOUT = 900  # seconds; a runaway macro expansion fails loudly instead 
 INPUT_WRAPPERS = ("fullwidthtable",)
 
 
-def flatten(path: Path, root: Path, seen: set[Path] | None = None) -> str:
+def flatten(path: Path, root: Path, seen: set[Path] | None = None,
+            paths: dict[str, str] | None = None) -> str:
     """Inline \\input/\\include recursively so we can feed one string to pandoc.
 
     Reads only; never writes to sources/. Missing includes (e.g. the shared
     jwstyle.tex that wasn't uploaded) are dropped so their macros stay raw.
+    Path macros (\\newcommand{\\alarpath}{../experiment/} used as
+    \\input{\\alarpath tables/x.tex}) are expanded in the file name.
     """
     seen = seen if seen is not None else set()
     text = path.read_text(errors="ignore")
+    live = "\n".join(l for l in text.splitlines() if not re.match(r"\s*%", l))
+    paths = dict(paths or {})
+    for d in re.finditer(r"\\(?:newcommand\*?\{\\([A-Za-z]+)\}|def\\([A-Za-z]+))\{([^{}\\%]*)\}", live):
+        paths[d.group(1) or d.group(2)] = d.group(3)
 
     def repl(m: re.Match) -> str:
-        name = m.group(1).strip()
+        name = re.sub(r"\\([A-Za-z]+) ?", lambda k: paths.get(k.group(1), k.group(0)),
+                      m.group(1).strip())
         for base in (root, path.parent):
             for cand in (base / name, (base / name).with_suffix(".tex"),
                          Path(f"{base / name}.tex")):
                 if cand.exists() and cand not in seen:
                     seen.add(cand)
-                    return "\n" + flatten(cand, root, seen) + "\n"
+                    return "\n" + flatten(cand, root, seen, paths) + "\n"
         return ""  # missing include -> drop
 
     # only act on non-commented lines. INPUT_WRAPPERS are paper macros that
@@ -142,6 +151,8 @@ def fix_tex(t: str) -> str:
     # pandoc can't resolve label keys with spaces (\label{tab:duration averages})
     t = re.sub(r"\\(label|ref|eqref|autoref|cref|Cref)\{([^}]*\s[^}]*)\}",
                lambda m: "\\" + m.group(1) + "{" + re.sub(r"\s+", "_", m.group(2).strip()) + "}", t)
+    # layout lengths; a space between the arguments makes pandoc print "-2cm"
+    t = re.sub(r"\\(addtolength|setlength)\s*\{[^{}]*\}\s*\{[^{}]*\}", "", t)
     t = re.sub(r"\\cmidrule(\([^)]*\))?\s*\{[^}]*\}", "", t)  # partial rules leak as cells
     t = re.sub(r"\\cline\{[^}]*\}", "", t)
     t = _normalize_tables(t)
@@ -191,8 +202,51 @@ def _replace_macro(t: str, cmd: str, nargs: int, fn) -> str:
     return "".join(out)
 
 
+def aux_labels(main: Path) -> dict[str, str]:
+    """Label -> number as printed in the PDF, from the .aux files of its build.
+
+    Optional: upload <main>.aux (and the .aux of each \\externaldocument, e.g.
+    an online appendix) beside the main .tex. Pandoc doesn't number equations,
+    so without it "Equation~\\ref{eq:x}" comes out as "Equation ".
+    """
+    tex = main.read_text(errors="ignore")
+    docs = [(m.group(1) or "", m.group(2)) for m in re.finditer(
+        r"(?m)^[^%\n]*?\\externaldocument(?:\[([^\]]*)\])?(?:\[[^\]]*\])?\{([^}]+)\}", tex)]
+    labels = {}
+    for prefix, name in [*docs, ("", main.stem)]:   # the paper's own labels win
+        aux = main.parent / f"{name}.aux"
+        if aux.exists():
+            for m in re.finditer(r"\\newlabel\{([^}]+)\}\{\{([^{}]*)\}", aux.read_text(errors="ignore")):
+                labels[prefix + m.group(1)] = m.group(2)
+    return labels
+
+
+def resolve_refs(t: str, labels: dict[str, str]) -> str:
+    """\\ref{x} -> 34, \\eqref{x} -> (34) for labels the .aux knows, and \\tag
+    each labeled display with its number so the reader can see which is (34)."""
+    def tag(m: re.Match) -> str:
+        env, body = m.group(1), m.group(2)
+        if env == "equation":   # tag the whole display (its label may sit in a split)
+            ks = [k for k in re.findall(r"\\label\{([^}]+)\}", body) if k in labels]
+            if ks and not re.search(r"\\(tag|nonumber|notag)\b", body):
+                body = body.rstrip() + f"\\tag{{{labels[ks[0]]}}}\n"
+        else:                   # multi-row displays: tag each labeled row
+            body = re.sub(r"\\label\{([^}]+)\}", lambda k: k.group(0) + (
+                f"\\tag{{{labels[k.group(1)]}}}" if k.group(1) in labels else ""), body)
+        return f"\\begin{{{env}}}{body}\\end{{{env}}}"
+    if labels:
+        t = re.sub(r"\\begin\{(equation|align|eqnarray|gather)\}(.*?)\\end\{\1\}", tag, t, flags=re.S)
+
+    def sub(m: re.Match) -> str:
+        num = labels.get(m.group(2))
+        if num is None:
+            return m.group(0)
+        return f"({num})" if m.group(1) == "eqref" else num
+    return re.sub(r"\\(ref|eqref)\*?\{([^}]+)\}", sub, t)
+
+
 def pandoc(main: str, cwd: Path, to: str, extra: list[str]) -> str:
-    src = fix_tex(flatten(cwd / main, cwd))
+    src = fix_tex(resolve_refs(flatten(cwd / main, cwd), aux_labels(cwd / main)))
     cmd = ["pandoc", "-f", "latex", "-t", to, "--wrap=none", *extra]
     r = subprocess.run(cmd, cwd=cwd, input=src, capture_output=True, text=True,
                        timeout=PANDOC_TIMEOUT)
@@ -247,6 +301,7 @@ def clean_md(md: str) -> str:
     """Strip pandoc cross-ref cruft and non-content bits, keep text + TeX math."""
     # Dangling refs to unnumbered targets: "([\[eq:x\]](#eq:x))" -> drop (+ wrapping parens)
     md = re.sub(r"\(?\[\\?\[[^\]]*\\?\]\]\(#[^)]*\)\)?", "", md)
+    md = re.sub(r"\[\]\{#[^}]*\}", "", md)                      # anchor of a \label in text
     md = re.sub(r"\[([^\]]+)\]\(#[^)]*\)\{[^}]*\}", r"\1", md)   # [2](#sec){...} -> 2
     md = re.sub(r"\[([^\]]+)\]\(#[^)]*\)", r"\1", md)            # [2](#sec) -> 2
     md = re.sub(r"\{#[^}]*\}", "", md)                          # {#sec:foo}
@@ -283,6 +338,21 @@ def pdf_text(pdf: Path) -> str:
         doc.close()
 
 
+def _normalize_bib(src: Path, dst: Path) -> Path:
+    """Copy of a .bib with "A And B" in author/editor fields made "A and B".
+
+    BibTeX splits names on "and" in any case; pandoc only on lowercase, so
+    "Bordalo, Pedro And Gennaioli, Nicola" would cite as "Bordalo 2018".
+    """
+    text = src.read_text(errors="ignore")
+    fixed = re.sub(r"(?im)^(\s*(?:author|editor)\s*=\s*)(.*)$",
+                   lambda m: m.group(1) + re.sub(r"\s+AND\s+|\s+And\s+", " and ", m.group(2)), text)
+    if fixed == text:
+        return src
+    dst.write_text(fixed)
+    return dst
+
+
 def convert(paper: dict) -> dict:
     slug = paper["slug"]
     texdir = SOURCES / paper["tex_dir"]
@@ -296,24 +366,27 @@ def convert(paper: dict) -> dict:
                 bibs.append(b)
         d = d.parent
     # Supplementary bib for citations missing from the uploaded .bib, built from
-    # the PDF by gen_supplement_bib.py (committed, hand-editable).
+    # the PDF by gen_supplement_bib.py (committed, hand-editable). Listed first:
+    # on a duplicate key pandoc keeps the later entry, so the uploaded .bib wins.
     supp = ROOT / "bib_supplements" / f"{slug}.bib"
     if supp.exists():
-        bibs.append(supp)
-    cite = ["--citeproc"] if bibs else []
-    for b in bibs:
-        cite += ["--bibliography", str(b)]
+        bibs.insert(0, supp)
 
-    md = clean_md(pandoc(main, texdir, "markdown", cite))
-    html = clean_html(pandoc(main, texdir, "html5",
-                             ["--mathjax", "--shift-heading-level-by=1", *cite]))
+    with tempfile.TemporaryDirectory() as tmp:
+        cite = ["--citeproc"] if bibs else []
+        for i, b in enumerate(bibs):
+            cite += ["--bibliography", str(_normalize_bib(b, Path(tmp) / f"{i}_{b.name}"))]
+        md = clean_md(pandoc(main, texdir, "markdown", cite))
+        html = clean_html(pandoc(main, texdir, "html5",
+                                 ["--mathjax", "--shift-heading-level-by=1", *cite]))
 
     # Verify against the final PDF.
     pw = words(pdf_text(ROOT / paper["pdf"]))
     mw = words(md)
     overlap = len(pw & mw) / max(1, len(pw))
 
-    raw_cites = len(re.findall(r"\[@[A-Za-z]", md))
+    # [@key] (no citeproc) or **key?** (citeproc: key missing from every .bib)
+    raw_cites = len(re.findall(r"\[@[A-Za-z]|\*\*[A-Za-z][A-Za-z0-9:_-]+\?\*\*", md))
     CONTENT.mkdir(exist_ok=True)
     (CONTENT / f"{slug}.md").write_text(md)
     (CONTENT / f"{slug}.html").write_text(html)

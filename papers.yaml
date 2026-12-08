@@ -96,24 +96,32 @@ papers:
   title: Associative Learning and Representativeness
   authors:
   - Michael Jacob Kahana
+  - Chisom Onyishi
   - James D. Paron
   - Jessica A. Wachter
-  date: '2025-12-06'
-  date_display: December 6, 2025
+  date: '2026-12-06'
+  date_display: December 6, 2026
   keywords:
   - interference
   - base-rate neglect
   - context
   - diagnostic expectations
-  - recognition
+  - recognition memory
   jel:
-  - E03
-  - G02
+  - D83
+  - D84
+  - D91
+  - G12
+  - G41
   pdf: pdfs/Representativeness.pdf
   legacy_pdf: Representativeness.pdf
   tex_dir: representativeness/draft
-  tex_main: repv14.tex
+  tex_main: repv16.tex
   status: working
+  supplements:
+  - label: Online Appendix
+    pdf: pdfs/Representativeness_OnlineAppendix.pdf
+    file: online-appendix.pdf
 - slug: heterogeneous-agent-asset-pricing
   title: 'Heterogeneous-Agent Asset Pricing: Timing and Pricing Idiosyncratic Risks'
   authors:
