@@ -118,16 +118,16 @@ $$ If the inner product exceeds the threshold, the cue and target are recognized
 f_{\mathcal{j}}$.*
 
 To understand how this model accounts for the representativeness heuristic, consider the following simplified version of Experiment 2. There is a list of three elements: a blue number 5, an orange number 3, and a blue word 'CAT.' Each becomes embedded in its own context, as a vector of zeros and ones over the features 'Number,' 'Word,' 'Blue,' and 'Orange.' Because the contexts are orthogonal, we take them to be coordinate directions of the context space, so that each memory fills a row of $M$. We abstract away from pre-experimental associations by setting all elements of $M_0$ to zero.[^8] Then, suppressing subscripts, $$
-M = \begin{blockarray}{rccccc}
+M = \begin{array}{rccccc}
  & \textsc{ Number}& \textsc{ Word}& \textsc{ Blue}& \textsc{ Orange}& \cdots \\
-\begin{block}{r[ccccc]}
- blue `5' & 1 & 0 & 1 & 0 & \cdots \\
- orange `3' & 1 & 0 & 0 & 1 & \cdots \\
- blue `CAT' & 0 & 1 & 1 & 0 & \cdots \\
- (no experience yet) & 0 & 0 & 0 & 0 & \cdots \\
+\hline 
+\text{blue `5'} & 1 & 0 & 1 & 0 & \cdots \\
+\text{orange `3'} & 1 & 0 & 0 & 1 & \cdots \\
+\text{blue `CAT'} & 0 & 1 & 1 & 0 & \cdots \\
+\text{(no experience yet)} & 0 & 0 & 0 & 0 & \cdots \\
  & \vdots & \vdots & \vdots & \vdots & \ddots \\
-\end{block}
-\end{blockarray}
+
+\end{array}
 \tag{11}
 $$ The cue is the feature 'Number,' which retrieves context $$
 \boldsymbol{x}_{\textsc{ Number}}\equiv \frac{Mf_{\textsc{ Number}}}{||Mf_{\textsc{ Number}}||} \propto \myvectoriii{1}{1}{0} \propto
@@ -144,16 +144,16 @@ $$ Note how $$\begin{array}{ccc}
  1/\sqrt{2} & & 1/2
  \end{array}$$ Because the context of 'Number' more closely resembles that of 'Orange,' the subject reports 'Orange' as the more likely color. The presence of the blue words, in effect, drives out the memory of the blue numbers. In each case, the inner product is the number of contexts that the two features share, divided by the square root of the product of the numbers that each retrieves.
 
-Before stating general properties of the model, we develop intuition with two additional examples. First, we consider a list that adds one more blue number. The new memory fills the fourth row of $M$, with a one in the places of 'Number' and 'Blue,' and nothing else in $M$ changes: $$M = \begin{blockarray}{rccccc}
+Before stating general properties of the model, we develop intuition with two additional examples. First, we consider a list that adds one more blue number. The new memory fills the fourth row of $M$, with a one in the places of 'Number' and 'Blue,' and nothing else in $M$ changes: $$M = \begin{array}{rccccc}
  & \textsc{ Number}& \textsc{ Word}& \textsc{ Blue}& \textsc{ Orange}& \cdots \\
-\begin{block}{r[ccccc]}
- blue `5' & 1 & 0 & 1 & 0 & \cdots \\
- orange `3' & 1 & 0 & 0 & 1 & \cdots \\
- blue `CAT' & 0 & 1 & 1 & 0 & \cdots \\
- blue `7' & 1 & 0 & 1 & 0 & \cdots \\
+\hline 
+\text{blue `5'} & 1 & 0 & 1 & 0 & \cdots \\
+\text{orange `3'} & 1 & 0 & 0 & 1 & \cdots \\
+\text{blue `CAT'} & 0 & 1 & 1 & 0 & \cdots \\
+\text{blue `7'} & 1 & 0 & 1 & 0 & \cdots \\
  & \vdots & \vdots & \vdots & \vdots & \ddots \\
-\end{block}
-\end{blockarray}$$ 'Number' and 'Blue' now each retrieve three contexts, two of which they share; 'Orange' retrieves one, which it shares with 'Number.' We see that $$\begin{array}{ccc}
+
+\end{array}$$ 'Number' and 'Blue' now each retrieve three contexts, two of which they share; 'Orange' retrieves one, which it shares with 'Number.' We see that $$\begin{array}{ccc}
  \boldsymbol{x}_{\textsc{ Number}}\cdot \boldsymbol{x}_{\textsc{ Blue}}& >& \boldsymbol{x}_{\textsc{ Number}}\cdot \boldsymbol{x}_{\textsc{ Orange}}\\
  \mathrel{$=$}& & \mathrel{$=$}\\
  2/3 & & 1/\sqrt{3}
@@ -341,16 +341,16 @@ In contrast, in the blue treatment, $$\begin{eqnarray*}
 $$
 
 To build intuition regarding the second result, we add an orange word, 'DOG,' to our toy model from Section 3.1. The new memory fills the fourth row of $M$. Note that the first three rows of $M$ are the same as what we had before adding an orange word. $$
-M = \begin{blockarray}{rccccc}
+M = \begin{array}{rccccc}
  & \textsc{ Number}& \textsc{ Word}& \textsc{ Blue}& \textsc{ Orange}& \cdots \\
-\begin{block}{r[ccccc]}
- blue `5' & 1 & 0 & 1 & 0 & \cdots \\
- orange `3' & 1 & 0 & 0 & 1 & \cdots \\
- blue `CAT' & 0 & 1 & 1 & 0 & \cdots \\
- orange `DOG' & 0 & 1 & 0 & 1 & \cdots \\
+\hline 
+\text{blue `5'} & 1 & 0 & 1 & 0 & \cdots \\
+\text{orange `3'} & 1 & 0 & 0 & 1 & \cdots \\
+\text{blue `CAT'} & 0 & 1 & 1 & 0 & \cdots \\
+\text{orange `DOG'} & 0 & 1 & 0 & 1 & \cdots \\
  & \vdots & \vdots & \vdots & \vdots & \ddots \\
-\end{block}
-\end{blockarray}
+
+\end{array}
 \tag{24}
 $$ As in Study 1, subjects are asked "What is the likely color of the number?" The cue, feature 'Number,' retrieves context $$
 \boldsymbol{x}_{\textsc{ Number}}\propto M f_{\textsc{ Number}}= \myvectoriv{1}{1}{0}{0} \propto
@@ -424,15 +424,15 @@ To fit the model to (Bordalo et al. 2021), we estimate $\sigma$ by minimizing th
 In this experiment, subjects read a description of a woman named Linda and a man named Bill. About Linda, they read: "Linda is 31 years old, single, outspoken, and very bright. She majored in philosophy. As a student, she was deeply concerned with issues of discrimination and social justice, and also participated in anti-nuclear demonstrations." About Bill, they read: "Bill is 34 years old. He is intelligent, but unimaginative, compulsive, and generally lifeless. In school, he was strong in mathematics but weak in social studies and humanities." Subjects were then asked to rank, in order of likelihood, the possibilities given in Table 2. Over 80% of subjects rank the conjunction above one of its constituents: T&F above T for Linda and A&J above J for Bill.
 
 In the previous section, the possible targets were mutually exclusive: for example, a number could be either blue or orange, but not both. We now relax that assumption and show how the model explains the conjunction fallacy. We first give an example and then the general result. Consider subjects asked to rank the probability that Bill is an accountant (A), a jazz player (J), or both (A $\cap$ J) (see Table 2). While Bill as presented in the (Tversky and Kahneman 1983) experiment may be a composite representation, we simplify notation by representing Bill as a single feature, $f_{\textsc{ Bill}}$. Assume Bill is seen in a context that makes it clear that he is an accountant. Subjects see jazz players, and they also see accountants who are not Bill. With $M_0$ equal to the zero matrix, these memories fill three rows of $M$: $$
-M = \begin{blockarray}{rcccc}
- & \sc Bill & \sc Accountant (A) & \sc Jazz player (J) & \cdots \\
-\begin{block}{r[cccc]}
- Bill as accountant & 1 & 1 & 0 & \cdots \\
- an accountant & 0 & 1 & 0 & \cdots \\
- a jazz player & 0 & 0 & 1 & \cdots \\
+M = \begin{array}{rcccc}
+ & \text{\sc Bill} & \text{\sc Accountant (A)} & \text{\sc Jazz player (J)} & \cdots \\
+\hline 
+\text{Bill as accountant} & 1 & 1 & 0 & \cdots \\
+\text{an accountant} & 0 & 1 & 0 & \cdots \\
+\text{a jazz player} & 0 & 0 & 1 & \cdots \\
  & \vdots & \vdots & \vdots & \ddots \\
-\end{block}
-\end{blockarray}
+
+\end{array}
 \tag{26}
 $$ In the experiment, the cue is the feature 'Bill': $$\boldsymbol{x}_{\textsc{ Bill}}\equiv \frac{M f_{\textsc{ Bill}}}{\norm{Mf_{\textsc{ Bill}}}} = \myvectoriii{1}{0}{0},$$ which picks up the single context in which Bill is seen.
 
@@ -642,17 +642,17 @@ The experiment has two further treatments, which we use in the quantitative resu
 We now turn to our model. The question conditions on the list: the chosen word is one of the words that the subject just saw. The cue is 'List,' just as the cue is 'Number' in Section 4.2. The targets are 'Animal' and its alternative. The agent judges each target by its contextual similarity to the cue (see Model Summary). A target is a worse match when it retrieves contexts that the cue does not retrieve.
 
 The agent views each word in its own context. A word has the feature 'List' and the feature of its category: 'Animal' for an animal, 'Name' and 'Man's name' or 'Woman's name' for a name, and 'Word' for every other word. To see how the model treats the two lists, consider four words: two animals, 'cat' and 'dog,' and two other words. In the names treatment the other words are 'Ann' and 'Bob.' In the heterogeneous treatment they are 'sled' and 'pure,' whose category is 'Word.' Before the experiment, the agent has met 'Word' once, in a context of its own. This context fills the first row of $M$, and the words of the list fill the rows below it. In the names treatment, $$
-M = \begin{blockarray}{rccccc}
- & \sc List & \sc Animal & \sc Name & \sc Word & \cdots \\
-\begin{block}{r[ccccc]}
- before: `Word' & 0 & 0 & 0 & 1 & \cdots \\
- `cat' & 1 & 1 & 0 & 0 & \cdots \\
- `dog' & 1 & 1 & 0 & 0 & \cdots \\
- `Ann' & 1 & 0 & 1 & 0 & \cdots \\
- `Bob' & 1 & 0 & 1 & 0 & \cdots \\
+M = \begin{array}{rccccc}
+ & \text{\sc List} & \text{\sc Animal} & \text{\sc Name} & \text{\sc Word} & \cdots \\
+\hline 
+\text{before: `Word'} & 0 & 0 & 0 & 1 & \cdots \\
+\text{`cat'} & 1 & 1 & 0 & 0 & \cdots \\
+\text{`dog'} & 1 & 1 & 0 & 0 & \cdots \\
+\text{`Ann'} & 1 & 0 & 1 & 0 & \cdots \\
+\text{`Bob'} & 1 & 0 & 1 & 0 & \cdots \\
  & \vdots & \vdots & \vdots & \vdots & \ddots \\
-\end{block}
-\end{blockarray}
+
+\end{array}
 \tag{39}
 $$ The row from before the experiment represents nonzero entries in $M_0$. It has a zero in the place of 'List,' because the list is new to the subject. The cue is the feature 'List,' which retrieves context $$\boldsymbol{x}_{\textsc{ List}}\equiv \frac{Mf_{\textsc{ List}}}{\norm{Mf_{\textsc{ List}}}} \propto
 \begin{bmatrix} 0 \\ 1 \\ 1 \\ 1 \\ 1 \end{bmatrix}.$$ This is the first column of $M$, scaled so as to be norm 1. We show the entries of each retrieved context for the five rows of $M$ above. Targets are 'Animal' and 'Name': $$\boldsymbol{x}_{\textsc{ Animal}}\equiv \frac{Mf_{\textsc{ Animal}}}{\norm{Mf_{\textsc{ Animal}}}} \propto
@@ -666,17 +666,17 @@ $$ The row from before the experiment represents nonzero entries in $M_0$. It ha
  \end{array}$$ The agent judges an animal and a name to be equally likely, as they are.
 
 In the heterogeneous treatment, $$
-M = \begin{blockarray}{rcccc}
- & \sc List & \sc Animal & \sc Word & \cdots \\
-\begin{block}{r[cccc]}
- before: `Word' & 0 & 0 & 1 & \cdots \\
- `cat' & 1 & 1 & 0 & \cdots \\
- `dog' & 1 & 1 & 0 & \cdots \\
- `sled' & 1 & 0 & 1 & \cdots \\
- `pure' & 1 & 0 & 1 & \cdots \\
+M = \begin{array}{rcccc}
+ & \text{\sc List} & \text{\sc Animal} & \text{\sc Word} & \cdots \\
+\hline 
+\text{before: `Word'} & 0 & 0 & 1 & \cdots \\
+\text{`cat'} & 1 & 1 & 0 & \cdots \\
+\text{`dog'} & 1 & 1 & 0 & \cdots \\
+\text{`sled'} & 1 & 0 & 1 & \cdots \\
+\text{`pure'} & 1 & 0 & 1 & \cdots \\
  & \vdots & \vdots & \vdots & \ddots \\
-\end{block}
-\end{blockarray}
+
+\end{array}
 \tag{40}
 $$ 'List' again forms the cue. The alternative to 'Animal' is 'Word.' The retrieved contexts are $$\boldsymbol{x}_{\textsc{ List}}\propto
 \begin{bmatrix} 0 \\ 1 \\ 1 \\ 1 \\ 1 \end{bmatrix},
@@ -876,15 +876,15 @@ These beliefs then filter through the economy. In forecasting a recession, agent
 
  : Mapping between cognitive model and asset valuations
 
-In March 2000, investors sought assets that would pay off in the "new economy." The new economy is the feature that forms the cue. There is also a feature for 3Com's legacy networking business, a feature for 3Com, and a feature for Palm. For concreteness, assume that the investor has three experiences: one of 3Com in the new economy, one of Palm in the new economy, and one of 3Com's legacy business. These are the feature vectors of the example in Section 3.1, with the features renamed as in Table 7, and the memory matrix is that of (11): $$M = \begin{blockarray}{rccccc}
+In March 2000, investors sought assets that would pay off in the "new economy." The new economy is the feature that forms the cue. There is also a feature for 3Com's legacy networking business, a feature for 3Com, and a feature for Palm. For concreteness, assume that the investor has three experiences: one of 3Com in the new economy, one of Palm in the new economy, and one of 3Com's legacy business. These are the feature vectors of the example in Section 3.1, with the features renamed as in Table 7, and the memory matrix is that of (11): $$M = \begin{array}{rccccc}
  & \textsc{ New economy} & \textsc{ Legacy} & \textsc{ 3Com} & \textsc{ Palm} & \cdots \\
-\begin{block}{r[ccccc]}
- 3Com in the new economy & 1 & 0 & 1 & 0 & \cdots \\
- Palm in the new economy & 1 & 0 & 0 & 1 & \cdots \\
- 3Com's legacy business & 0 & 1 & 1 & 0 & \cdots \\
+\hline 
+\text{3Com in the new economy} & 1 & 0 & 1 & 0 & \cdots \\
+\text{Palm in the new economy} & 1 & 0 & 0 & 1 & \cdots \\
+\text{3Com's legacy business} & 0 & 1 & 1 & 0 & \cdots \\
  & \vdots & \vdots & \vdots & \vdots & \ddots \\
-\end{block}
-\end{blockarray}$$ The cue, $d$, retrieves the contexts of the first two experiences. The targets are 'Palm,' which retrieves the context of the second, and '3Com,' which retrieves the contexts of the first and the third. As in Section 3.1, $$\boldsymbol{x}_{\textsc{ New}}\cdot\boldsymbol{x}_{\textsc{ Palm}}
+
+\end{array}$$ The cue, $d$, retrieves the contexts of the first two experiences. The targets are 'Palm,' which retrieves the context of the second, and '3Com,' which retrieves the contexts of the first and the third. As in Section 3.1, $$\boldsymbol{x}_{\textsc{ New}}\cdot\boldsymbol{x}_{\textsc{ Palm}}
 = \frac{1}{\sqrt{2}}
 \; > \;
 \boldsymbol{x}_{\textsc{ New}}\cdot\boldsymbol{x}_{\textsc{ 3Com}}

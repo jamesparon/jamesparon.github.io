@@ -83,16 +83,16 @@ P(h|d)\leq P({-h}|d).
 f_{\mathcal{j}}\)</span>.</em></p>
 </div>
 <p>To understand how this model accounts for the representativeness heuristic, consider the following simplified version of Experiment 2. There is a list of three elements: a blue number 5, an orange number 3, and a blue word ‘CAT.’ Each becomes embedded in its own context, as a vector of zeros and ones over the features ‘Number,’ ‘Word,’ ‘Blue,’ and ‘Orange.’ Because the contexts are orthogonal, we take them to be coordinate directions of the context space, so that each memory fills a row of <span class="math inline">\(M\)</span>. We abstract away from pre-experimental associations by setting all elements of <span class="math inline">\(M_0\)</span> to zero.<sup>3</sup> Then, suppressing subscripts, <span class="math display">\[
-M = \begin{blockarray}{rccccc}
+M = \begin{array}{rccccc}
  &amp; \textsc{ Number}&amp; \textsc{ Word}&amp; \textsc{ Blue}&amp; \textsc{ Orange}&amp; \cdots \\
-\begin{block}{r[ccccc]}
- blue `5&#39; &amp; 1 &amp; 0 &amp; 1 &amp; 0 &amp; \cdots \\
- orange `3&#39; &amp; 1 &amp; 0 &amp; 0 &amp; 1 &amp; \cdots \\
- blue `CAT&#39; &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; \cdots \\
- (no experience yet) &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; \cdots \\
+\hline 
+\text{blue `5&#39;} &amp; 1 &amp; 0 &amp; 1 &amp; 0 &amp; \cdots \\
+\text{orange `3&#39;} &amp; 1 &amp; 0 &amp; 0 &amp; 1 &amp; \cdots \\
+\text{blue `CAT&#39;} &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; \cdots \\
+\text{(no experience yet)} &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; \cdots \\
  &amp; \vdots &amp; \vdots &amp; \vdots &amp; \vdots &amp; \ddots \\
-\end{block}
-\end{blockarray}
+
+\end{array}
 \tag{11}
 \]</span> The cue is the feature ‘Number,’ which retrieves context <span class="math display">\[
 \boldsymbol{x}_{\textsc{ Number}}\equiv  \frac{Mf_{\textsc{ Number}}}{||Mf_{\textsc{ Number}}||} \propto \myvectoriii{1}{1}{0} \propto
@@ -108,16 +108,16 @@ M = \begin{blockarray}{rccccc}
        \mathrel{$=$}&amp; &amp; \mathrel{$=$}\\
        1/\sqrt{2} &amp; &amp; 1/2
        \end{array}\]</span> Because the context of ‘Number’ more closely resembles that of ‘Orange,’ the subject reports ‘Orange’ as the more likely color. The presence of the blue words, in effect, drives out the memory of the blue numbers. In each case, the inner product is the number of contexts that the two features share, divided by the square root of the product of the numbers that each retrieves.</p>
-<p>Before stating general properties of the model, we develop intuition with two additional examples. First, we consider a list that adds one more blue number. The new memory fills the fourth row of <span class="math inline">\(M\)</span>, with a one in the places of ‘Number’ and ‘Blue,’ and nothing else in <span class="math inline">\(M\)</span> changes: <span class="math display">\[M = \begin{blockarray}{rccccc}
+<p>Before stating general properties of the model, we develop intuition with two additional examples. First, we consider a list that adds one more blue number. The new memory fills the fourth row of <span class="math inline">\(M\)</span>, with a one in the places of ‘Number’ and ‘Blue,’ and nothing else in <span class="math inline">\(M\)</span> changes: <span class="math display">\[M = \begin{array}{rccccc}
  &amp; \textsc{ Number}&amp; \textsc{ Word}&amp; \textsc{ Blue}&amp; \textsc{ Orange}&amp; \cdots \\
-\begin{block}{r[ccccc]}
- blue `5&#39; &amp; 1 &amp; 0 &amp; 1 &amp; 0 &amp; \cdots \\
- orange `3&#39; &amp; 1 &amp; 0 &amp; 0 &amp; 1 &amp; \cdots \\
- blue `CAT&#39; &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; \cdots \\
- blue `7&#39; &amp; 1 &amp; 0 &amp; 1 &amp; 0 &amp; \cdots \\
+\hline 
+\text{blue `5&#39;} &amp; 1 &amp; 0 &amp; 1 &amp; 0 &amp; \cdots \\
+\text{orange `3&#39;} &amp; 1 &amp; 0 &amp; 0 &amp; 1 &amp; \cdots \\
+\text{blue `CAT&#39;} &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; \cdots \\
+\text{blue `7&#39;} &amp; 1 &amp; 0 &amp; 1 &amp; 0 &amp; \cdots \\
  &amp; \vdots &amp; \vdots &amp; \vdots &amp; \vdots &amp; \ddots \\
-\end{block}
-\end{blockarray}\]</span> ‘Number’ and ‘Blue’ now each retrieve three contexts, two of which they share; ‘Orange’ retrieves one, which it shares with ‘Number.’ We see that <span class="math display">\[\begin{array}{ccc}
+
+\end{array}\]</span> ‘Number’ and ‘Blue’ now each retrieve three contexts, two of which they share; ‘Orange’ retrieves one, which it shares with ‘Number.’ We see that <span class="math display">\[\begin{array}{ccc}
         \boldsymbol{x}_{\textsc{ Number}}\cdot \boldsymbol{x}_{\textsc{ Blue}}&amp; &gt;&amp; \boldsymbol{x}_{\textsc{ Number}}\cdot \boldsymbol{x}_{\textsc{ Orange}}\\
         \mathrel{$=$}&amp; &amp; \mathrel{$=$}\\
         2/3 &amp; &amp; 1/\sqrt{3}
@@ -328,16 +328,16 @@ P(\textsc{ Computers}\cond \textsc{ Tom}) &amp; \propto &amp; P(\textsc{ Tom}\co
 \end{eqnarray*}\]</span> The introduction of blue words weakens the association between the color blue and numbers, so that, under the blue treatment, the agent incorrectly recalls a greater likelihood of the number being orange: <span class="math display">\[P_b(\textsc{ Orange}|\textsc{ Number}) &gt; P_b(\textsc{ Blue}|\textsc{ Number})\sqrt{\frac{P_b(\textsc{ Orange})}{P_b(\textsc{ Blue})}}.\]</span> However, <span class="math display">\[P_g(\textsc{ Orange}|\textsc{ Number}) &lt; P_g(\textsc{ Blue}|\textsc{ Number})\sqrt{\frac{P_g(\textsc{ Orange})}{P_g(\textsc{ Blue})}}. 
 \]</span></p>
 <p>To build intuition regarding the second result, we add an orange word, ‘DOG,’ to our toy model from Section 3.1. The new memory fills the fourth row of <span class="math inline">\(M\)</span>. Note that the first three rows of <span class="math inline">\(M\)</span> are the same as what we had before adding an orange word. <span class="math display">\[
-M = \begin{blockarray}{rccccc}
+M = \begin{array}{rccccc}
  &amp; \textsc{ Number}&amp; \textsc{ Word}&amp; \textsc{ Blue}&amp; \textsc{ Orange}&amp; \cdots \\
-\begin{block}{r[ccccc]}
- blue `5&#39; &amp; 1 &amp; 0 &amp; 1 &amp; 0 &amp; \cdots \\
- orange `3&#39; &amp; 1 &amp; 0 &amp; 0 &amp; 1 &amp; \cdots \\
- blue `CAT&#39; &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; \cdots \\
- orange `DOG&#39; &amp; 0 &amp; 1 &amp; 0 &amp; 1 &amp; \cdots \\
+\hline 
+\text{blue `5&#39;} &amp; 1 &amp; 0 &amp; 1 &amp; 0 &amp; \cdots \\
+\text{orange `3&#39;} &amp; 1 &amp; 0 &amp; 0 &amp; 1 &amp; \cdots \\
+\text{blue `CAT&#39;} &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; \cdots \\
+\text{orange `DOG&#39;} &amp; 0 &amp; 1 &amp; 0 &amp; 1 &amp; \cdots \\
  &amp; \vdots &amp; \vdots &amp; \vdots &amp; \vdots &amp; \ddots \\
-\end{block}
-\end{blockarray}
+
+\end{array}
 \tag{24}
 \]</span> As in Study 1, subjects are asked “What is the likely color of the number?” The cue, feature ‘Number,’ retrieves context <span class="math display">\[
 \boldsymbol{x}_{\textsc{ Number}}\propto M f_{\textsc{ Number}}= \myvectoriv{1}{1}{0}{0} \propto
@@ -424,15 +424,15 @@ M = \begin{blockarray}{rccccc}
 </div>
 <p>In this experiment, subjects read a description of a woman named Linda and a man named Bill. About Linda, they read: “Linda is 31 years old, single, outspoken, and very bright. She majored in philosophy. As a student, she was deeply concerned with issues of discrimination and social justice, and also participated in anti-nuclear demonstrations." About Bill, they read: “Bill is 34 years old. He is intelligent, but unimaginative, compulsive, and generally lifeless. In school, he was strong in mathematics but weak in social studies and humanities." Subjects were then asked to rank, in order of likelihood, the possibilities given in Table 2. Over 80% of subjects rank the conjunction above one of its constituents: T&amp;F above T for Linda and A&amp;J above J for Bill.</p>
 <p>In the previous section, the possible targets were mutually exclusive: for example, a number could be either blue or orange, but not both. We now relax that assumption and show how the model explains the conjunction fallacy. We first give an example and then the general result. Consider subjects asked to rank the probability that Bill is an accountant (<span>A</span>), a jazz player (<span>J</span>), or both (<span>A</span> <span class="math inline">\(\cap\)</span> <span>J</span>) (see Table 2). While Bill as presented in the <span class="citation" data-cites="TverKahn:83">(Tversky and Kahneman 1983)</span> experiment may be a composite representation, we simplify notation by representing Bill as a single feature, <span class="math inline">\(f_{\textsc{ Bill}}\)</span>. Assume Bill is seen in a context that makes it clear that he is an accountant. Subjects see jazz players, and they also see accountants who are not Bill. With <span class="math inline">\(M_0\)</span> equal to the zero matrix, these memories fill three rows of <span class="math inline">\(M\)</span>: <span class="math display">\[
-M = \begin{blockarray}{rcccc}
- &amp; \sc Bill &amp; \sc Accountant (A) &amp; \sc Jazz player (J) &amp; \cdots \\
-\begin{block}{r[cccc]}
- Bill as accountant &amp; 1 &amp; 1 &amp; 0 &amp; \cdots \\
- an accountant &amp; 0 &amp; 1 &amp; 0 &amp; \cdots \\
- a jazz player &amp; 0 &amp; 0 &amp; 1 &amp; \cdots \\
+M = \begin{array}{rcccc}
+ &amp; \text{\sc Bill} &amp; \text{\sc Accountant (A)} &amp; \text{\sc Jazz player (J)} &amp; \cdots \\
+\hline 
+\text{Bill as accountant} &amp; 1 &amp; 1 &amp; 0 &amp; \cdots \\
+\text{an accountant} &amp; 0 &amp; 1 &amp; 0 &amp; \cdots \\
+\text{a jazz player} &amp; 0 &amp; 0 &amp; 1 &amp; \cdots \\
  &amp; \vdots &amp; \vdots &amp; \vdots &amp; \ddots \\
-\end{block}
-\end{blockarray}
+
+\end{array}
 \tag{26}
 \]</span> In the experiment, the cue is the feature ‘Bill’: <span class="math display">\[\boldsymbol{x}_{\textsc{ Bill}}\equiv \frac{M f_{\textsc{ Bill}}}{\norm{Mf_{\textsc{ Bill}}}} =  \myvectoriii{1}{0}{0},\]</span> which picks up the single context in which Bill is seen.</p>
 <p>The targets are Accountant together with Jazz, Accountant, and Jazz. The conjunction is the composite representation with a one in the place of each of its two features, <span class="math inline">\(f_{\textsc{ A}}+ f_{\textsc{ J}}\)</span>. Retrieved contexts equal: <span class="math display">\[\begin{eqnarray}
@@ -704,17 +704,17 @@ H_0:\quad
 <h4>Qualitative predictions</h4>
 <p>We now turn to our model. The question conditions on the list: the chosen word is one of the words that the subject just saw. The cue is ‘List,’ just as the cue is ‘Number’ in Section 4.2. The targets are ‘Animal’ and its alternative. The agent judges each target by its contextual similarity to the cue (see Model Summary). A target is a worse match when it retrieves contexts that the cue does not retrieve.</p>
 <p>The agent views each word in its own context. A word has the feature ‘List’ and the feature of its category: ‘Animal’ for an animal, ‘Name’ and ‘Man’s name’ or ‘Woman’s name’ for a name, and ‘Word’ for every other word. To see how the model treats the two lists, consider four words: two animals, ‘cat’ and ‘dog,’ and two other words. In the names treatment the other words are ‘Ann’ and ‘Bob.’ In the heterogeneous treatment they are ‘sled’ and ‘pure,’ whose category is ‘Word.’ Before the experiment, the agent has met ‘Word’ once, in a context of its own. This context fills the first row of <span class="math inline">\(M\)</span>, and the words of the list fill the rows below it. In the names treatment, <span class="math display">\[
-M = \begin{blockarray}{rccccc}
- &amp; \sc List &amp; \sc Animal &amp; \sc Name &amp; \sc Word &amp; \cdots \\
-\begin{block}{r[ccccc]}
- before: `Word&#39; &amp; 0 &amp; 0 &amp; 0 &amp; 1 &amp; \cdots \\
- `cat&#39; &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; \cdots \\
- `dog&#39; &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; \cdots \\
- `Ann&#39; &amp; 1 &amp; 0 &amp; 1 &amp; 0 &amp; \cdots \\
- `Bob&#39; &amp; 1 &amp; 0 &amp; 1 &amp; 0 &amp; \cdots \\
+M = \begin{array}{rccccc}
+ &amp; \text{\sc List} &amp; \text{\sc Animal} &amp; \text{\sc Name} &amp; \text{\sc Word} &amp; \cdots \\
+\hline 
+\text{before: `Word&#39;} &amp; 0 &amp; 0 &amp; 0 &amp; 1 &amp; \cdots \\
+\text{`cat&#39;} &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; \cdots \\
+\text{`dog&#39;} &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; \cdots \\
+\text{`Ann&#39;} &amp; 1 &amp; 0 &amp; 1 &amp; 0 &amp; \cdots \\
+\text{`Bob&#39;} &amp; 1 &amp; 0 &amp; 1 &amp; 0 &amp; \cdots \\
  &amp; \vdots &amp; \vdots &amp; \vdots &amp; \vdots &amp; \ddots \\
-\end{block}
-\end{blockarray}
+
+\end{array}
 \tag{39}
 \]</span> The row from before the experiment represents nonzero entries in <span class="math inline">\(M_0\)</span>. It has a zero in the place of ‘List,’ because the list is new to the subject. The cue is the feature ‘List,’ which retrieves context <span class="math display">\[\boldsymbol{x}_{\textsc{ List}}\equiv \frac{Mf_{\textsc{ List}}}{\norm{Mf_{\textsc{ List}}}} \propto
 \begin{bmatrix} 0 \\ 1 \\ 1 \\ 1 \\ 1 \end{bmatrix}.\]</span> This is the first column of <span class="math inline">\(M\)</span>, scaled so as to be norm 1. We show the entries of each retrieved context for the five rows of <span class="math inline">\(M\)</span> above. Targets are ‘Animal’ and ‘Name’: <span class="math display">\[\boldsymbol{x}_{\textsc{ Animal}}\equiv \frac{Mf_{\textsc{ Animal}}}{\norm{Mf_{\textsc{ Animal}}}} \propto
@@ -727,17 +727,17 @@ M = \begin{blockarray}{rccccc}
     1/\sqrt{2} &amp; &amp; 1/\sqrt{2}
   \end{array}\]</span> The agent judges an animal and a name to be equally likely, as they are.</p>
 <p>In the heterogeneous treatment, <span class="math display">\[
-M = \begin{blockarray}{rcccc}
- &amp; \sc List &amp; \sc Animal &amp; \sc Word &amp; \cdots \\
-\begin{block}{r[cccc]}
- before: `Word&#39; &amp; 0 &amp; 0 &amp; 1 &amp; \cdots \\
- `cat&#39; &amp; 1 &amp; 1 &amp; 0 &amp; \cdots \\
- `dog&#39; &amp; 1 &amp; 1 &amp; 0 &amp; \cdots \\
- `sled&#39; &amp; 1 &amp; 0 &amp; 1 &amp; \cdots \\
- `pure&#39; &amp; 1 &amp; 0 &amp; 1 &amp; \cdots \\
+M = \begin{array}{rcccc}
+ &amp; \text{\sc List} &amp; \text{\sc Animal} &amp; \text{\sc Word} &amp; \cdots \\
+\hline 
+\text{before: `Word&#39;} &amp; 0 &amp; 0 &amp; 1 &amp; \cdots \\
+\text{`cat&#39;} &amp; 1 &amp; 1 &amp; 0 &amp; \cdots \\
+\text{`dog&#39;} &amp; 1 &amp; 1 &amp; 0 &amp; \cdots \\
+\text{`sled&#39;} &amp; 1 &amp; 0 &amp; 1 &amp; \cdots \\
+\text{`pure&#39;} &amp; 1 &amp; 0 &amp; 1 &amp; \cdots \\
  &amp; \vdots &amp; \vdots &amp; \vdots &amp; \ddots \\
-\end{block}
-\end{blockarray}
+
+\end{array}
 \tag{40}
 \]</span> ‘List’ again forms the cue. The alternative to ‘Animal’ is ‘Word.’ The retrieved contexts are <span class="math display">\[\boldsymbol{x}_{\textsc{ List}}\propto
 \begin{bmatrix} 0 \\ 1 \\ 1 \\ 1 \\ 1 \end{bmatrix},
@@ -1101,15 +1101,15 @@ r_B = \frac{15}{15 + 35\delta},
 </table>
 </div>
 </div>
-<p>In March 2000, investors sought assets that would pay off in the “new economy.” The new economy is the feature that forms the cue. There is also a feature for 3Com’s legacy networking business, a feature for 3Com, and a feature for Palm. For concreteness, assume that the investor has three experiences: one of 3Com in the new economy, one of Palm in the new economy, and one of 3Com’s legacy business. These are the feature vectors of the example in Section 3.1, with the features renamed as in Table 7, and the memory matrix is that of (11): <span class="math display">\[M = \begin{blockarray}{rccccc}
+<p>In March 2000, investors sought assets that would pay off in the “new economy.” The new economy is the feature that forms the cue. There is also a feature for 3Com’s legacy networking business, a feature for 3Com, and a feature for Palm. For concreteness, assume that the investor has three experiences: one of 3Com in the new economy, one of Palm in the new economy, and one of 3Com’s legacy business. These are the feature vectors of the example in Section 3.1, with the features renamed as in Table 7, and the memory matrix is that of (11): <span class="math display">\[M = \begin{array}{rccccc}
  &amp; \textsc{ New economy} &amp; \textsc{ Legacy} &amp; \textsc{ 3Com} &amp; \textsc{ Palm} &amp; \cdots \\
-\begin{block}{r[ccccc]}
- 3Com in the new economy &amp; 1 &amp; 0 &amp; 1 &amp; 0 &amp; \cdots \\
- Palm in the new economy &amp; 1 &amp; 0 &amp; 0 &amp; 1 &amp; \cdots \\
- 3Com&#39;s legacy business &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; \cdots \\
+\hline 
+\text{3Com in the new economy} &amp; 1 &amp; 0 &amp; 1 &amp; 0 &amp; \cdots \\
+\text{Palm in the new economy} &amp; 1 &amp; 0 &amp; 0 &amp; 1 &amp; \cdots \\
+\text{3Com&#39;s legacy business} &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; \cdots \\
  &amp; \vdots &amp; \vdots &amp; \vdots &amp; \vdots &amp; \ddots \\
-\end{block}
-\end{blockarray}\]</span> The cue, <span class="math inline">\(d\)</span>, retrieves the contexts of the first two experiences. The targets are ‘Palm,’ which retrieves the context of the second, and ‘3Com,’ which retrieves the contexts of the first and the third. As in Section 3.1, <span class="math display">\[\boldsymbol{x}_{\textsc{ New}}\cdot\boldsymbol{x}_{\textsc{ Palm}}
+
+\end{array}\]</span> The cue, <span class="math inline">\(d\)</span>, retrieves the contexts of the first two experiences. The targets are ‘Palm,’ which retrieves the context of the second, and ‘3Com,’ which retrieves the contexts of the first and the third. As in Section 3.1, <span class="math display">\[\boldsymbol{x}_{\textsc{ New}}\cdot\boldsymbol{x}_{\textsc{ Palm}}
 = \frac{1}{\sqrt{2}}
 \; &gt; \;
 \boldsymbol{x}_{\textsc{ New}}\cdot\boldsymbol{x}_{\textsc{ 3Com}}

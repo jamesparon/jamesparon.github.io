@@ -143,6 +143,14 @@ def _normalize_tables(t: str) -> str:
     return t
 
 
+def _blockarray(m: re.Match) -> str:
+    """blkarray's labelled matrix -> plain array (MathJax has no blockarray):
+    a rule under the column labels, row labels kept as text."""
+    body = re.sub(r"\\mbox\{(?:\\(?:footnotesize|small|scriptsize|tiny)\s*)?", r"\\text{", m.group(2))
+    body = re.sub(r"\\begin\{block\}\{[^}]*\}", r"\\hline ", body).replace(r"\end{block}", "")
+    return r"\begin{array}{" + m.group(1) + "}" + body + r"\end{array}"
+
+
 def fix_tex(t: str) -> str:
     """Neutralize constructs pandoc's LaTeX reader can't parse or mis-handles."""
     t = re.sub(r"\\cite[a-zA-Z]*<[^>]*>", r"\\cite", t)      # \cite<see>{k} -> \cite{k}
@@ -153,6 +161,7 @@ def fix_tex(t: str) -> str:
                lambda m: "\\" + m.group(1) + "{" + re.sub(r"\s+", "_", m.group(2).strip()) + "}", t)
     # layout lengths; a space between the arguments makes pandoc print "-2cm"
     t = re.sub(r"\\(addtolength|setlength)\s*\{[^{}]*\}\s*\{[^{}]*\}", "", t)
+    t = re.sub(r"\\begin\{blockarray\}\{([^}]*)\}(.*?)\\end\{blockarray\}", _blockarray, t, flags=re.S)
     t = re.sub(r"\\cmidrule(\([^)]*\))?\s*\{[^}]*\}", "", t)  # partial rules leak as cells
     t = re.sub(r"\\cline\{[^}]*\}", "", t)
     t = _normalize_tables(t)
