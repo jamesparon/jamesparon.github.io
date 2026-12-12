@@ -40,9 +40,9 @@ Second, I build on the literature on firm dynamics and endogenous growth (Romer 
 
 Several firm-dynamics papers have also studied long-run structural change in the economy, with a particular interest in falling growth and rising concentration. Peters and Walsh (2022) show how declining population growth reduces firm entry and increases concentration.[^16] Aghion et al. (2023) and De Ridder (2024) propose that technological changes enabled some firms to scale up more easily, leading to rising concentration.[^17]$^{,}$[^18] Akcigit and Ates (2023) show a decline in knowledge diffusion between leaders and laggards can explain these trends.[^19] Olmstead-Rumsey (2026) argues that there was a decline in both the quality of new ideas, especially for laggards, and in overall innovation productivity. This literature has by and large not considered asset prices. A notable exception is Liu et al. (2022), who argue that a decline in discount rates (i.e., a rise in firm-level valuations) allows leaders to escape competition by laggards, until eventually both firms stop innovating.
 
-These alternative mechanisms may be important, and indeed complementary, over this period. For example, several can explain the transitory productivity boom of the 1990s, whereas falling innovation productivity cannot. However, only innovation productivity can reconcile all of my motivating empirical facts. In the model estimation, I find that no other mechanism can explain the decline in R&D-to-value, because, ultimately, they all operate by suppressing the present value of growth opportunities. Moreover, along the transition, several mechanisms (e.g., falling discount rates) imply a boom in firm-level valuations, which is at odds with my stock-market decomposition. There is also a key conceptual difference between these stories and mine. While others posit that a rise in concentration and market power caused a decline in growth, I argue the reverse: innovation productivity fell, and this concentrated production into the firms with the most market power.
+These alternative mechanisms may be important, and indeed complementary, over this period. For example, several can explain the transitory productivity boom of the 1990s, whereas falling innovation productivity cannot. However, only innovation productivity can reconcile all of my motivating empirical facts. In the model estimation, I find that other mechanisms fail to explain the decline in R&D-to-value, because, ultimately, they all operate by suppressing the present value of growth opportunities. Moreover, along the transition, several mechanisms (e.g., falling discount rates) imply a boom in firm-level valuations, which is at odds with my stock-market decomposition. There is also a key conceptual difference between these stories and mine. While others posit that a rise in concentration and market power caused a decline in growth, I argue the reverse: innovation productivity fell, and this concentrated production into the firms with the most market power.
 
-Finally, I present new, well-identified evidence of declining innovation productivity within firms. To be sure, this is not the first paper to argue that new ideas are getting harder to find. Jones (1995) points out that stable economic growth, coupled with an exponential increase in the number of researchers, must mean innovation productivity per researcher is falling. In support of this intuition, Jones (2009, 2010) documents that, over time, innovation has required larger teams of more educated, older researchers. Gordon (2016) presents evidence that ideas have been getting harder to find in the U.S. for decades, and that this explains the recent growth slowdown. Bloom et al. (2020) compile micro-level evidence of declining innovation productivity, demonstrating that the macro-level argument of Jones (1995) is also true within product markets and firms.
+Finally, I present new, well-identified evidence of declining innovation productivity in firms. To be sure, this is not the first paper to argue that new ideas are getting harder to find. Jones (1995) points out that stable economic growth, coupled with an exponential increase in the number of researchers, must mean innovation productivity per researcher is falling. In support of this intuition, Jones (2009, 2010) documents that, over time, innovation has required larger teams of more educated, older researchers. Gordon (2016) presents evidence that ideas have been getting harder to find in the U.S. for decades, and that this explains the recent growth slowdown. Bloom et al. (2020) compile micro-level evidence of declining innovation productivity, demonstrating that the macro-level argument of Jones (1995) is also true within product markets and firms.
 
 While all of these studies are based on the relationship between research inputs and ex post growth, this paper identifies the decline in innovation productivity from a different source: R&D spending and market valuations. Because R&D and value are both forward-looking and contemporaneous, they can be used to estimate the historical time series of innovation productivity at a relatively high frequency.[^20] Moreover, the use of a micro-founded growth model allows me to quantify the effect of this decline on not only economic growth, but also a host of other micro and macro moments.
 
@@ -54,11 +54,11 @@ Section 1 lays out the motivating empirical facts. I describe the model in Sect
 
 This section documents empirical evidence of declining innovation productivity and a reallocation of market share to high-valuation firms. The goal is to motivate the growth model and quantitative exercises in subsequent sections. While I offer some preliminary interpretation of these facts here, they will ultimately be interpreted through the lens of the model.
 
-I first report and discuss trends in aggregate value, R&D, and M&A. I then examine valuations in firm-level micro data. After laying out these facts, I investigate and rule out alternative explanations. The main data sources are the annual sample of U.S. CRSP/Compustat firms and the history of M&A transactions from SDC Platinum. Note that 1975 is the first year in which firms were required to report R&D spending (SFAS No. 2). The main measure of firm value is market equity plus book debt, less cash; cashflows are the sum of dividend and interest payments. For full details, see Appendix 9.
+I first report and discuss trends in aggregate value, R&D, and M&A. I then examine valuations in firm-level micro data. After laying out these facts, I investigate and rule out alternative explanations. The main data sources are the annual sample of U.S. CRSP/Compustat firms and the history of M&A transactions from SDC Platinum. Note that 1975 is the first year in which firms were required to report R&D spending (SFAS No. 2). The main measure of firm value is market equity plus book debt, less cash; cashflows are the sum of dividend and interest payments. For full details, see Appendix A.
 
 <figure id="fig:aggxrd" data-latex-placement="t">
 <div class="center">
-<p> <strong>A. Aggregate value-to-sales</strong> <strong>B. Aggregate R&amp;D-to-value</strong></p>
+<p><strong>A. Aggregate value-to-sales</strong> <strong>B. Aggregate R&amp;D-to-value</strong></p>
 <p><em>Notes:</em> The figure plots the ratio of aggregate market value to aggregate sales (Panel A) and the ratio of aggregate R&amp;D spending to aggregate market value (Panel B) for CRSP/Compustat firms from 1975–2020. Value is market equity plus book debt, less cash.</p>
 </div>
 <figcaption>Trends in aggregate value and R&amp;D</figcaption>
@@ -68,7 +68,7 @@ I first report and discuss trends in aggregate value, R&D, and M&A. I then exami
 
 Panel A of Figure 1 shows that, over the last fifty years, aggregate value has boomed relative to aggregate sales (gross output). All else equal, a high present value of profits relative to output suggests that the expected gains from successful innovation are high, so firms should have a greater incentive to do R&D. Panel B shows that this intuition has been far from true: aggregate R&D spending has fallen substantially relative to aggregate value. Something has driven a wedge between R&D and the present value of profits.
 
-In Appendix 10.1.1, I show that there was also a long-run decline in the patent value measure of Kogan et al. (2017) relative to value; however, unlike R&D-to-value, the magnitude and significance of this decline are sensitive to the sample. In the appendix, I discuss how patent values relate to R&D, and why R&D is my preferred measure.
+In Appendix B.1.1, I show that there was also a long-run decline in the patent value measure of Kogan et al. (2017) relative to value; however, unlike R&D-to-value, the magnitude and significance of this decline are sensitive to the sample. In the appendix, I discuss how patent values relate to R&D, and why R&D is my preferred measure.
 
 ## The rise of M&A over R&D 
 
@@ -76,7 +76,6 @@ Figure 2 shows that M&A spending has risen substantially relative to R&D spendi
 
 <figure id="fig:aggmaxrd" data-latex-placement="t">
 <div class="center">
-<p></p>
 <table>
 <tbody>
 <tr>
@@ -85,7 +84,7 @@ Figure 2 shows that M&A spending has risen substantially relative to R&D spendi
 </tr>
 </tbody>
 </table>
-<p><em>Notes:</em> The figure plots the aggregate ratio of M&amp;A spending to R&amp;D spending for public firms in Compustat and SDC Platinum from 1978–2020. Each point is a two-sided moving average with windows of <span class="math inline">±</span> 5 years. M&amp;A is defined as the dollar amount spent by acquirers on either mergers (transactions in which all of the target is acquired) or mergers plus acquisitions of assets.</p>
+<p><em>Notes:</em> The figure plots the aggregate ratio of M&amp;A spending to R&amp;D spending for public firms in CRSP/Compustat and SDC Platinum from 1978–2020. Each point is a two-sided moving average with windows of <span class="math inline">±</span> 5 years. M&amp;A is defined as the dollar amount spent by acquirers on either mergers (transactions in which all of the target is acquired) or mergers plus acquisitions of assets.</p>
 </div>
 <figcaption>Trends in M&amp;A relative to R&amp;D</figcaption>
 </figure>
@@ -96,37 +95,37 @@ The M&A-to-R&D ratio effectively doubled over this period. The fact that both M&
 
 Reallocation could increase the value of the stock market if it means that high-valuation firms are growing larger. Consider the aggregate value-to-sales ratio $V_t/Y_t$. This aggregate ratio can be written as a sales-weighted average of firm-level value-to-sales ratios $V_{it}/p_{it}Y_{it}$: $$
 \frac{V_t}{Y_t} = \sum_{i=1}^{M_t}\frac{p_{it}Y_{it}}{Y_t}\times\frac{V_{it}}{p_{it}Y_{it}}.
-
+\tag{1}
 $$ The aggregate ratio could rise either because firm-level value-to-sales ratios rise, or because the sales shares of high-valuation firms increase (reallocation).
 
-I decompose these two channels using the following accounting identity. Let $\mathcal{I}$ denote the set of firms (ignoring entry and exit for now). The change in ) from $t-1$ to $t$ can be written[^23] $$
+I decompose these two channels using the following accounting identity. Let $\mathcal{I}$ denote the set of firms (ignoring entry and exit for now). The change in (1) from $t-1$ to $t$ can be written[^23] $$
 \Delta\frac{V_t}{Y_t} = \underbrace{\sum_{i\in\mathcal{I}} \biggl(\overline{\frac{p_{it}Y_{it}}{Y_t}}\biggr) \times \biggl(\Delta\frac{V_{it}}{p_{it}Y_{it}}\biggr)}_{\textrm{within-firm change}} + \underbrace{\sum_{i\in\mathcal{I}}\biggl(\Delta\frac{p_{it}Y_{it}}{Y_t}\biggr) \times \biggl(\overline{\frac{V_{it}}{p_{it}y_{it}}}\biggr)}_{\textrm{compositional change}}.
-
+\tag{2}
 $$ The within-firm change measures the effect of changes in firm-level valuations, holding fixed the sales shares of firms; the compositional change measures the effect of changing sales shares, holding fixed valuations. The operator $(\overline{\cdot})$ denotes an index averaging over the two periods: for example, $$
 \biggl(\overline{\frac{V_{it}}{p_{it}Y_{it}}}\biggr) \equiv \frac{1}{2}\left(\frac{V_{it}}{p_{it}Y_{it}} + \frac{V_{i,t-1}}{p_{i,t-1}Y_{i,t-1}}\right).
+\tag{3}
+$$ Using these indices---as opposed to leads or lags---is critical, because changes in sales shares and changes in value-to-sales are mechanically (negatively) correlated in the cross-section. The indices help neutralize this correlation. Appendix B.2 lays out this intuition formally.
 
-$$ Using these indices---as opposed to leads or lags---is critical, because changes in sales shares and changes in value-to-sales are mechanically (negatively) correlated in the cross-section. The indices help neutralize this correlation. Appendix 10.2 lays out this intuition formally.
-
-Because there is entry and exit in the data, we must make two small adjustments to ). First, for a continuer (a firm operating at both $t-1$ and $t$), the sales share is defined as the share of total *continuer* sales. Second, for an entering firm (operating at $t$ and not $t-1$), the time-$(t-1)$ sales share is set equal to the time-$t$ share of aggregate sales, while the time-$(t-1)$ value-to-sales ratio is set equal to the time-$t$ value-to-sales ratio of all continuers. Thus, for entrants, the "within-firm change" measures the extent to which the firm has a higher or lower valuation than the set of continuers. Likewise, for an exiting firm, the time-$t$ sales share equals the time-$(t-1)$ share and the time-$t$ value-to-sales ratio equals the time-$(t-1)$ ratio of all continuers. Empirically, the effects of entry and exit are comparatively small---I show this in Appendix 10.3, which separates out these terms. Nevertheless, these adjustments make it so that, if there is a life-cycle trend in continuers' valuations that is offset by entry and exit in a stationary equilibrium, then these forces will balance when combined in the within term. See Appendix 10.2 for a detailed explanation and examples.[^24]
+Because there is entry and exit in the data, we must make two small adjustments to (2). First, for a continuer (a firm operating at both $t-1$ and $t$), the sales share is defined as the share of total *continuer* sales. Second, for an entering firm (operating at $t$ and not $t-1$), the time-$(t-1)$ sales share is set equal to the time-$t$ share of aggregate sales, while the time-$(t-1)$ value-to-sales ratio is set equal to the time-$t$ value-to-sales ratio of all continuers. Thus, for entrants, the "within-firm change" measures the extent to which the firm has a higher or lower valuation than the set of continuers. Likewise, for an exiting firm, the time-$t$ sales share equals the time-$(t-1)$ share and the time-$t$ value-to-sales ratio equals the time-$(t-1)$ ratio of all continuers. Empirically, the effects of entry and exit are comparatively small---I show this in Appendix B.3, which separates out these terms. Nevertheless, these adjustments make it so that, if there is a life-cycle trend in continuers' valuations that is offset by entry and exit in a stationary equilibrium, then these forces will balance when combined in the within term. See Appendix B.2 for a detailed explanation and examples.[^24]
 
 <figure id="fig:decomp_val" data-latex-placement="t">
 <div class="center">
-<p> <strong>A. Value-to-sales</strong> <strong>B. Cashflow-to-value</strong></p>
-<p><em>Notes:</em> The figure plots the decompositions of changes in aggregate valuations into within-firm and compositional components. The decomposition for value-to-sales is defined in (<a href="#eq:valsale_decomp" data-reference-type="ref" data-reference="eq:valsale_decomp">[eq:valsale_decomp]</a>) and the decomposition for cashflow-to-value in (<a href="#eq:cfval_decomp" data-reference-type="ref" data-reference="eq:cfval_decomp">[eq:cfval_decomp]</a>). See the main text for an explanation. Value is defined as market equity plus book debt, less cash; and cashflows are defined as dividends plus interest payments.</p>
+<p><strong>A. Value-to-sales</strong> <strong>B. Cashflow-to-value</strong></p>
+<p><em>Notes:</em> The figure plots the decompositions of changes in aggregate valuations into within-firm and compositional components. The decomposition for value-to-sales is defined in (2) and the decomposition for cashflow-to-value in (4). See the main text for an explanation. Value is defined as market equity plus book debt, less cash; and cashflows are defined as dividends plus interest payments.</p>
 </div>
 <figcaption>Decompositions of aggregate valuations</figcaption>
 </figure>
 
-Panel A of Figure 3 plots the cumulative change in aggregate value-to-sales since 1970 alongside the cumulative changes attributable to each of the channels in ). While most high-frequency changes in aggregate value-to-sales come from within-firm changes, the cumulative within-firm change has been small. Most of the long-run increase in the aggregate is instead explained by compositional change. In other words, there has been a sizable reallocation of revenues toward high-valuation firms. Reallocation explains the booming market.
+Panel A of Figure 3 plots the cumulative change in aggregate value-to-sales since 1970 alongside the cumulative changes attributable to each of the channels in (2). While most high-frequency changes in aggregate value-to-sales come from within-firm changes, the cumulative within-firm change has been small. Most of the long-run increase in the aggregate is instead explained by compositional change. In other words, there has been a sizable reallocation of revenues toward high-valuation firms. Reallocation explains the booming market.
 
-Notably, the large and positive compositional change in the late 1990s coincided with the M&A wave (Figure 2). This is consistent with existing evidence that acquiring firms have significantly higher valuation ratios than target firms and that the merged value of the target and acquirer is significantly higher than their values before the merger (Andrade et al. 2001; Betton et al. 2008; Eckbo et al. 2026). See Appendix 10.1.3 for a detailed survey of this evidence.
+Notably, the large and positive compositional change in the late 1990s coincided with the M&A wave (Figure 2). This is consistent with existing evidence that acquiring firms have significantly higher valuation ratios than target firms and that the merged value of the target and acquirer is significantly higher than their values before the merger (Andrade et al. 2001; Betton et al. 2008; Eckbo et al. 2026). See Appendix B.1.3 for a detailed survey of this evidence.
 
 The rise in aggregate value-to-sales is not simply about higher profits; aggregate value has also risen relative to *cashflows*. Panel B of Figure 3 plots the analogous decomposition for aggregate cashflow-to-value $D_t/V_t$: $$
 \Delta\frac{D_t}{V_t} = \underbrace{\sum_{i\in\mathcal{I}_{t-1,t}} \biggl(\overline{\frac{V_{it}}{V_t}}\biggr) \times \biggl(\Delta\frac{D_{it}}{V_{it}}\biggr) }_{\textrm{within-firm change}} + \underbrace{\sum_{i\in\mathcal{I}_{t-1,t}}\biggl(\Delta\frac{V_{it}}{V_t}\biggr) \times \biggl(\overline{\frac{D_{it}}{V_{it}}}\biggr)}_{\textrm{compositional change}},
-
+\tag{4}
 $$ where $\mathcal{I}_{t-1,t}$ is the set of firms operating at $t-1$ or $t$. I decompose cashflow-to-value, instead of value-to-cashflow, simply because firm-level value-to-cashflow is undefined in periods with zero cashflows. The conclusion is the same: within firms, valuations have been relatively stable, while high-valuation (low cashflow-to-value) firms have gained substantial market share.
 
-Appendix 10.3 shows that these decomposition results are robust to a number of possible concerns. They continue to hold if we separate out entry and exit (which are small), if we use a five-year horizon instead of annual, if we consider only equity values and dividends, and if we use alternative definitions of cashflows that include net share repurchases. Moreover, Appendix 10.3 also studies the implications of the above facts for R&D-to-sales, a common measure of innovation in the literature. High-valuation firms also have high R&D-to-sales ratios, and there has been a corresponding reallocation of sales toward high-R&D-to-sales firms, which has increased the aggregate ratio.
+Appendix B.3 shows that these decomposition results are robust to a number of possible concerns. They continue to hold if we separate out entry and exit (which are small), if we use a five-year horizon instead of annual, if we consider only equity values and dividends, and if we use alternative definitions of cashflows that include net share repurchases. Moreover, Appendix B.3 also studies the implications of the above facts for R&D-to-sales, a common measure of innovation in the literature. High-valuation firms also have high R&D-to-sales ratios, and there has been a corresponding reallocation of sales toward high-R&D-to-sales firms, which has increased the aggregate ratio.
 
 ## Examining alternative explanations 
 
@@ -136,17 +135,17 @@ The main result of this paper will be that declining innovation productivity can
 
 One possible explanation of declining R&D is that R&D has been outsourced to private firms, which then get acquired by public firms, meaning that the decline in R&D and the rise in M&A are really just driven by selection into public markets. While we are limited by the lack of valuation data for private firms, there are available data on R&D spending and M&A exits of private firms. I use these data to test two predictions.
 
-First, if R&D has been outsourced to private firms, then we should see that the R&D intensity of private firms has grown by more than that of public firms, offsetting the aggregate decline. Appendix Figure 22 plots the time series of R&D-to-output in the U.S., inclusive of all firms, both public and private. The trend in this total R&D intensity is remarkably similar to the ratio of R&D-to-sales among public firms. In fact, the economy-wide measure increased by *less* than the public-firm measure. There is, therefore, no evidence of a shift in R&D activity toward non-listed firms.
+First, if R&D has been outsourced to private firms, then we should see that the R&D intensity of private firms has grown by more than that of public firms, offsetting the aggregate decline. Appendix Figure B.10 plots the time series of R&D-to-output in the U.S., inclusive of all firms, both public and private. The trend in this total R&D intensity is remarkably similar to the ratio of R&D-to-sales among public firms. In fact, the economy-wide measure increased by *less* than the public-firm measure. There is, therefore, no evidence of a shift in R&D activity toward non-listed firms.
 
-A second prediction of outsourcing to private firms is an increase in the share of M&A spending by public firms on acquisitions of private targets. Appendix Figure 22 reports the share of public firms' total M&A spending on public versus private targets over time. These shares exhibit no trend, evidence against the story that public firms are increasingly growing by buying up private ideas.[^25]
+A second prediction of outsourcing to private firms is an increase in the share of M&A spending by public firms on acquisitions of private targets. Appendix Figure B.10 reports the share of public firms' total M&A spending on public versus private targets over time. These shares exhibit no trend, evidence against the story that public firms are increasingly growing by buying up private ideas.[^25]
 
 #### Was the reallocation within or between industries?
 
 A possible explanation for the reallocation-driven stock-market boom is a reallocation of economic activity between industries. For example, perhaps the high-growth tech sector outgrew the lower-growth construction sector due to changing preferences or technologies. If this is the case, then declining innovation productivity within firms could be a separate phenomenon that has nothing to do with the reallocation to high-growth firms.
 
-To test this hypothesis, I re-run the decompositions ) and ) at the industry level instead of the firm level. If the reallocation was mainly between industries, then we should see that most of the aggregate change is explained by compositional changes, as in the firm-level decompositions. If instead the reallocation was mainly between firms *within* industries, then most of the changes will come from industry-level changes. Appendix 10.5.1 reports the results. In all cases, only a small proportion of the aggregate change is explained by a reallocation between sectors, meaning that the reallocation was mainly *within* sectors.
+To test this hypothesis, I re-run the decompositions (2) and (4) at the industry level instead of the firm level. If the reallocation was mainly between industries, then we should see that most of the aggregate change is explained by compositional changes, as in the firm-level decompositions. If instead the reallocation was mainly between firms *within* industries, then most of the changes will come from industry-level changes. Appendix B.5.1 reports the results. In all cases, only a small proportion of the aggregate change is explained by a reallocation between sectors, meaning that the reallocation was mainly *within* sectors.
 
-Given that the reallocation was within industries, we can exploit cross-industry variation to test this paper's hypothesis. If declining innovation productivity is indeed behind the trends in R&D, M&A, and valuations, then those industries more exposed ex ante to the aggregate decline should have been differentially affected ex post. Appendix 10.5.2 shows that this was the case: industries with higher R&D-to-sales in 1975--85 subsequently saw larger declines in R&D-to-value and larger increases in industry M&A and valuations. Most importantly, the differential rise in valuations came mainly from a compositional change within these sectors, not from within-firm changes.
+Given that the reallocation was within industries, we can exploit cross-industry variation to test this paper's hypothesis. If declining innovation productivity is indeed behind the trends in R&D, M&A, and valuations, then those industries more exposed ex ante to the aggregate decline should have been differentially affected ex post. Appendix B.5.2 shows that this was the case: industries with higher R&D-to-sales in 1975--85 subsequently saw larger declines in R&D-to-value and larger increases in industry M&A and valuations. Most importantly, the differential rise in valuations came mainly from a compositional change within these sectors, not from within-firm changes.
 
 # Model 
 
@@ -160,20 +159,20 @@ The economy is populated by a mass $L_t$ of individuals with population growth r
 
 Individuals have identical log utility over consumption $c_t$ and constant-Frisch disutility over labor hours $l_t$. The lifetime utility of an individual takes the form $$
 U_t \equiv \mathbb{E}_t\left[\int_0^\infty e^{-\rho\tau}\left(\log{c_{t+\tau}}-\chi\frac{l_{t+\tau}^{1+1/\zeta}}{1+1/\zeta}\right)d\tau\right],
-
+\tag{5}
 $$ where $\rho$ is the rate of time preference (impatience). Log utility corresponds to an elasticity of intertemporal substitution (EIS) of one. The parameter $\chi$ governs the overall disutility of working; the Frisch elasticity $\zeta$ governs the sensitivity of labor supply to changes in wages.
 
 #### Demand for goods (market structure)
 
 An individual's total consumption $c_t$ is a bundle of differentiated goods. In particular, firms produce a mass $N_t$ of varieties, indexed $j$. The individual's final demand for quantities $c_{jt}$ of these goods are then aggregated as $$
 c_t \equiv \left(\int_0^{N_t}c_{jt}^{1-1/\eta} dj\right)^{1/(1-1/\eta)},
-
+\tag{6}
 $$ subject to the budget constraint and taking each good's price as given. The parameter $\eta$ is the elasticity of substitution between varieties: the higher is $\eta$, the more substitutable.
 
 Within variety $j$, $m_{jt}\in\mathbb{N}$ firms, indexed $i$, possess a blueprint to produce the good. The household views these blueprints as perfect substitutes, but with potentially heterogeneous qualities, denoted $q_{ijt}$. Hence, the total consumption of good $j$ is the sum $$
 c_{jt} \equiv \sum_{i=1}^{m_{jt}}q_{ijt}c_{ijt},
-
-$$ where $c_{ijt}$ is the quantity of firm $i$'s output consumed. Demand ) and ) will ultimately determine the competitive structure of product markets.
+\tag{7}
+$$ where $c_{ijt}$ is the quantity of firm $i$'s output consumed. Demand (6) and (7) will ultimately determine the competitive structure of product markets.
 
 #### Labor supply
 
@@ -193,23 +192,23 @@ There is a continuum of firms, indexed $i$, with mass $M_t$. Each firm employs l
 
 #### Firm value
 
-Let $\Pi_{it}$ denote the operating profits of the firm and $w_{{\rm x}t}X_{it}$ its total expenditure on skilled labor for R&D and M&A. Dividends are the total cashflows paid to owners. Before an acquisition, the cashflow is $$
+Let $\Pi_{it}$ denote the operating profits of the firm and $w_{{\rm x}t}X_{it}$ its total expenditure on skilled labor for R&D and M&A. Dividends are the total cashflows paid to owners, $$
 D_{it} = \Pi_{it} - w_{{\rm x}t}X_{it}.
-$$ Upon an acquisition, it is the deal price. The firm's objective is to maximize the present value of its dividends: $$
-V_{it} \equiv \mathbb{E}_t\left[\int_0^\infty\frac{\xi_{t+\tau}}{\xi_t}D_{i,t+\tau}d\tau\right],
-
-$$ where $\xi_t$ is the state-price density of the household. The value-maximization problem has two parts. The first is the static profit maximization, in which the firm produces its current set of products. The second is the dynamic investment decision, in which the firm hires skilled labor for R&D and M&A.
+$$ The firm's objective is to maximize the present value of its dividends: $$
+V_{it} \equiv \mathbb{E}_t\left[\int_t^{t_{\rm m}}\frac{\xi_s}{\xi_t}D_{is}ds\right] + \mathbb{E}_t\left[\frac{\xi_{t_{\rm m}}}{\xi_t}V_{it_{\rm m}}\right],
+\tag{9}
+$$ where $\xi_t$ is the state-price density of the household, $t_{\rm m}$ is the time of the next M&A purchase or sale, and $V_{it_{\rm m}}$ is the new net value after the deal. The value-maximization problem has two parts. The first is the static profit maximization, in which the firm produces its current set of products. The second is the dynamic investment decision, in which the firm hires skilled labor for R&D and M&A.
 
 #### Production and profits
 
 Firm $i$ has blueprints to produce $n_{it}\in\mathbb{N}$ varieties. The firm employs labor to produce variety $j$ according to the linear production function[^27] $$
 Y_{ijt} = a_iL_{ijt}, \quad j\in\{1,\dots,n_{it}\},
-
+\tag{10}
 $$ where the idiosyncratic productivity type $a_i$ can take a low value $a_\ell$ or a high value $a_h$. A firm's productivity type is fixed over its life; Section 7 discusses implications of relaxing this assumption by allowing for stochastic switching between productivity types.
 
 Each blueprint has associated with it a set of characteristics, including its quality $q_{ijt}$ and the qualities and productivities of competitors. Given these characteristics, firms internalize the demand curves of households and engage in Bertrand competition (i.e., choose prices $\{p_{ijt}\}$).[^28] All firms pay a common production wage $w_{{\rm p}t}$. Hence, a firm with $n_{it}$ products earns operating profits $$
 \Pi_{it} = \max_{\{p_{ijt}\}}\sum_{j=1}^{n_{it}} \left(p_{ijt}Y_{ijt} - w_{{\rm p}t}L_{ijt}\right),
-
+\tag{11}
 $$ where $Y_{ijt}$ and $L_{ijt}$ depend on prices and product characteristics due to household demand.
 
 #### Innovation (R&D)
@@ -218,10 +217,10 @@ Firms can come up with new ideas in two ways, each corresponding to its own R&D 
 
 The R&D technologies combine skilled labor, hired at the wage $w_{{\rm x}t}$, with the firm's existing knowledge stock $n_{it}$ to probabilistically yield a new idea. Specifically, an $n$-product firm that allocates $X_{{\rm q}it}$ units of labor to quality innovation will successfully invent a blueprint with Poisson intensity $$
 \alpha\varphi X_{{\rm q}it}^\varepsilon n_{it}^{1-\varepsilon}.
-
+\tag{12}
 $$ Likewise, a firm allocating $X_{{\rm n}it}$ units to new-variety creation will succeed with intensity $$
 (1-\alpha)\varphi X_{{\rm n}it}^\varepsilon n_{it}^{1-\varepsilon}.
-
+\tag{13}
 $$ These idea-production functions capture the fact that R&D generates new ideas by building on existing ideas. The parameter $\varepsilon\in(0,1)$ governs the importance of researchers in this process; $\varepsilon<1$ implies decreasing marginal returns to research inputs. The parameter $\varphi$ represents *innovation productivity*, the total factor productivity of R&D. Higher $\varphi$ means that it is easier to come up with new ideas in any form. Finally, $\alpha\in(0,1)$ determines the relative productivities of quality improvements over new varieties. I refer to $\alpha$ as the creative destruction parameter, because it increases the extent to which innovation negatively affects incumbent firms' current profits.[^29]
 
 Quality improvements are fixed increments $\lambda>1$ over the current quality of the target firm's blueprint: if firm $i$ improves on the blueprint for good $j$ owned by firm $i'$, then this new blueprint has quality $q_{ijt}=\lambda q_{i'jt}$. The firm identifies an existing blueprint on which to improve by random search, meaning that the probability of improving on a blueprint with a given set of characteristics equals the fraction of blueprints with those characteristics currently in production.[^30] Each new variety has quality $q_{jt}=\lambda Q_t$, where $Q_t$ is the current average quality of blueprints, defined below.
@@ -230,8 +229,8 @@ Quality improvements are fixed increments $\lambda>1$ over the current quality o
 
 Firms can also hire from the pool of skilled laborers in order to identify and acquire blueprints from other firms.[^31] In particular, each firm has access to an M&A technology, analogous to the R&D technologies, with which they can hire $X_{{\rm m}it}$ units of labor to search for an existing idea. The investment in M&A search successfully finds a target with Poisson intensity[^32] $$
 \psi X_{{\rm m}it}^\varepsilon n_{it}^{1-\varepsilon}.
-
-$$ This M&A search function is purposely defined to have the same form as the R&D technologies ) and ), in order to focus comparison between the relative productivities $\varphi$ and $\psi$. It would, for example, be equivalent to have an M&A search technology that is linear in $X_{\rm m}$ but subject to an appropriately scaled convex adjustment cost.
+\tag{14}
+$$ This M&A search function is purposely defined to have the same form as the R&D technologies (12) and (13), in order to focus comparison between the relative productivities $\varphi$ and $\psi$. It would, for example, be equivalent to have an M&A search technology that is linear in $X_{\rm m}$ but subject to an appropriately scaled convex adjustment cost.
 
 Like quality innovations, acquisition is undirected and hence determined by the distribution of blueprints in the economy. Once a firm successfully identifies a target blueprint, it enters into a negotiation with the target firm. Specifically, the two parties engage in a Nash bargaining game in which they decide on a deal price. Letting $v_{\rm buyer}$ and $v_{\rm target}$ denote the private values of the idea to the buyer and seller, respectively, the deal price solves $$
 v_{\rm m} = \underset{v}{\operatorname{argmax}} \left\{(v_{\rm buyer}-v)^\varrho(v-v_{\rm target})^{1-\varrho}\right\}.
@@ -239,7 +238,7 @@ $$ The bargaining power of the acquirer is increasing in the parameter $\varrho\
 
 #### Entry and exit
 
-Skilled laborers start new firms by creating their own new ideas. I assume that these entrepreneurs have access to the same idea-creation technologies ) and ) as a single-product incumbent ($n=1$). Before investing in this technology, the entrepreneur knows the productivity type $a_i$, which is high with probability $\omega_h=\omega$ or low with probability $\omega_\ell=1-\omega$. The opportunity cost of a skilled laborer doing entrepreneurial research is the foregone skilled wage that could be received by working for an incumbent. They can also hire outside researchers if necessary.
+Skilled laborers start new firms by creating their own new ideas. I assume that these entrepreneurs have access to the same idea-creation technologies (12) and (13) as a single-product incumbent ($n=1$). Before investing in this technology, the entrepreneur knows the productivity type $a_i$, which is high with probability $\omega_h=\omega$ or low with probability $\omega_\ell=1-\omega$. The opportunity cost of a skilled laborer doing entrepreneurial research is the foregone skilled wage that could be received by working for an incumbent. They can also hire outside researchers if necessary.
 
 If a single-product firm loses its last good, either because of creative destruction or because it was acquired, then that firm ceases to operate. For convenience, I assume that even if a firm ceases operations, its blueprint still exists and incumbents recognize the threat of re-entry.[^33]
 
@@ -269,11 +268,11 @@ Before proceeding, I impose that the size of quality innovations is larger than 
 
 ## Equilibrium conditions 
 
-I next lay out the conditions for a balanced-growth equilibrium. Given that the ultimate goal is to study growth and market valuations, I focus on these aspects of the equilibrium and relegate other details to the full derivation in Appendix 11, which also deals with the transition path.
+I next lay out the conditions for a balanced-growth equilibrium. Given that the ultimate goal is to study growth and market valuations, I focus on these aspects of the equilibrium and relegate other details to the full derivation in Appendix C, which also deals with the transition path.
 
 #### Production and profits
 
-Firms choose prices subject to household demand )--) to maximize operating profits ). Under Bertrand competition, only the firm with the lowest quality-adjusted marginal cost $w_{{\rm p}t}/(a_iq_{ijt})$ will produce variety $j$. We call this producer the *leader* and index it by $i_1$; we call the firm with the next lowest cost the *follower* with index $i_2$. The leader sets its price either to maximize its monopoly profits or, if necessary, to dissuade the follower from producing. This implies the markup $$
+Firms choose prices subject to household demand (6)--(7) to maximize operating profits (11). Under Bertrand competition, only the firm with the lowest quality-adjusted marginal cost $w_{{\rm p}t}/(a_iq_{ijt})$ will produce variety $j$. We call this producer the *leader* and index it by $i_1$; we call the firm with the next lowest cost the *follower* with index $i_2$. The leader sets its price either to maximize its monopoly profits or, if necessary, to dissuade the follower from producing. This implies the markup $$
 \mu_{ijt} \equiv \frac{p_{ijt}}{w_{{\rm p}t}/a_i} = \min\left\{\frac{\eta}{\eta-1},\frac{a_{i_1}q_{i_1jt}}{a_{i_2}q_{i_2jt}}\right\}.
 $$ The term $\eta/(\eta-1)$ is the monopoly markup: the optimal markup in the presence of no competitor. The term $(a_{i_1}q_{i_1jt})/(a_{i_2}q_{i_2jt})$ is the marginal-cost advantage of the leader: if the marginal-cost advantage is sufficiently small, then the leader must engage in limit pricing by setting its quality-adjusted price equal to the quality-adjusted marginal cost of the follower.
 
@@ -281,31 +280,31 @@ This solution implies six possible market structures, comprised of two leader pr
 
 Each product can then be fully summarized by its market structure $\{i_1,i_2\}$ and its relative quality $\hat{q}\equiv\log(q_{jt}/Q_t)$; moreover, the distribution of blueprint characteristics $\{i_1,i_2,\hat{q}\}$ is stationary. Profits on a given product scale with per-capita output as[^36] $$
 \Pi_{ijt} = \pi_{i_1i_2\hat{q}}\frac{Y_t}{L_t}, \quad\textrm{where}\quad \pi_{i_1i_2\hat{q}}\propto\left(1-\frac{1}{\mu_{i_1i_2}}\right)\left(\frac{a_{i_1}}{\mu_{i_1i_2}}\right)^{\eta-1}e^{(\eta-1)\hat{q}},
-
+\tag{17}
 $$ up to a constant of proportionality that depends on the stationary distribution. High leader productivity and relative quality raise revenues, while high markups raise profit margins. Proposition 1 below will establish that profits are strictly higher for high-productivity firms ($\pi_{hi_2\hat{q}}>\pi_{\ell i_2\hat{q}}$).
 
 #### Firm's rescaled problem
 
 A key step in solving the balanced-growth equilibrium is appropriately rescaling the equilibrium conditions. Most importantly, it can be shown that a firm's market value is additively separable across blueprints and linear in per-capita output: $$
 V_{it} = \sum_{j=1}^{n_{it}}V_{ijt}, \quad\textrm{where}\quad V_{ijt} = v_{i_1i_2\hat{q}}\frac{Y_t}{L_t}.
-
-$$ The constants $v_{i_1i_2\hat{q}}$ denote the rescaled market value of a blueprint with those characteristics. The separability in ) means that the equilibrium can be solved in terms of blueprint values $\{v_{i_1i_2\hat{q}}\}$ instead of firm values. Before characterizing the solution for these blueprint values, let us derive firms' optimal R&D and M&A policies, taking blueprint values as given.
+\tag{18}
+$$ The constants $v_{i_1i_2\hat{q}}$ denote the rescaled market value of a blueprint with those characteristics. The separability in (18) means that the equilibrium can be solved in terms of blueprint values $\{v_{i_1i_2\hat{q}}\}$ instead of firm values. Before characterizing the solution for these blueprint values, let us derive firms' optimal R&D and M&A policies, taking blueprint values as given.
 
 #### R&D policies
 
-The firm allocates $X_{{\rm n}it}$ skilled laborers to new-variety creation ) and $X_{{\rm q}it}$ to quality innovation ) at the skilled wage $w_{{\rm x}t}$. The optimal number of research hours employed for new-variety creation equates the marginal cost of research with its *marginal value product*: $$
+The firm allocates $X_{{\rm n}it}$ skilled laborers to new-variety creation (13) and $X_{{\rm q}it}$ to quality innovation (12) at the skilled wage $w_{{\rm x}t}$. The optimal number of research hours employed for new-variety creation equates the marginal cost of research with its *marginal value product*: $$
 w_{{\rm x}t}= \underbrace{\varepsilon(1-\alpha)\varphi (n_{it}/X_{{\rm n}it})^{1-\varepsilon}}_{\textrm{marginal product of research}} \times \underbrace{ \bar{v}_{{\rm n}it} }_{\textrm{marginal value}}.
-
-$$ The blueprint values in ) and the assumption that new varieties have initial quality $q_{jt}=\lambda Q_t$ imply that the marginal value of successful new-variety innovation equals $$
+\tag{19}
+$$ The blueprint values in (18) and the assumption that new varieties have initial quality $q_{jt}=\lambda Q_t$ imply that the marginal value of successful new-variety innovation equals $$
 \bar{v}_{{\rm n}it} = \bar{v}_{{\rm n}i_1}\frac{Y_t}{L_t}, \quad\textrm{where}\quad \bar{v}_{{\rm n}i_1} = v_{i_1\varnothing,\log\lambda}.
 $$ Likewise, the skilled wage grows with per-capita output: $w_{{\rm x}t} = \hat{w}_{\rm x}Y_t/L_t$. These facts imply $$
 x_{{\rm n}i_1} \equiv \frac{X_{{\rm n}it}}{n_{it}} = \left(\frac{\varepsilon(1-\alpha)\varphi\bar{v}_{{\rm n}i_1}}{\hat{w}_{\rm x}}\right)^{1/(1-\varepsilon)}.
-
+\tag{21}
 $$ Fixing the wage $\hat{w}_{\rm x}$, the firm spends relatively more on new-variety R&D if the technology is more productive ($(1-\alpha)\varphi$ is high) or the resulting blueprint is more valuable ($\bar{v}_{{\rm n}i_1}$ is high). This is crucial to understanding the relation between R&D and valuations: holding technology $\varphi$ fixed, increasing market values (e.g., due to lower discount rates or higher profits) raises R&D spending.
 
 By the exact same logic, the optimal allocation to quality innovations is $$
 x_{{\rm q}i_1} \equiv \frac{X_{{\rm q}it}}{n_{it}} = \left(\frac{\varepsilon\alpha\varphi\bar{v}_{{\rm q}i_1}}{\hat{w}_{\rm x}}\right)^{1/(1-\varepsilon)},
-
+\tag{22}
 $$ where $\bar{v}_{{\rm q}i_1}$ is the expected value of a blueprint from successful quality innovation.[^37] We see that overall innovation productivity $\varphi$ and the common levels of market valuations and skilled wages increase spending on both types of R&D, while $\alpha$ is the key determinant of relative levels.
 
 The policies of entrepreneurs---skilled laborers working to come up with new ideas and firms---are identical to those of single-product firms. Specifically, each skilled laborer of prospective type $a_i$ dedicates $\{x_{{\rm En}i},x_{{\rm Eq}i}\}=\{x_{{\rm n}i},x_{{\rm q}i}\}$ labor hours to entrepreneurial efforts.
@@ -316,7 +315,7 @@ High-productivity firms are more profitable producers and thus ascribe a higher 
 v_{{\rm m}i_2\hat{q}} = \underset{v}{\operatorname{argmax}} \left\{(v_{hi_2\hat{q}}-v)^\varrho(v-v_{\ell i_2\hat{q}})^{1-\varrho}\right\} = \varrho v_{\ell i_2\hat{q}} + (1-\varrho)v_{hi_2\hat{q}}.
 $$ The buyer gets a fraction $\varrho$ of the surplus $v_{hi_2\hat{q}}-v_{\ell i_2\hat{q}}$ and the seller gets the remaining $1-\varrho$.
 
-In order for this deal to take place, the high-productivity firm must first successfully find a low-productivity blueprint. The skilled wage paid to M&A search is the same as that paid to researchers, so the optimal allocation to the M&A search technology ) is $$
+In order for this deal to take place, the high-productivity firm must first successfully find a low-productivity blueprint. The skilled wage paid to M&A search is the same as that paid to researchers, so the optimal allocation to the M&A search technology (14) is $$
 x_{{\rm m}i_1} \equiv \frac{X_{{\rm m}it}}{n_{it}} = \left(\frac{\varepsilon\psi\bar{v}_{{\rm m}i_1}}{\hat{w}_{\rm x}}\right)^{1/(1-\varepsilon)},
 $$ where $\bar{v}_{{\rm m}i_1}$ is the expected value of the acquired blueprint *net* of the deal price, $$
 \bar{v}_{{\rm m}i_1} = \begin{cases}
@@ -331,20 +330,20 @@ Aggregate output (and consumption) equals $$
 Y_t = A_tL_{{\rm p}t},
 $$ where total-factor productivity (TFP, also output per labor hour) is defined as $$
 A_t \equiv \underbrace{N_t^{1/(\eta-1)}}_{\textrm{variety}} \hphantom\times\hphantom \underbrace{Q_t}_{\textrm{quality}} \hphantom\times \underbrace{\bar{a}}_{\textrm{productivity}} \times \underbrace{\Omega}_{\textrm{static misalloc.}}.
-
+\tag{27}
 $$ The first two components---the love-of-variety $N_t^\frac{1}{\eta-1}$ and average quality $Q_t\equiv(\frac{1}{N_t}\int_0^{N_t}q_{jt}^{\eta-1}dj)^\frac{1}{\eta-1}$---grow over time through innovation, while the latter two are level shifters determined by the allocation of resources.[^38] Specifically, $\bar{a}\in[a_\ell,a_h]$ is the average productivity of current producers, equal to $a_\ell$ if all producers are low-productivity and $a_h$ if all are high-productivity. The term $\Omega\in(0,1]$ summarizes the static misallocation of production labor across products due to heterogeneous markups (Peters 2020). It equals one if and only if all products have the same markup. A higher average *level* of markups does not reduce TFP, but it does reduce output per capita $Y_t/L_t$ by reducing the supply of production labor $L_{{\rm p}t}/L_t$, as markups suppress wages and workers respond by supplying less labor. Note that the level components $\{\bar{a},\Omega,L_{{\rm p}t}/L_t\}$ are constant in a balanced-growth equilibrium, but will change along a transition path, affecting the growth rate temporarily.
 
 Before deriving the growth rate of per-capita output $y_t=Y_t/L_t$, let us establish some notation. Define a firm's new-variety-creation intensity as $$
 \Phi_{{\rm n}i} \equiv \frac{(1-\alpha)\varphi X_{{\rm n}it}^\varepsilon n_{it}^{1-\varepsilon}}{n_{it}} = (1-\alpha)\varphi x_{{\rm n}i_1}^\varepsilon.
-$$ Define $\Phi_{{\rm q}i}$ and $\Psi_i$ analogously for quality innovation and M&A search, respectively. Lastly, define $\nu_i \equiv \omega_i\bar{s}L_t/N_t$ as the number of potential new type-$a_i$ entrants per existing blueprint (where, again, $\omega_h=\omega$ and $\omega_\ell=1-\omega$). On the balanced-growth path, ) then implies the economic growth rate $$
+$$ Define $\Phi_{{\rm q}i}$ and $\Psi_i$ analogously for quality innovation and M&A search, respectively. Lastly, define $\nu_i \equiv \omega_i\bar{s}L_t/N_t$ as the number of potential new type-$a_i$ entrants per existing blueprint (where, again, $\omega_h=\omega$ and $\omega_\ell=1-\omega$). On the balanced-growth path, (27) then implies the economic growth rate $$
 g_y \equiv \frac{\dot{y}_t}{y_t}= \frac{1}{\eta-1}g_N + g_Q,
-
+\tag{29}
 $$ where new-variety growth equals $$
 g_N \equiv \frac{\dot{N}_t}{N_t} = \Phi_{{\rm n}h}(f_h+\nu_h) + \Phi_{{\rm n}\ell}(f_\ell+\nu_\ell)
 $$ and where quality growth is $$\begin{align}
-g_Q &\equiv \frac{\dot{Q}_t}{Q_t} = \frac{\lambda^{\eta-1}-1}{\eta-1}(g_N+\delta),\\
+g_Q &\equiv \frac{\dot{Q}_t}{Q_t} = \frac{\lambda^{\eta-1}-1}{\eta-1}(g_N+\delta),\tag{31}\\
 \delta &\equiv \Phi_{{\rm q}h}(f_h+\nu_h) + \Phi_{{\rm q}\ell}(f_\ell+\nu_\ell).
-\end{align}$$ The intensity $\delta$ is the rate of *creative destruction*, the intensity with which incumbents and entrants innovate upon existing blueprints. The rate $\delta$ is increasing in the creative destruction parameter $\alpha$. Quality growth ) is increasing in $g_N$ because new varieties have above-average quality. The larger the quality innovations $\lambda$, the faster the rate of quality growth.
+\end{align}$$ The intensity $\delta$ is the rate of *creative destruction*, the intensity with which incumbents and entrants innovate upon existing blueprints. The rate $\delta$ is increasing in the creative destruction parameter $\alpha$. Quality growth (31) is increasing in $g_N$ because new varieties have above-average quality. The larger the quality innovations $\lambda$, the faster the rate of quality growth.
 
 On a balanced-growth path, $L_t/N_t$ is constant, so variety growth is equal to population growth ($g_N=g_L$). In other words, this is a semi-endogenous growth model in the very long run. Higher innovation incentives---due, for example, to high innovation productivity or high market valuations---will materialize mainly as higher R&D spending and more varieties per capita $N_t/L_t$, not a higher growth rate. On a transition path, however, changes in incentives will affect growth and can be extremely large and persistent. This will be the case in the quantitative results in Section 5.
 
@@ -356,7 +355,7 @@ $$ The product value represents the present value of profits directly generated 
 r_f = \rho + g_y.
 $$ The coefficients $\{v_{i_1i_2}^{\rm P},v_{i_1}^{\rm G}\}$ are characterized by a system of Hamilton-Jacobi-Bellman (HJB) equations. The HJBs for product values are $$
 \underbrace{\rho v_{i_1i_2}^{\rm P}}_{\textrm{discount}} = \underbrace{\pi_{i_1i_2}}_{\textrm{profits}} + \underbrace{\mathbb{I}_{i_1=\ell}\Psi_hf_h(1-\varrho)(v_{hi_2}^{\rm P}-v_{\ell i_2}^{\rm P})}_{\textrm{M\&A exit}} - \underbrace{ \delta v_{i_1i_2}^{\rm P} }_{\textrm{creat. destr.}} - \underbrace{(\eta-1)g_Qv_{i_1i_2}^{\rm P}}_{\textrm{quality depr.}}.
-
+\tag{35}
 $$ Product values are increasing in profits and, for low-productivity firms, the possibility of being acquired at a premium; they are decreasing in the risk of creative destruction $\delta$ and in the rate of relative quality depreciation $(\eta-1)g_Q$. The HJBs for growth values are $$\begin{multline}
 \underbrace{\rho v_{i_1}^{\rm G}}_{\textrm{discount}} = \underbrace{\Phi_{{\rm n}i_1}\bar{v}_{{\rm n}i_1}}_{\textrm{new variety}} +\underbrace{ \Phi_{{\rm q}i_1}\bar{v}_{{\rm q}i_1}}_{\textrm{quality innov.}} + \underbrace{\Psi_{i_1}\bar{v}_{{\rm m}i_1}}_{\textrm{acquisition}} - \underbrace{\hat{w}_{\rm x}(x_{{\rm n}i_1}+x_{{\rm q}i_1}+x_{{\rm m}i_1})}_{\textrm{expenditures}} \\
 + \underbrace{\mathbb{I}_{i_1=\ell}\Psi_hf_h(1-\varrho)(v_h^{\rm G}-v_\ell^{\rm G})}_{\textrm{M\&A exit}} - \underbrace{ \delta v_{i_1}^{\rm G} }_{\textrm{creat. destr.}}
@@ -371,17 +370,17 @@ The KFEs follow from the fact that the net flow of blueprints equals $$
 \dot{N}_{i_1i_2\hat{q}t} = N_t\dot{f}_{i_1i_2\hat{q}t} + \dot{N}_tf_{i_1i_2\hat{q}t} = g_NN_tf_{i_1i_2\hat{q}},
 $$ where the second equality imposes a stationary distribution. This net flow equals the sum of constituent flows from R&D and M&A. For monopoly products ($i_2=\varnothing$), the KFEs are $$
 \underbrace{g_Nf_{i_1\varnothing\hat{q}}}_{\textrm{net flow}} = \underbrace{[\partial_{\hat{q}}f_{i_1\varnothing\hat{q}}]g_Q}_{\textrm{quality depr.}} + \underbrace{\Phi_{{\rm n}i_1}(f_{i_1}+\nu_{i_1})\mathbb{I}_{\hat{q}=\log\lambda}}_{\textrm{new varieties}}+ \underbrace{(\mathbb{I}_{i_1=h}-\mathbb{I}_{i_1=\ell})\Psi_hf_hf_{\ell\varnothing\hat{q}}}_{\textrm{acquisitions}} - \underbrace{ \delta f_{i_1\varnothing\hat{q}} }_{\textrm{creat.~destr.}},
-
+\tag{38}
 $$ where $\mathbb{I}_{\hat{q}=\log\lambda}$ is a Dirac delta. Blueprints for monopoly products flow in and out due to quality depreciation, new-variety creation, and creative destruction. The term captioned "acquisitions" represents the flows from high-productivity firms buying low-productivity monopoly products---note the asymmetry in $i_1$. The KFEs for competitive markets ($i_2\in\{h,\ell\}$) are $$\begin{multline}
 \underbrace{g_Nf_{i_1i_2\hat{q}}}_{\textrm{net flow}} = \underbrace{[\partial_{\hat{q}}f_{i_1i_2\hat{q}}]g_Q}_{\textrm{quality depr.}} + \underbrace{\Phi_{{\rm q}i_1}(f_{i_1}+\nu_{i_1})(f_{i_2h,\hat{q}-\log\lambda}+f_{i_2\ell,\hat{q}-\log\lambda}+f_{i_2\varnothing,\hat{q}-\log\lambda})}_{\textrm{quality innovations}} \\
 + \underbrace{(\mathbb{I}_{i_1=h}-\mathbb{I}_{i_1=\ell})\Psi_hf_hf_{\ell i_2\hat{q}}}_{\textrm{acquisitions}} - \underbrace{ \delta f_{i_1i_2\hat{q}} }_{\textrm{creat.~destr.}}.
 
-\end{multline}$$ The only difference from ) is that, instead of inflows from new varieties, there are inflows from quality innovations on incumbent firms' blueprints.
+\end{multline}$$ The only difference from (38) is that, instead of inflows from new varieties, there are inflows from quality innovations on incumbent firms' blueprints.
 
 The total type-$a_{i_1}$ blueprint share $f_{i_1}=N_{i_1t}/N_t$ is the main determinant of total revenue and value shares in the economy. Aggregating the KFEs across $i_2$ and $\hat{q}$ implies that the total type-$a_{i_1}$ blueprint share satisfies $$
 \underbrace{g_Nf_{i_1}}_{\textrm{net flow}} = \underbrace{\Phi_{{\rm n}{i_1}}(f_{i_1}+\nu_{i_1})}_{\textrm{new varieties}} + \underbrace{\Phi_{{\rm q}{i_1}}(f_{i_1}+\nu_{i_1}) - \delta f_{i_1}}_{\textrm{net quality innovations}} + \underbrace{(\mathbb{I}_{i_1=h}-\mathbb{I}_{i_1=\ell})\Psi_hf_hf_\ell}_{\textrm{acquisitions}}.
-
-$$ This aggregated KFE displays the key forces driving the total high-productivity blueprint share $f_h$. On the one hand, $f_h$ will be driven up by the fact that these firms do more R&D ($\Phi_h>\Phi_\ell$) and that M&A is asymmetric (the last term of )). On the other hand, $f_h$ will be lower if fewer entrepreneurs are high-productivity to begin with ($\omega_h<\omega_\ell$, so $\nu_h<\nu_\ell$).
+\tag{40}
+$$ This aggregated KFE displays the key forces driving the total high-productivity blueprint share $f_h$. On the one hand, $f_h$ will be driven up by the fact that these firms do more R&D ($\Phi_h>\Phi_\ell$) and that M&A is asymmetric (the last term of (40)). On the other hand, $f_h$ will be lower if fewer entrepreneurs are high-productivity to begin with ($\omega_h<\omega_\ell$, so $\nu_h<\nu_\ell$).
 
 ## Two key equilibrium properties 
 
@@ -405,9 +404,9 @@ In equilibrium, high-productivity firms endogenously arise as high-profit, high-
  v_{hi_2}^{\rm P} > v_{\ell i_2}^{\rm P} \quad\textrm{and}\quad v_h^{\rm G} > v_\ell^{\rm G}, \quad\textrm{so}\quad v_{hi_2\hat{q}} > v_{\ell i_2\hat{q}}.
  $$*
 
-See Appendix 11.6 for a proof. The first statement simply follows from the fact that high-productivity firms are, by assumption, able to produce the same blueprint at a lower marginal cost. The second and third facts follow from the first. Because high-productivity firms earn higher profits, their future growth opportunities are also more profitable. They hence expect a higher present value from successfully innovating, and choose a higher R&D intensity (recall the first-order condition )). High-productivity firms are therefore not just more profitable today; they also have higher expected *growth rates*, and, in turn, tend to have higher valuations relative to sales and cashflows. Put another way, static productivity differences $a_h/a_\ell$ are compounded in present value terms.
+See Appendix C.6 for a proof. The first statement simply follows from the fact that high-productivity firms are, by assumption, able to produce the same blueprint at a lower marginal cost. The second and third facts follow from the first. Because high-productivity firms earn higher profits, their future growth opportunities are also more profitable. They hence expect a higher present value from successfully innovating, and choose a higher R&D intensity (recall the first-order condition (19)). High-productivity firms are therefore not just more profitable today; they also have higher expected *growth rates*, and, in turn, tend to have higher valuations relative to sales and cashflows. Put another way, static productivity differences $a_h/a_\ell$ are compounded in present value terms.
 
-Only high-productivity firms choose to invest in M&A search. A high-productivity firm ascribes a strictly higher valuation to every blueprint, and is therefore willing to buy a low-productivity firm's blueprint at a premium relative to its current traded market value. The reverse is not true. This has two macroeconomic implications. First, from the KFE ), one can see that M&A tends to reallocate market share toward high-productivity (hence high-valuation) firms. This reallocation matters more for the distribution when M&A is high *relative* to R&D, which is why we look at M&A-to-R&D. Second, because M&A transactions create net surplus, they tend to increase the aggregate valuation of the market. These predictions of the model align well with existing empirical evidence on M&A, which I survey in Appendix 10.1.3.
+Only high-productivity firms choose to invest in M&A search. A high-productivity firm ascribes a strictly higher valuation to every blueprint, and is therefore willing to buy a low-productivity firm's blueprint at a premium relative to its current traded market value. The reverse is not true. This has two macroeconomic implications. First, from the KFE (40), one can see that M&A tends to reallocate market share toward high-productivity (hence high-valuation) firms. This reallocation matters more for the distribution when M&A is high *relative* to R&D, which is why we look at M&A-to-R&D. Second, because M&A transactions create net surplus, they tend to increase the aggregate valuation of the market. These predictions of the model align well with existing empirical evidence on M&A, which I survey in Appendix B.1.3.
 
 #### Property #2: Consequences of changing innovation productivity $\varphi$ 
 
@@ -415,8 +414,8 @@ Figure 4 plots comparative statics with respect to $\varphi$ for three moments 
 
 <figure id="fig:compstats_varphi" data-latex-placement="t">
 <div class="center">
-<p> <strong>A. Agg. R&amp;D-to-value</strong> <strong>B. Agg. M&amp;A-to-R&amp;D</strong> <strong>C. High-productivity share</strong></p>
-<p><em>Notes:</em> The figure plots comparative statics across balanced-growth equilibria with respect to innovation productivity <span class="math inline"><em>φ</em></span>. Panels A and B show the aggregate ratios of R&amp;D-to-value and M&amp;A-to-R&amp;D, respectively. Panel C plots the total share of blueprints, sales, and profits of high-productivity firms. Model parameters take the values estimated in Section <a href="#sec:transitionestimation" data-reference-type="ref" data-reference="sec:transitionestimation">4</a>. See Appendix <a href="#app:numerical_bge" data-reference-type="ref" data-reference="app:numerical_bge">13.1</a> for details of the numerical solution.</p>
+<p><strong>A. Agg. R&amp;D-to-value</strong> <strong>B. Agg. M&amp;A-to-R&amp;D</strong> <strong>C. High-productivity share</strong></p>
+<p><em>Notes:</em> The figure plots comparative statics across balanced-growth equilibria with respect to innovation productivity <span class="math inline"><em>φ</em></span>. Panels A and B show the aggregate ratios of R&amp;D-to-value and M&amp;A-to-R&amp;D, respectively. Panel C plots the total share of blueprints, sales, and profits of high-productivity firms. Model parameters take the values estimated in Section 4. See Appendix E.1 for details of the numerical solution.</p>
 </div>
 <figcaption>Comparative statics for innovation productivity across balanced-growth paths</figcaption>
 </figure>
@@ -429,7 +428,7 @@ As just explained, a higher M&A-to-R&D ratio implies more net reallocation towar
 
 The ultimate goal is to quantify the decline in innovation productivity and its consequences for the U.S. economy over the last fifty years. To this end, I first estimate the model parameters using firm-level micro data from before 1985, assuming the U.S. was on a balanced-growth path. I then estimate the transition path of innovation productivity, $\varphi_t$, using the time series of R&D-to-value. In Section 5, I will feed these estimates into the model and study the implied transition path.
 
-The numerical methods for solving and simulating the model are laid out in detail in Appendix 13, and estimation details are in Appendix 14. The solution methods build on the continuous-time iterative methods in Achdou et al. (2022) and related work. To solve for the balanced-growth equilibrium, I develop a numerical method that iterates over the distribution $\{f_{i_1i_2\hat{q}}\}$ and the ratio $L_t/N_t$. To solve the transition path, I use a forward-backward iteration scheme between balanced-growth paths. To simulate firms, I develop a new method that exploits analytical results for the distribution of size and age (derived in Appendix 12). The estimation is via simulated method of moments (SMM).
+The numerical methods for solving and simulating the model are laid out in detail in Appendix E, and estimation details are in Appendix F. The solution methods build on the continuous-time iterative methods in Achdou et al. (2022) and related work. To solve for the balanced-growth equilibrium, I develop a numerical method that iterates over the distribution $\{f_{i_1i_2\hat{q}}\}$ and the ratio $L_t/N_t$. To solve the transition path, I use a forward-backward iteration scheme between balanced-growth paths. To simulate firms, I develop a new method that exploits analytical results for the distribution of size and age (derived in Appendix D). The estimation is via simulated method of moments (SMM).
 
 ## Estimation of the balanced-growth equilibrium 
 
@@ -463,10 +462,10 @@ The elasticity $\varepsilon\in(0,1)$, which determines the relative importance o
 
 In the first stage of the estimation, I estimate seven model parameters in the initial balanced-growth path using micro and macro data: $$
 \Theta = \biggr[ \underbrace{ \rho }_{\textrm{preferences}} \underbrace{ \varphi_0 \lambda \alpha }_{\textrm{innovation}} \underbrace{ \psi }_{\textrm{acquisition}} \underbrace{ a_h/a_\ell \omega }_{\textrm{heterogeneity}} \biggl].
-
+\tag{44}
 $$ Table 2 also lists these parameters with their descriptions. Notice the subscript on innovation productivity $\varphi_0$, which indicates that this is the constant, pre-transition value.
 
-In the rest of this section, I discuss the estimation of each parameter, focusing on how the parameter is identified by a moment in the data. For further details about moment computation and the SMM procedure, see Appendix 14.
+In the rest of this section, I discuss the estimation of each parameter, focusing on how the parameter is identified by a moment in the data. For further details about moment computation and the SMM procedure, see Appendix F.
 
 +:------------------------------+:-:+:------------:+:----:+:--------:+:-:+:-----------------------------+:------------:+:--------:+:-------:+:-------:+
 | | | Parameters | | Identifying moments |
@@ -554,15 +553,15 @@ Empirically, the sales-weighted variance is computed across firms in Compustat f
 
 The challenge to identifying $a_h/a_\ell$ using the variance of profit-to-sales is that this moment is *also* increasing in $\omega$. Specifically, raising $\omega$ will increase the total high-productivity sales share, increasing the between-type variance. Thus, in order to separately identify $a_h/a_\ell$ and $\omega$, one would like an additional moment that is rising in $a_h/a_\ell$ but falling in $\omega$, or vice versa. For this, I use the Pareto tail coefficient of the firm employment distribution.
 
-Appendix 12.5 shows that, in the model, the right tail of the firm employment distribution has a Pareto tail with coefficient $\theta\in(1,\infty]$: for large employment $L$, $P(L_i>L)\propto L^{-\theta}$. High-productivity firms dominate the tail, so that this tail coefficient takes the form $$
+Appendix D.5 shows that, in the model, the right tail of the firm employment distribution has a Pareto tail with coefficient $\theta\in(1,\infty]$: for large employment $L$, $P(L_i>L)\propto L^{-\theta}$. High-productivity firms dominate the tail, so that this tail coefficient takes the form $$
 \theta = \frac{g_N}{[\bar{\Phi}_h - \bar{\delta}_h]^+}.
 $$ That is, the coefficient is lower (the tail is thicker) if the blueprint growth rate of high-productivity firms $\bar{\Phi}_h - \bar{\delta}_h$ is high relative to the average rate $g_N$. Thus, as $a_h/a_\ell$ rises, high productivity firms grow even faster than average and $\theta$ falls. In contrast, as $\omega$ rises, high types grow more slowly and the average firm looks more like a high type, so $\theta$ rises. Put differently, when $\omega$ is low, a greater share of blueprints becomes concentrated in a smaller number of high-productivity firms.
 
-I back $\theta$ out empirically from the share of employment in firms with $L\geq$ 10,000 employees as a fraction of the share with $L\geq$ 5,000, assuming a Pareto distribution.[^44] This can be computed in the Business Dynamics Statistics from 1978--1985, which reports the employment shares for employment bins, but not individual firms, in each year. Because $\theta\in(1,\infty]$ is unbounded above, I match the average inverse tail coefficient $1/\hat{\theta}_t\in0,1)$.
+I back $\theta$ out empirically from the share of employment in firms with $L\geq$ 10,000 employees as a fraction of the share with $L\geq$ 5,000, assuming a Pareto distribution.[^44] This can be computed in the Business Dynamics Statistics from 1978--1985, which reports the employment shares for employment bins, but not individual firms, in each year. Because $\theta\in(1,\infty]$ is unbounded above, I match the average inverse tail coefficient $1/\hat{\theta}_t\in[0,1)$.
 
 #### Discussion of estimation results
 
-Table [2 reports the estimation results. The model matches each moment well (of course, it is exactly identified). Importantly, the estimate of $\varphi_0$ is very precise, suggesting that R&D-to-value is a good identifying moment (more on this in 4.3). Appendix 14.3 presents additional corroborating evidence of identification.
+Table 2 reports the estimation results. The model matches each moment well (of course, it is exactly identified). Importantly, the estimate of $\varphi_0$ is very precise, suggesting that R&D-to-value is a good identifying moment (more on this in 4.3). Appendix F.3 presents additional corroborating evidence of identification.
 
 The estimated $\alpha$ is about $0.8$, meaning it is easier to innovate on existing blueprints than to invent entirely new goods. High-productivity firms are estimated to be about 12% more efficient, and the low value of $\omega$ implies that they are uncommon among entrepreneurs.
 
@@ -572,32 +571,32 @@ In the second stage of the estimation, I estimate the time series of innovation 
 
 #### Identification of innovation productivity $\varphi_t$
 
-As in the balanced-growth path, innovation productivity is identified by the aggregate R&D-to-value ratio. The intuition is as follows. As we saw in the first-order conditions ) and ), a firm's R&D spending is increasing in innovation productivity $\varphi$, increasing in the present value of new ideas $\bar{v}_{{\rm n}i}$ and $\bar{v}_{{\rm q}i}$, and decreasing in the skilled wage $w_{{\rm x}t}$. The main challenge to identifying $\varphi$ from R&D spending is controlling for valuation and wage changes. The insight for identification is that one can do this by dividing by aggregate value.
+As in the balanced-growth path, innovation productivity is identified by the aggregate R&D-to-value ratio. The intuition is as follows. As we saw in the first-order conditions (21) and (22), a firm's R&D spending is increasing in innovation productivity $\varphi$, increasing in the present value of new ideas $\bar{v}_{{\rm n}i}$ and $\bar{v}_{{\rm q}i}$, and decreasing in the skilled wage $w_{{\rm x}t}$. The main challenge to identifying $\varphi$ from R&D spending is controlling for valuation and wage changes. The insight for identification is that one can do this by dividing by aggregate value.
 
 It is most straightforward to see this in the case with inelastic labor supply ($\zeta=0$). Letting $X_{{\rm r}t} \equiv X_{{\rm n}t} + X_{{\rm q}t}$ denote the aggregate quantity of research labor employed by incumbents, the equilibrium R&D-to-value ratio at any point in time equals[^45] $$
 \frac{w_{{\rm x}t}X_{{\rm r}t}}{V_t} = \underbrace{\varphi_t \vphantom{\biggr)^{-\varepsilon}} }_{\textrm{prod.}} \times \underbrace{\frac{\bar{v}_{{\rm r}t}}{V_t/N_t} \vphantom{\biggr)^{-\varepsilon}} }_{\textrm{values}} \times \underbrace{\varepsilon\biggl(\biggl(\frac{\bar{v}_{{\rm e}t}}{\bar{v}_{{\rm r}t}}\biggr)^\frac{1}{1-\varepsilon}+\frac{N_t}{\bar{s}L_t}\biggl(1+f_{ht}\left(\frac{\psi}{\varphi_t}\frac{\bar{v}_{{\rm m}ht}}{\bar{v}_{{\rm r}t}}\right)^{\frac{1}{1-\varepsilon}}\biggr)\biggr)^{-\varepsilon}}_{\textrm{substitution between factors and technologies}},
-
+\tag{50}
 $$ where the average present value of a new idea from incumbent R&D equals $$
-\bar{v}_{{\rm r}t} \equiv \left(\sum\nolimits_{i\in\{h,\ell\}}f_{it}\left([(1-\alpha)\bar{v}_{{\rm n}it}]^{\frac{1}{1-\varepsilon}}+[\alpha\bar{v}_{{\rm q}it}]^{\frac{1}{1-\varepsilon}}\right)\right)^{1-\varepsilon},
-$$ and $\bar{v}_{{\rm e}t}$ is analogous for entrants. The ratio ) moves one-for-one with $\varphi_t$. The second term, the ratio of the average new blueprint value to the average existing blueprint value, is essentially a constant, because parameter changes that increase valuations (e.g., lower $\rho$) affect the numerator and denominator roughly proportionately. This is why scaling R&D by value---and *not* something like GDP---is key to identifying $\varphi_t$. The third term combines substitution effects between factors (researchers and blueprints) and technologies (R&D and M&A). For the latter tradeoff, if M&A search has comparatively higher returns, then it will increase the skilled wage and reduce R&D-to-value. Under the estimated parameters, this third term is quantitatively insensitive to parameter changes.[^46]
+\bar{v}_{{\rm r}t} \equiv \left(\sum\nolimits_{i\in\{h,\ell\}}f_{it}\left([(1-\alpha)\bar{v}_{{\rm n}it}]^{\frac{1}{1-\varepsilon}}+[\alpha\bar{v}_{{\rm q}it}]^{\frac{1}{1-\varepsilon}}\right)\right)^{1-\varepsilon}\frac{Y_t}{L_t},
+$$ and $\bar{v}_{{\rm e}t}$ is analogous for entrants. The ratio (50) moves roughly one-for-one with $\varphi_t$. The second term, the ratio of the average new blueprint value to the average existing blueprint value, is essentially a constant, because parameter changes that increase valuations (e.g., lower $\rho$) affect the numerator and denominator roughly proportionately. This is why scaling R&D by value---and *not* something like GDP---is key to identifying $\varphi_t$. The third term combines substitution effects between factors (researchers and blueprints) and technologies (R&D and M&A). For the latter tradeoff, if M&A search has comparatively higher returns, then it will increase the skilled wage and reduce R&D-to-value. Under the estimated parameters, this third term is quantitatively insensitive to parameter changes.[^46]
 
 Consequently, the (percent) changes in R&D-to-value and $\varphi_t$ over any interval $[t,t+\tau]$ are roughly the same: $$
 \Delta\log\left(\frac{w_{{\rm x},t+\tau}X_{{\rm r},t+\tau}}{V_{t+\tau}}\right) \approx \Delta\log\varphi_{t+\tau}.
 $$ In the actual case of elastic labor supply $\zeta>0$, there is also an effect from the fact that skilled labor supply rises if $\varphi_t$ or $\bar{v}_{{\rm r}t}$ rises, but it is quantitatively small.[^47]
 
-Appendix 14.3 shows quantitatively that other parameter shifts in the model cannot explain the decline in R&D-to-value, verifying the above intuition. I show this by feeding other parameter transitions into the model and computing the resulting path of R&D-to-value. In fact, several plausible parameter shifts---like a decline in discount rates $\rho$ or a rise in the gap $a_h/a_\ell$, which both increase valuations---actually cause R&D-to-value to *rise*, partly due to the labor-supply response. Declining innovation productivity is therefore essential to explaining this empirical moment.
+Appendix F.3 shows quantitatively that other parameter shifts in the model cannot explain the decline in R&D-to-value, verifying the above intuition. I show this by feeding other parameter transitions into the model and computing the resulting path of R&D-to-value. In fact, several plausible parameter shifts---like a decline in discount rates $\rho$ or a rise in the gap $a_h/a_\ell$, which both increase valuations---actually cause R&D-to-value to *rise*, partly due to the labor-supply response. Declining innovation productivity is therefore essential to explaining this empirical moment.
 
 #### Estimates of innovation productivity $\varphi_t$
 
 I estimate the time series $\{\varphi_t\}$ to fit the time series of R&D-to-value. To keep this transition parsimonious, and to smooth out higher-frequency movements in R&D-to-value that are potentially unrelated to innovation productivity, I assume that this path takes the shape $$
 \varphi_t = \varphi_0 + \frac{1}{1+\exp\{-\kappa_\varphi(t-t_{\rm mid})\}}(\varphi_\infty - \varphi_0),
-
+\tag{53}
 $$ where $\varphi_0$ is the initial level of innovation productivity (estimated in the first stage), $\varphi_\infty$ is the terminal value, $t_{\rm mid}$ is the midpoint year of the transition (i.e., when $\varphi_t=\frac{1}{2}(\varphi_0+\varphi_\infty)$), and $\kappa_\varphi>0$ governs the speed of the transition. The estimated parameters minimize the sum of squared errors between R&D-to-value in the model and data along the transition.
 
 <figure id="fig:modelvsdata_aggxrdma" data-latex-placement="t">
 <div class="center">
-<p> <strong>A. Estimated innovation productivity</strong> <strong>B. Aggregate R&amp;D-to-value</strong></p>
-<p><em>Notes:</em> The figure shows the estimated time series of innovation productivity <span class="math inline">{<em>φ</em><sub><em>t</em></sub>}</span> (Panel A) and the aggregate R&amp;D-to-value ratio in the model and data (Panel B). The function governing the transition of <span class="math inline"><em>φ</em><sub><em>t</em></sub></span> is given by (<a href="#eq:varphi_transfunction" data-reference-type="ref" data-reference="eq:varphi_transfunction">[eq:varphi_transfunction]</a>); the horizontal dashed lines in Panel A correspond to the estimated pre-transition value <span class="math inline"><em>φ</em><sub>0</sub></span> and terminal value <span class="math inline"><em>φ</em><sub>∞</sub></span>. See the main text and Appendix <a href="#app:estimation" data-reference-type="ref" data-reference="app:estimation">14</a> for further details on the estimation.</p>
+<p><strong>A. Estimated innovation productivity</strong> <strong>B. Aggregate R&amp;D-to-value</strong></p>
+<p><em>Notes:</em> The figure shows the estimated time series of innovation productivity <span class="math inline">{<em>φ</em><sub><em>t</em></sub>}</span> (Panel A) and the aggregate R&amp;D-to-value ratio in the model and data (Panel B). The function governing the transition of <span class="math inline"><em>φ</em><sub><em>t</em></sub></span> is given by (53); the horizontal dashed lines in Panel A correspond to the estimated pre-transition value <span class="math inline"><em>φ</em><sub>0</sub></span> and terminal value <span class="math inline"><em>φ</em><sub>∞</sub></span>. See the main text and Appendix F for further details on the estimation.</p>
 </div>
 <figcaption>Estimated innovation productivity and implied R&amp;D-to-value</figcaption>
 </figure>
@@ -616,7 +615,7 @@ As one might expect, a decline in innovation productivity implies falling econom
 
 <figure id="fig:results_growth" data-latex-placement="t">
 <div class="center">
-<p> <embed src="../model/outputs/figures/trans_growthrate_bea.pdf" style="width:70.0%" /></p>
+<embed src="../model/outputs/figures/trans_growthrate_bea.pdf" style="width:70.0%" />
 <p><em>Notes:</em> The figure shows annualized quarterly growth in real output per capita, using BEA data and model output per capita <span class="math inline"><em>y</em><sub><em>t</em></sub> = <em>Y</em><sub><em>t</em></sub>/<em>L</em><sub><em>t</em></sub></span>. Both lines are equal-weighted moving averages over a centered window of <span class="math inline">±10</span> years.</p>
 </div>
 <figcaption>Economic growth in the model and data</figcaption>
@@ -630,24 +629,24 @@ The decline in innovation productivity causes a large rise in the aggregate stoc
 
 <figure id="fig:results_valsale_agg" data-latex-placement="t">
 <div class="center">
-<p> <embed src="../model/outputs/figures/trans_valsale_agg.pdf" style="width:70.0%" /></p>
+<embed src="../model/outputs/figures/trans_valsale_agg.pdf" style="width:70.0%" />
 </div>
 <figcaption>Aggregate value-to-sales in the model and data</figcaption>
 </figure>
 
-What explains the stock-market boom? Figure 8 plots the decomposition ) of the aggregate value-to-sales ratio in the data and model. Recall that the within-firm change measures the cumulative effect of changing firm-level valuations, holding sales shares fixed; while the compositional change measures the effect of changing sales shares, holding firm-level valuations fixed. Panel A repeats the value-to-sales decomposition in Figure 3. Panel B applies the same decomposition to a simulated panel of firms along the model transition.
+What explains the stock-market boom? Figure 8 plots the decomposition (2) of the aggregate value-to-sales ratio in the data and model. Recall that the within-firm change measures the cumulative effect of changing firm-level valuations, holding sales shares fixed; while the compositional change measures the effect of changing sales shares, holding firm-level valuations fixed. Panel A repeats the value-to-sales decomposition in Figure 3. Panel B applies the same decomposition to a simulated panel of firms along the model transition.
 
 As in the data, the model implies that most of the cumulative rise in aggregate value-to-sales came from the compositional change, a reallocation of sales shares toward high-valuation firms. Essential to this conclusion are the two main model ingredients---heterogeneous productivity and M&A---without which there would be no reallocation. I will discuss the role of M&A shortly. The within-firm component in Panel B rises from 1980 to the mid-1990s and subsequently falls below its 1970 level. The reason for this is that, under perfect foresight, investors anticipate the coming rise in M&A and value, and this is priced ex ante.
 
 <figure id="fig:results_valsale_decomp" data-latex-placement="t">
 <div class="center">
-<p> <strong>A. Data</strong> <strong>B. Model</strong></p>
-<p><em>Notes:</em> The figure plots the decompositions of changes in aggregate value-to-sales into within-firm and compositional components in the data and model. The decomposition is defined in (<a href="#eq:valsale_decomp" data-reference-type="ref" data-reference="eq:valsale_decomp">[eq:valsale_decomp]</a>)—see the main text for an explanation. Panel A reproduces Panel A of Figure <a href="#fig:decomp_val" data-reference-type="ref" data-reference="fig:decomp_val">3</a>. Panel B applies the same calculation to simulated firms along the model transition.</p>
+<p><strong>A. Data</strong> <strong>B. Model</strong></p>
+<p><em>Notes:</em> The figure plots the decompositions of changes in aggregate value-to-sales into within-firm and compositional components in the data and model. The decomposition is defined in (2)—see the main text for an explanation. Panel A reproduces Panel A of Figure 3. Panel B applies the same calculation to simulated firms along the model transition.</p>
 </div>
 <figcaption>Decomposition of value-to-sales in the model and data</figcaption>
 </figure>
 
-What explains the stability of within-firm valuations over time? Put another way, how were high-productivity firms able to maintain high growth rates despite falling R&D? There are two main reasons. First is the presence of M&A: high-productivity firms mitigated the effect of lower R&D by continuing to grow through the (relatively more productive) M&A technology. The second major reason is the decline in creative destruction by competitors and entrants. Because some innovations come in the form of quality improvements, and quality improvements have negative spillovers onto incumbents, a general decline in R&D reduces the likelihood that an incumbent will lose its products. This channel raises the expected growth rates of incumbents, translating into higher (firm-level) valuations relative to both sales and cashflows. This is where the estimated value of $\alpha$ matters for valuations: the larger is $\alpha$, the larger the decline in creative destruction and firm entry.
+What explains the comparatively stable within-firm valuations? Put another way, how were high-productivity firms able to maintain high growth rates despite falling R&D? There are two main reasons. First is the presence of M&A: high-productivity firms mitigated the effect of lower R&D by continuing to grow through the (relatively more productive) M&A technology. The second major reason is the decline in creative destruction by competitors and entrants. Because some innovations come in the form of quality improvements, and quality improvements have negative spillovers onto incumbents, a general decline in R&D reduces the likelihood that an incumbent will lose its products. This channel raises the expected growth rates of incumbents, translating into higher (firm-level) valuations relative to both sales and cashflows. This is where the estimated value of $\alpha$ matters for valuations: the larger is $\alpha$, the larger the decline in creative destruction and firm entry.
 
 ## The rise in M&A and reallocation
 
@@ -655,13 +654,13 @@ Figure 9 plots a key implication of the model: the rise in aggregate M&A-to-R&D
 
 <figure id="fig:results_maxrd" data-latex-placement="t">
 <div class="center">
-<p> <embed src="../model/outputs/figures/trans_maxrd_sm.pdf" style="width:70.0%" /></p>
-<p><em>Notes:</em> The figure shows the ratio of aggregate M&amp;A spending to aggregate R&amp;D spending in the model and data. The data line is the same as the line for mergers and acquisition of assets in Figure <a href="#fig:aggmaxrd" data-reference-type="ref" data-reference="fig:aggmaxrd">2</a>.</p>
+<embed src="../model/outputs/figures/trans_maxrd_sm.pdf" style="width:70.0%" />
+<p><em>Notes:</em> The figure shows the ratio of aggregate M&amp;A spending to aggregate R&amp;D spending in the model and data. The data line is the same as the line for mergers and acquisition of assets in Figure 2.</p>
 </div>
 <figcaption>Aggregate M&amp;A-to-R&amp;D in the model and data</figcaption>
 </figure>
 
-The timing of the model-implied M&A-to-R&D rise in Figure 9 is off: it misses the M&A wave of the late 1990s (which coincided with waves of deregulation) and it overshoots thereafter. The model could account for this by making M&A search productivity temporarily high in the 1990s. Appendix 15.1 shows this formally by jointly estimating $\varphi_t$ with a transition in $\psi_t$ fit to Figure 9.[^53] Either way, the *cumulative* amount of M&A activity over the full period from 1980 to 2020 is still very close in the model and data. Cumulative M&A activity is what ultimately matters when we consider the total amount of reallocation that has taken place across firms in the stock market.
+The timing of the model-implied M&A-to-R&D rise in Figure 9 is off: it misses the M&A wave of the late 1990s (which coincided with waves of deregulation) and it overshoots thereafter. The model could account for this by making M&A search productivity temporarily high in the 1990s. Appendix G.1 shows this formally by jointly estimating $\varphi_t$ with a transition in $\psi_t$ fit to Figure 9.[^53] Either way, the *cumulative* amount of M&A activity over the full period from 1980 to 2020 is still very close in the model and data. Cumulative M&A activity is what ultimately matters when we consider the total amount of reallocation that has taken place across firms in the stock market.
 
 ## Implications for other series
 
@@ -669,25 +668,25 @@ We can also use the model to study secular change in other micro and macro serie
 
 <figure id="fig:results_otherseries_entry" data-latex-placement="t">
 <div class="center">
-<p> <strong>A. Entry rate</strong> <strong>B. Exit rate</strong></p>
+<p><strong>A. Entry rate</strong> <strong>B. Exit rate</strong></p>
 <p><em>Notes:</em> The figure shows the rates of firm entry and exit per existing firm. The data lines are from the Business Dynamics Statistics. The exit rates include acquisitions in both the model and data series.</p>
 </div>
 <figcaption>Firm entry and exit rates in the model and data</figcaption>
 </figure>
 
-As just discussed, the decline in firm entry means that incumbents face less risk of creative destruction and become entrenched. It also implies a rise in the concentration of blueprints, both because incumbents are able to grow without risk of displacement and because there is less entry of small firms into the economy. A second force that increases concentration is the rise in M&A, which reduces the number of small, low-productivity firms by reallocating their blueprints to larger, high-productivity firms.
+As just discussed, the decline in firm entry means that incumbents face less risk of creative destruction and become entrenched. It also implies a rise in the concentration of blueprints, both because incumbents are able to grow without risk of displacement and because there is less entry of small firms. A second force increasing concentration is the rise in M&A, which reduces the number of small, low-productivity firms by reallocating their blueprints to larger, high-productivity firms.
 
 Yet another secular trend this mechanism can help explain is the long-run secular decline in real interest rates. Figure 11 plots the change in the real interest rate since 1960.[^55] I show the change, instead of the level, because the model-implied interest rate does not match the data level, as discount rates $\rho$ were estimated from firm valuations, not interest rates---Section 7 discusses how to reconcile this. In the model, the interest rate falls by the same amount as per-capita output growth: about one percentage point. This is about half of the decline since 1960.
 
 <figure id="fig:results_otherseries_rates" data-latex-placement="H">
 <div class="center">
-<p> <embed src="../model/outputs/figures/trans_interestrate.pdf" style="width:70.0%" /></p>
+<embed src="../model/outputs/figures/trans_interestrate.pdf" style="width:70.0%" />
 <p><em>Notes:</em> The figure shows the change in real interest rates since 1960 in the data and model. The empirical series is a centered moving average of predicted annualized real returns with window <span class="math inline">±</span>1 year.</p>
 </div>
 <figcaption>Change in real interest rates in the model and data</figcaption>
 </figure>
 
-Clearly, the mechanism does not explain the spike in real rates around 1980, in line with the discussion above about where the model also misses the decline and rise in firm-level stock-market valuations over this period. To demonstrate this connection, Appendix 15.2 re-solves the transition by jointly estimating $\varphi_t$ with a change in $\rho_t$ that matches the rise and fall in Figure 11. The model then predicts a within-firm decline in value-to-sales in the late 1970s, as in the data.
+Clearly, the mechanism does not explain the spike in real rates around 1980, in line with the discussion above about where the model also misses the decline and rise in firm-level stock-market valuations over this period. To demonstrate this connection, Appendix G.2 re-solves the transition by jointly estimating $\varphi_t$ with a change in $\rho_t$ that matches the rise and fall in Figure 11. The model then predicts a within-firm decline in value-to-sales in the late 1970s, as in the data.
 
 # Implications for welfare 
 
@@ -697,44 +696,44 @@ To formalize this, note that the per-capita value function of the representative
 \frac{U_t}{L_t} = k(t) + \frac{1}{\rho-g_L}\log\left(\frac{\overline{W}_t}{L_t}\right),
 $$ where $k(t)$ is a deterministic function of time and $\overline{W}_t/L_t$ is *total wealth* per person.[^57] Total wealth is the present value of aggregate consumption $C_t$: $$
 \overline{W}_t = \mathbb{E}_t\left[\int_0^\infty\frac{\xi_{t+\tau}}{\xi_t}C_{t+\tau}d\tau\right] = \frac{C_t}{\rho-g_L} = \frac{Y_t}{\rho-g_L}.
-
+\tag{55}
 $$ That is, total wealth is always exactly proportional to output, even along the transition path. Moreover, because output is the sum of all dividends and labor income, $$
 Y_t = D_t + w_{{\rm p}t}L_{{\rm p}t} + w_{{\rm x}t}X_t,
 $$ we can decompose total wealth into three components: $$
 \overline{W}_t = V_t + \textrm{PV}_t^{\rm entrants} + \textrm{PV}_t^{\rm labor}.
-
+\tag{57}
 $$ In words, total wealth includes not only the value $V_t$ of the stock market (the claim to current incumbent firms' dividends), but also the present value $\textrm{PV}_t^{\rm entrants}$ of future entrants (firms not yet traded) and the present value $\textrm{PV}_t^{\rm labor}$ of labor income paid out to current and future households.
 
 <figure id="fig:welfare_wealthcomp" data-latex-placement="t">
 <div class="center">
-<p> <embed src="../model/outputs/figures/trans_wealthgrowth.pdf" style="width:70.0%" /></p>
-<p><em>Notes:</em> The figure shows cumulative log change in stock-market wealth (<span class="math inline"><em>V</em><sub><em>t</em></sub></span>) and total wealth (<span class="math inline">$\overline{W}_t$</span>) from 1975–2020 in the model. Total wealth is defined as the present value of consumption; see the main text for a definition.</p>
+<embed src="../model/outputs/figures/trans_wealthgrowth.pdf" style="width:70.0%" />
+<p><em>Notes:</em> The figure shows the cumulative log change in stock-market wealth (<span class="math inline"><em>V</em><sub><em>t</em></sub></span>) and total wealth (<span class="math inline">$\overline{W}_t$</span>) from 1975–2020 in the model. Total wealth is defined as the present value of consumption; see the main text for a definition.</p>
 </div>
 <figcaption>Growth in stock-market wealth and total wealth</figcaption>
 </figure>
 
-This means that, while the value of the stock market boomed relative to output (see Figure 7), the present value of consumption ) stagnated with output. Figure 12 plots the cumulative change in the log of each of these wealth measures ($V_t$ and $\overline{W}_t$) since 1975. As output growth fell, total wealth stagnated; at the same time, the value of the stock market accelerated. The decomposition ) accounts for this: all of the gains in stock-market wealth came at the expense of labor income and future entrants. The present value of labor income falls mainly because high-productivity firms have higher markups. The present value of entrants falls both because the rate of new-firm entry falls (see Figure 10) and because the average value of incumbent firms (which tend increasingly to be high-productivity) rises relative to the average value of entrants (which tend to be low-productivity).
+This means that, while the value of the stock market boomed relative to output (see Figure 7), the present value of consumption (55) stagnated with output. Figure 12 plots the cumulative change in the log of each of these wealth measures ($V_t$ and $\overline{W}_t$) since 1975. As output growth fell, total wealth stagnated; at the same time, the value of the stock market accelerated. The decomposition (57) accounts for this: all of the gains in stock-market wealth came at the expense of labor income and future entrants. The present value of labor income slowed because high-productivity firms have higher markups. The present value of entrants slowed both because the rate of new-firm entry fell (see Figure 10) and because the average value of incumbent firms (which tend increasingly to be high-productivity) rose relative to the average value of entrants (which tend to be low-productivity).
 
 # Discussion of model extensions 
 
-Here I consider several model extensions, including systematic risk, physical capital investment, and robustness to alternative model assumptions. Appendix 16 contains derivations.
+Here I consider several model extensions, including systematic risk, physical capital investment, and robustness to alternative model assumptions. Appendix H contains derivations.
 
 #### Systematic risk and risk aversion
 
-Perhaps the most unrealistic assumption about the baseline model is that there is no systematic risk, so firms are discounted at the riskless interest rate. We can generalize this along two dimension, following Miller et al. (2026) and Farhi and Gourio (2018). First, let us generalize firms' production functions ) to include a common, *aggregate* productivity shock $z_t$, which follows a jump-diffusion: $$
+Perhaps the most unrealistic assumption about the baseline model is that there is no systematic risk, so firms are discounted at the riskless interest rate. We can generalize this along two dimension, following Miller et al. (2026) and Farhi and Gourio (2018). First, let us generalize firms' production functions (10) to include a common, *aggregate* productivity shock $z_t$, which follows a jump-diffusion: $$
 Y_{ijt} = a_ie^{z_t}L_{ijt}, \quad\text{where}\quad dz_t = \kappa_z(\bar{z}-z_t)dt + \sigma_zdB_t - \zeta_zdJ_t,
+\tag{58}
+$$ for $B_t$ a Brownian motion and $J_t$ a Poisson process with intensity $p_z$. For small $p_z$ and $\zeta_z>0$, the jump term is a rare disaster, which can explain the sizable equity premium.[^58] Second, let us generalize household preferences (5) to the recursive formulation of Duffie and Epstein (1992), which continues to assume a unit EIS, but allows for potentially higher risk aversion $\gamma\geq1$.[^59]
 
-$$ for $B_t$ a Brownian motion and $J_t$ a Poisson process with intensity $p_z$. For small $p_z$ and $\zeta_z>0$, the jump term is a rare disaster, which can explain the sizable equity premium.[^58] Second, let us generalize household preferences ) to the recursive formulation of Duffie and Epstein (1992), which continues to assume a unit EIS, but allows for potentially higher risk aversion $\gamma\geq1$.[^59]
-
-Appendix 16.1 re-solves the model under these assumptions and shows that the equilibrium conditions are *exactly the same* as in the case with log utility and no systematic risk. With a unit EIS, risk and risk aversion increase the risk premium, but reduce the riskfree rate due to precautionary savings, and these effects exactly offset. From a firm's perspective, all that matters for valuations and decisions is the total discount rate. Consequently, the model estimation in Section 4, which targeted overall valuations, is still valid in this economy.
+Appendix H.1 re-solves the model under these assumptions and shows that the equilibrium conditions are *exactly the same* as in the case with log utility and no systematic risk. With a unit EIS, risk and risk aversion increase the risk premium, but reduce the riskfree rate due to precautionary savings, and these effects exactly offset. From a firm's perspective, all that matters for valuations and decisions is the total discount rate. Consequently, the model estimation in Section 4, which targeted overall valuations, is still valid in this economy.
 
 #### Physical capital
 
-Suppose the production function ) uses both labor and physical capital $K_t$: $$
+Suppose the production function (10) uses both labor and physical capital $K_t$: $$
 Y_{ijt} = a_iK_{ijt}^\beta L_{ijt}^{1-\beta}.
 $$ For simplicity, suppose that the capital stock depreciates at constant rate $\delta_K$ and is produced by a competitive capital-goods sector that makes total investment $I_t$ and rents capital out to goods producers at an endogenous rental rate $r_{Kt}$. [^60] This implies total capital accumulation $$
 \dot{K}_t = I_t - \delta_KK_t.
-$$ Appendix 16.2 derives two results. First, the equilibrium conditions are all the same, except the "labor share" $\Lambda$ is reinterpreted as the total factor share, consisting of the labor share $(1-\beta)\Lambda$ and the capital share $\beta\Lambda$. Because the estimation moments depend only on the profit share ($1-\Lambda$), the estimates remain valid. The second implication is that the equilibrium investment-capital ratio is $$
+$$ Appendix H.2 derives two results. First, the equilibrium conditions are all the same, except the "labor share" $\Lambda$ is reinterpreted as the total factor share, consisting of the labor share $(1-\beta)\Lambda$ and the capital share $\beta\Lambda$. Because the estimation moments depend only on the profit share ($1-\Lambda$), the estimates remain valid. The second implication is that the equilibrium investment-capital ratio is $$
 \frac{I_t}{K_t} = \delta_K + g_L + g_{yt} + g_{\Lambda t} - \frac{\dot{r}_{Kt}}{r_{Kt}}.
 $$ Hence, the decline in per-capita output growth $g_{yt}$ and the slight rise in the aggregate markup $\Lambda^{-1}$ in the model imply a decline in physical investment. This is a well-documented trend in the data and the subject of several studies (e.g., Farhi and Gourio 2018; Miller et al. 2026; Crouzet and Eberly 2023). In the model, investment stagnates because "average $Q$" booms but the "marginal $q$" of capital investment remains constant. Intuitively, capital exists to scale up production of new ideas, so fewer new ideas means less need for new capital.
 
@@ -746,7 +745,7 @@ The results also remain the same if we assume that firms compete à la Cournot (
 
 As Luttmer (2011) explains, assuming that firms remain high-productivity indefinitely implies that the average age of large firms is too high. Akcigit and Kerr (2018) also show that younger firms tend to have higher R&D intensities and growth rates. Luttmer (2011) and Acemoglu et al. (2018) address these facts by assuming that high-productivity firms switch permanently to low-productivity firms at some random point in the life cycle.
 
-Ultimately, allowing for type switching will not change the results above, because the original estimation moments do not rely on within-firm life-cycle dynamics (age) to identify parameters. Adding type-switching shocks simply shifts parameters: we would have a higher share of high-productivity entrants and a larger productivity gap, but the cross-sectional firm distribution would be the same (provided that we are not conditioning on age).
+Ultimately, allowing for type switching will not change the results above, because the original estimation moments do not rely on within-firm life-cycle dynamics (age) to identify parameters. Adding type-switching shocks will shift parameters: to get the same firm-size distribution, we would need a higher share of high-productivity entrants and a larger productivity gap.
 
 #### Own-quality innovations
 
@@ -766,13 +765,13 @@ This paper's findings concern trends over the last half-century; the next half-c
 
 # Data appendix 
 
-This section details the main data sources, selection, and variable definitions used throughout the paper. For details about computation of data moments for the model estimation in Section 4, see Appendix 14 below.
+This section details the main data sources, selection, and variable definitions used throughout the paper. For details about computation of data moments for the model estimation in Section 4, see Appendix F below.
 
 ## CRSP and Compustat 
 
 The main data source is the annual CRSP/Compustat Merged Database. Following convention in the literature, I consider U.S.-incorporated firms (`fic `$=$` "USA"`) and exclude firms in utilities (two-digit SIC 49), firms in public administration (two-digit SIC 91--97), and observations with a missing SIC. I exclude firm-year observations with nonpositive revenues (`sale`), COGS (`cogs`), or market value of equity (defined below); with missing total firm value (defined below); and with negative R&D (`xrd`). Note that, under SFAS No. 2, firms have only been required to report R&D expenditures (`xrd`) since 1975, so I do not use observations of this variable in any year prior to 1975. Missing R&D is treated as a zero.
 
-A firm's equity value is defined as its total market capitalization at the fiscal year end: price per share (`prcc_f`) times number of shares outstanding (`csho`). The main measure of total firm value is then equity value plus book debt (`dlc `$+$` dltt`), less cash (`che`). Likewise, total dividends to equityholders equal dividends per share times shares (`dvpsx_f `$\times$` csho`), and total firm cashflows are the sum of dividends and interest payments (`xint`). In robustness checks in Appendix 10.3 below, I also consider a broader definition of cashflows, which includes net repurchases of common and preferred shares (`prstkc `$-$` sstk`). This data series begins in 1971.
+A firm's equity value is defined as its total market capitalization at the fiscal year end: price per share (`prcc_f`) times number of shares outstanding (`csho`). The main measure of total firm value is then equity value plus book debt (`dlc `$+$` dltt`), less cash (`che`). Likewise, total dividends to equityholders equal dividends per share times shares (`dvpsx_f `$\times$` csho`), and total firm cashflows are the sum of dividends and interest payments (`xint`). In robustness checks in Appendix B.3 below, I also consider a broader definition of cashflows, which includes net repurchases of common and preferred shares (`prstkc `$-$` sstk`). This data series begins in 1971.
 
 ## SDC Platinum 
 
@@ -792,11 +791,11 @@ This section details the data and empirical methods used in Section 1, with sup
 
 ### Trends in patent values 
 
-This paper argues that the ratio of R&D spending to value is an ideal moment for identifying changes in innovation productivity. This is a measure of research *inputs* relative to the present value of profits. If the historical data are representative of expectations, then we should also have seen a decline in the relative value of research *outputs*. One popular measure of research output is patents. However, there are several limitations of using patents to measure ideas. First, patents are not easily compared across inventions, firms, countries, or time (Griliches 1990). Indeed, (Bloom et al. 2020) cite this instability as the reason they do not consider patents as one of their measures of research output.[^62] Second, and relatedly, what counts as a patent has materially changed over time, for example with the strengthening of patent rights in the 1980s and the extension of patentability to software and business methods (Jaffe 2000; Hall and Ziedonis 2001; Gallini 2002; Bessen and Hunt 2007). This coincided with an unprecedented surge in grants, visible in the time series in Figure 13. Third, and also visible in Figure 13, there has been a dramatic rise in the foreign share of U.S. patents, raising the question of how one should attribute the innovation outputs of foreign firms operating within the U.S. when analyzing time-series trends.
+This paper argues that the ratio of R&D spending to value is an ideal moment for identifying changes in innovation productivity. This is a measure of research *inputs* relative to the present value of profits. If the historical data are representative of expectations, then we should also have seen a decline in the relative value of research *outputs*. One popular measure of research output is patents. However, there are several limitations of using patents to measure ideas. First, patents are not easily compared across inventions, firms, countries, or time (Griliches 1990). Indeed, (Bloom et al. 2020) cite this instability as the reason they do not consider patents as one of their measures of research output.[^62] Second, and relatedly, what counts as a patent has materially changed over time, for example with the strengthening of patent rights in the 1980s and the extension of patentability to software and business methods (Jaffe 2000; Hall and Ziedonis 2001; Gallini 2002; Bessen and Hunt 2007). This coincided with an unprecedented surge in grants, visible in the time series in Figure B.1. Third, and also visible in Figure B.1, there has been a dramatic rise in the foreign share of U.S. patents, raising the question of how one should attribute the innovation outputs of foreign firms operating within the U.S. when analyzing time-series trends.
 
 <figure id="fig:patcounts" data-latex-placement="H">
 <div class="center">
-<p> <embed src="../data/outputs/figures/patent_counts.pdf" style="width:90.0%" /></p>
+<embed src="../data/outputs/figures/patent_counts.pdf" style="width:90.0%" />
 <p><em>Notes:</em> The figure plots the number of patents issued each year, in thousands, to firms in CRSP/Compustat, using the patent-to-firm matches of <span class="citation" data-cites="kogan2017technological">Kogan et al. (2017)</span>. Patents are dated by issue year. U.S.-incorporated firms are the sample used throughout the paper; all firms also include firms incorporated outside the United States.</p>
 </div>
 <figcaption>Patents issued to listed firms</figcaption>
@@ -804,11 +803,11 @@ This paper argues that the ratio of R&D spending to value is an ideal moment for
 
 One partial remedy to the unstable mapping from patents to ideas is to instead map patents to their private market valuations. Kogan et al. (2017) estimate such a measure on the dates at which patents are issued by looking at stock-price reactions. This does not address all of the concerns above, but it does put patents into units (dollars) that can more naturally be compared with market values. In particular, just as we constructed R&D-to-value as a measure of innovation productivity, we can construct the ratio of total patent value to total market value as an analogous measure. At the aggregate level, this measure may also reflect innovation productivity, because, all else equal, declining innovation productivity will reduce the total dollar flow of patents produced.
 
-Panel A of Figure 14 plots the ratio of aggregate patent value from Kogan et al. (2017) (the sum of individual patent values each year) to the aggregate value of firms over time. For comparison, Panel B plots R&D-to-value and all series are in logs. To address the surge in the foreign share of patents over this period, each panel plots the series both for U.S.-incorporated firms and for all firms in CRSP/Compustat. The patent-value series is much noisier than R&D-to-value, but does show a weak downward trend over time. Formally, the patent series are too noisy to make any strong conclusions: for U.S.-incorporated firms, the slope of the time trend is negative but insignificant; for all firms, the slope is significantly negative but not as negative as the R&D-to-value slope.[^63] (Some of the weak slope is plausibly due to the post-1980s patenting surge.) One can therefore at least conclude that the patent valuation time series is not inconsistent with the R&D time series. Notably, because R&D-to-value is much less noisy, the slope of its decline is highly significant. It is also virtually unaffected by whether the sample includes foreign firms, despite those firms having rising shares of both R&D and value.
+Panel A of Figure B.2 plots the ratio of aggregate patent value from Kogan et al. (2017) (the sum of individual patent values each year) to the aggregate value of firms over time. For comparison, Panel B plots R&D-to-value and all series are in logs. To address the surge in the foreign share of patents over this period, each panel plots the series both for U.S.-incorporated firms and for all firms in CRSP/Compustat. The patent-value series is much noisier than R&D-to-value, but does show a weak downward trend over time. Formally, the patent series are too noisy to make any strong conclusions: for U.S.-incorporated firms, the slope of the time trend is negative but insignificant; for all firms, the slope is significantly negative but not as negative as the R&D-to-value slope.[^63] (Some of the weak slope is plausibly due to the post-1980s patenting surge.) One can therefore at least conclude that the patent valuation time series is not inconsistent with the R&D time series. Notably, because R&D-to-value is much less noisy, the slope of its decline is highly significant. It is also virtually unaffected by whether the sample includes foreign firms, despite those firms having rising shares of both R&D and value.
 
 <figure id="fig:patval" data-latex-placement="H">
 <div class="center">
-<p> <strong>A. Patent value to firm value</strong> <strong>B. R&amp;D to firm value</strong></p>
+<p><strong>A. Patent value to firm value</strong> <strong>B. R&amp;D to firm value</strong></p>
 <p><em>Notes:</em> Panel A plots the log of the ratio of aggregate patent value from <span class="citation" data-cites="kogan2017technological">Kogan et al. (2017)</span>, dated by issue year, to aggregate firm value. Panel B plots the log of the ratio of aggregate R&amp;D to aggregate firm value over 1975–2020, the period in which R&amp;D reporting was mandatory. Firm value is market equity plus book debt less cash. Each panel shows U.S.-incorporated firms, the sample used throughout the paper, and all firms regardless of country of incorporation. Trend lines are linear time trends estimated by OLS; shaded areas are 95% confidence intervals for the fitted trends, based on Newey–West standard errors with four lags.</p>
 </div>
 <figcaption>Trends in patent values and R&amp;D</figcaption>
@@ -818,13 +817,13 @@ Why is the patent valuation time series so much noisier than the R&D-to-value se
 
 ### Aggregate M&A relative to R&D and firm value 
 
-Panel A of Figure 15 plots the annual M&A-to-R&D ratios underlying the moving averages in Figure 2. Over the full sample, estimation of a linear time trend implies that M&A-to-R&D rose on average 0.0193 per year ($p=0.180$) for mergers and by 0.0296 per year for mergers and acquisitions of assets ($p=0.099$).[^64] Excluding the 1995--2000 merger wave gives similar slopes of 0.0208 and 0.0315 per year, estimated more precisely ($p=0.006$ and $p=0.002$, respectively).
+Panel A of Figure B.3 plots the annual M&A-to-R&D ratios underlying the moving averages in Figure 2. Over the full sample, estimation of a linear time trend implies that M&A-to-R&D rose on average 0.0193 per year ($p=0.180$) for mergers and by 0.0296 per year for mergers and acquisitions of assets ($p=0.099$).[^64] Excluding the 1995--2000 merger wave gives similar slopes of 0.0208 and 0.0315 per year, estimated more precisely ($p=0.006$ and $p=0.002$, respectively).
 
 Panel B scales the same spending by aggregate firm value. The fitted ratio rises by 0.0087 percentage points per year for mergers ($p=0.492$) and 0.0184 percentage points including acquisitions of assets ($p=0.241$). Excluding 1995--2000 yields slopes of 0.0102 and 0.0201 percentage points per year ($p=0.280$ and $p=0.086$, respectively).
 
 <figure id="fig:aggmaxrd_unfiltered" data-latex-placement="H">
 <div class="center">
-<p> <strong>A. M&amp;A-to-R&amp;D</strong> <strong>B. M&amp;A-to-value</strong></p>
+<p><strong>A. M&amp;A-to-R&amp;D</strong> <strong>B. M&amp;A-to-value</strong></p>
 <p><em>Notes:</em> M&amp;A spending is measured as either mergers, defined as the aggregated deal values for completed mergers by U.S. public acquirers in SDC Platinum, or mergers plus acquisitions of assets. Panel A divides annual spending by aggregate R&amp;D in Compustat. Panel B divides it by aggregate firm value (market equity plus book debt less cash).</p>
 </div>
 <figcaption>Trends in M&amp;A relative to R&amp;D and firm value</figcaption>
@@ -846,7 +845,7 @@ It is essential to note that, from a macro perspective, what matters for measuri
 
 ### Derivation of empirical decomposition 
 
-To derive the decompositions ) and ), let us consider an arbitrary aggregate variable $$
+To derive the decompositions (2) and (4), let us consider an arbitrary aggregate variable $$
 Z_t \equiv \sum_{i=1}^{M_t}s_{it}Z_{it},
 $$ where $Z_{it}$ is some firm-level variable (e.g., value-to-sales) and $s_{it}$ are some arbitrary weights that sum to one (e.g., sales shares). Note that the weights $s_{it}$ need not have any relation to $Z_{it}$; we only assume that they are nonnegative and sum to one.
 
@@ -863,10 +862,10 @@ $$ Adding and subtracting $s_t^{\rm ent}Z_t^{\rm cont}$ and $s_{t-1}^{\rm exit}Z
 $$ The last term can be decomposed as $$\begin{align}
 \Delta Z_t^{\rm cont} &= \sum_{i\in\mathcal{I}_t^{\rm cont}}(s_{it}^{\rm cont}Z_{it} - s_{i,t-1}^{\rm cont}Z_{i,t-1}), \\
 &= \sum_{i\in\mathcal{I}_t^{\rm cont}}\frac{1}{2}(s_{it}^{\rm cont}+s_{i,t-1}^{\rm cont})\Delta Z_{it} + \sum_{i\in\mathcal{I}_t^{\rm cont}}\Delta s_{it}^{\rm cont}\frac{1}{2}(Z_{it} + Z_{i,t-1}).
-\end{align}$$ Using the index notation $(\overline{\cdot})$ from ), we therefore have the total decomposition $$\begin{multline}
+\end{align}$$ Using the index notation $(\overline{\cdot})$ from (3), we therefore have the total decomposition $$\begin{multline}
 \Delta Z_t = \underbrace{\sum_{i\in\mathcal{I}_t^{\rm ent}}s_{it}(Z_{it} - Z_t^{\rm cont}) - \sum_{i\in\mathcal{I}_t^{\rm exit}}s_{i,t-1}(Z_{i,t-1} - Z_{t-1}^{\rm cont}) + \sum_{i\in\mathcal{I}_t^{\rm cont}}(\overline{s_{it}^{\rm cont}})\Delta Z_{it}}_{\textrm{within-firm change}} \\
 + \underbrace{\sum_{i\in\mathcal{I}_t^{\rm cont}}\Delta s_{it}^{\rm cont}(\overline{Z_{it}})}_{\textrm{compositional change}}.
-\end{multline}$$ If we redefine the lags and leads of entrants as described in the main text, then this decomposition can be written more concisely in the form ) and ).
+\end{multline}$$ If we redefine the lags and leads of entrants as described in the main text, then this decomposition can be written more concisely in the form (2) and (4).
 
 ### Relation to other macro decompositions 
 
@@ -879,7 +878,7 @@ The decomposition I construct is closely related to a larger class of macroecono
 While this decomposition may be ideal for studying the drivers of productivity growth, it is not suitable for studying secular change in aggregate valuations for two reasons. First, the cross term is mechanically very negative, because transitory shocks to sales shares tend to be highly negatively correlated with transitory shocks to value-to-sales ratios (through the denominator).[^69] The solution to this is to use the indices $(\overline{\cdot})$ for continuers. Without entry and exit, this indexing is equivalent to adding half of the cross term to the within effect and the other half to the between effect:[^70] $$\begin{align}
 \sum_{i=1}^{M}\overline{s_{it}}\Delta Z_{it} &= \underbrace{\sum_{i=1}^{M}s_{i,t-1}\Delta Z_{it}}_{\textrm{within}_{\rm H}} + \frac{1}{2}\underbrace{\sum_{i=1}^{M}\Delta s_{it}\Delta Z_{it}}_{\textrm{cross}_{\rm H}}, \\
 \sum_{i=1}^{M}\Delta s_{it}\overline{Z_{it}} &= \underbrace{\sum_{i=1}^{M}\Delta s_{it}Z_{i,t-1}}_{\textrm{between}_{\rm H}} + \frac{1}{2}\underbrace{\sum_{i=1}^{M}\Delta s_{it}\Delta Z_{it}}_{\textrm{cross}_{\rm H}}.
-\end{align}$$ When we have entry and exit, these will no longer be quite the same, because I adjust shares $s_{it}$ to $s_{it}^{\rm cont}$. The second reason we cannot use ) to study secular change in valuations is that there may be life-cycle dynamics that bias the within, entry, and exit terms. For example, suppose firms tend to enter with high valuations and then these valuations tend to fall with age. The within term will be negative, the entry term positive, and the two will offset if the distribution is stationary. We therefore (1) compare entrant valuations to time-$t$ continuer valuations (not time-$(t-1)$) and (2) sum the within and net entry terms. Next, I illustrate how these adjustments neutralize biases.
+\end{align}$$ When we have entry and exit, these will no longer be quite the same, because I adjust shares $s_{it}$ to $s_{it}^{\rm cont}$. The second reason we cannot use (B.9) to study secular change in valuations is that there may be life-cycle dynamics that bias the within, entry, and exit terms. For example, suppose firms tend to enter with high valuations and then these valuations tend to fall with age. The within term will be negative, the entry term positive, even if the distribution is stationary. We therefore (1) compare entrant valuations to time-$t$ continuer valuations (not time-$(t-1)$) and (2) sum the within and net entry terms. Next, I illustrate how these adjustments neutralize biases.
 
 ### Illustrative examples 
 
@@ -944,63 +943,63 @@ In the examples above, we assumed a continuum of firms, which allowed us to appl
 
 ### Separating out firm entry and exit
 
-The main decompositions add the entry and exit margins into the within-firm change, for the reasons laid out above in Appendix 10.2. Figure 16 separates these two margins out and plots the cumulative contribution of the four decomposition terms for value-to-sales and cashflow-to-value. In both cases, both the entry and exit margins are small, implying that the vast majority of aggregate variation is coming from continuers.
+The main decompositions add the entry and exit margins into the within-firm change, for the reasons laid out above in Appendix B.2. Figure B.4 separates these two margins out and plots the cumulative contribution of the four decomposition terms for value-to-sales and cashflow-to-value. In both cases, both the entry and exit margins are small, implying that the vast majority of aggregate variation is coming from continuers.
 
 <figure id="fig:decomp_val_entryexit" data-latex-placement="H">
 <div class="center">
-<p> <strong>A. Value-to-sales</strong> <strong>B. Cashflow-to-value</strong></p>
-<p><em>Notes:</em> The figure plots the decompositions of changes in aggregate valuations into within-firm, compositional, and entry and exit components. The decompositions for value-to-sales and cashflow-to-value are as in (<a href="#eq:valsale_decomp" data-reference-type="ref" data-reference="eq:valsale_decomp">[eq:valsale_decomp]</a>) and (<a href="#eq:cfval_decomp" data-reference-type="ref" data-reference="eq:cfval_decomp">[eq:cfval_decomp]</a>), respectively, except that now the entry and exit components are not included in the within-firm change. See the text for details. Value is defined as market equity plus book debt, less cash; and cashflows are defined as dividends plus interest payments.</p>
+<p><strong>A. Value-to-sales</strong> <strong>B. Cashflow-to-value</strong></p>
+<p><em>Notes:</em> The figure plots the decompositions of changes in aggregate valuations into within-firm, compositional, and entry and exit components. The decompositions for value-to-sales and cashflow-to-value are as in (2) and (4), respectively, except that now the entry and exit components are not included in the within-firm change. See the text for details. Value is defined as market equity plus book debt, less cash; and cashflows are defined as dividends plus interest payments.</p>
 </div>
 <figcaption>Decompositions of aggregate valuations with entry and exit components</figcaption>
 </figure>
 
 ### Alternative decomposition horizon
 
-To see whether the valuation decompositions in Figure 3 are sensitive to the horizon, Figure 17 computes the same decomposition at five-year increments instead of one-year increments. This alternative smooths out the effect of any remaining transitory, mean-reverting fluctuations in firm-level sales and valuations. The conclusion is unchanged: most of the increase in aggregate valuations is explained by a reallocation toward high-valuation firms.
+To see whether the valuation decompositions in Figure 3 are sensitive to the horizon, Figure B.5 computes the same decomposition at five-year increments instead of one-year increments. This alternative smooths out the effect of any remaining transitory, mean-reverting fluctuations in firm-level sales and valuations. The conclusion is unchanged: most of the increase in aggregate valuations is explained by a reallocation toward high-valuation firms.
 
 <figure id="fig:decomp_val_5yr" data-latex-placement="H">
 <div class="center">
-<p> <strong>A. Value-to-sales</strong> <strong>B. Cashflow-to-value</strong></p>
-<p><em>Notes:</em> The figure repeats the decompositions in Figure <a href="#fig:decomp_val" data-reference-type="ref" data-reference="fig:decomp_val">3</a> using changes over five-year horizons (1970, 1975, …, 2020) rather than annual changes. A firm is a continuer in a window if it is observed at both of its endpoints. Value is defined as market equity plus book debt, less cash; cashflows are defined as dividends plus interest payments.</p>
+<p><strong>A. Value-to-sales</strong> <strong>B. Cashflow-to-value</strong></p>
+<p><em>Notes:</em> The figure repeats the decompositions in Figure 3 using changes over five-year horizons (1970, 1975, …, 2020) rather than annual changes. Value is defined as market equity plus book debt, less cash; cashflows are defined as dividends plus interest payments.</p>
 </div>
 <figcaption>Five-year decompositions of aggregate valuations</figcaption>
 </figure>
 
 ### Equity value and alternative cashflow measures
 
-The baseline measure of valuations and cashflows uses total firm value (equity value plus net debt) and total cashflows (dividends plus interest payments). One might wonder whether these decomposition results also hold for the equity component of firms. Figure 18 plots the decompositions from the main text for equity only---that is, defining value as the market value of equity and cashflows as dividends. The results are virtually unchanged.
+The baseline measure of valuations and cashflows uses total firm value (equity value plus net debt) and total cashflows (dividends plus interest payments). One might wonder whether these decomposition results also hold for the equity component of firms. Figure B.6 plots the decompositions from the main text for equity only---that is, defining value as the market value of equity and cashflows as dividends. The results are virtually unchanged.
 
 <figure id="fig:decomp_val_eq" data-latex-placement="H">
 <div class="center">
-<p> <strong>A. Equity value to sales</strong> <strong>B. Dividend yield on equity</strong></p>
-<p><em>Notes:</em> The figure plots the decompositions of changes in aggregate equity valuations into within-firm and compositional components. The decomposition for value-to-sales is defined in (<a href="#eq:valsale_decomp" data-reference-type="ref" data-reference="eq:valsale_decomp">[eq:valsale_decomp]</a>) and the decomposition for cashflow-to-value in (<a href="#eq:cfval_decomp" data-reference-type="ref" data-reference="eq:cfval_decomp">[eq:cfval_decomp]</a>). See the main text for an explanation. Value is defined as market equity and cashflows are defined as dividends.</p>
+<p><strong>A. Equity value to sales</strong> <strong>B. Dividend yield on equity</strong></p>
+<p><em>Notes:</em> The figure plots the decompositions of changes in aggregate equity valuations into within-firm and compositional components. The decomposition for value-to-sales is defined in (2) and the decomposition for cashflow-to-value in (4). See the main text for an explanation. Value is defined as market equity and cashflows are defined as dividends.</p>
 </div>
 <figcaption>Decompositions of aggregate equity valuations</figcaption>
 </figure>
 
-Another question that might arise is whether the cashflow-to-value results are sensitive to the definition of payouts to investors. One could argue that, from an investor's perspective, what matters for valuation is the total payout, inclusive of net share repurchases. Figure 19 plots the decompositions of cashflow-to-value after adding net repurchases to the numerator. Panel A corresponds to total firm value and cashflows (i.e., including debt) and Panel B corresponds to equity only. While adding net buybacks does undo the total increase in aggregate valuations, the decomposition results remain the same: there has been a large reallocation of market share toward high-valuation (low cashflow-to-value) firms over time.
+Another question that might arise is whether the cashflow-to-value results are sensitive to the definition of payouts to investors. One could argue that, from an investor's perspective, what matters for valuation is the total payout, inclusive of net share repurchases. Figure B.7 plots the decompositions of cashflow-to-value after adding net repurchases to the numerator. Panel A corresponds to total firm value and cashflows (i.e., including debt) and Panel B corresponds to equity only. While adding net buybacks does undo the total increase in aggregate valuations, the decomposition results remain the same: there has been a large reallocation of market share toward high-valuation (low cashflow-to-value) firms over time.
 
 <figure id="fig:decomp_val_payout" data-latex-placement="H">
 <div class="center">
-<p> <strong>A. Total firm</strong> <strong>B. Equity only</strong></p>
-<p><em>Notes:</em> The figure plots the decompositions of changes in aggregate cashflow-to-value ratios, where cashflows include net buybacks of equity. The within-firm and compositional components of the decompositions are defined in (<a href="#eq:cfval_decomp" data-reference-type="ref" data-reference="eq:cfval_decomp">[eq:cfval_decomp]</a>)—see the main text for an explanation. In Panel A, value is defined as market equity plus book debt, less cash; and cashflows are defined as dividends and interest payments plus net equity buybacks. In Panel B, value is only market equity while cashflows are dividends and net buybacks.</p>
+<p><strong>A. Total firm</strong> <strong>B. Equity only</strong></p>
+<p><em>Notes:</em> The figure plots the decompositions of changes in aggregate cashflow-to-value ratios, where cashflows include net buybacks of equity. The within-firm and compositional components of the decompositions are defined in (4)—see the main text for an explanation. In Panel A, value is defined as market equity plus book debt, less cash; and cashflows are defined as dividends and interest payments plus net equity buybacks. In Panel B, value is only market equity while cashflows are dividends and net buybacks.</p>
 </div>
 <figcaption>Decompositions of aggregate cashflow-to-value including share buybacks</figcaption>
 </figure>
 
 ### Implications for R&D-to-sales
 
-An alternative measure of innovation effort that is sometimes used in the literature is the ratio of aggregate R&D to aggregate sales (or output). Figure 20 shows this aggregate ratio for public firms (from Compustat) and for both public and private firms (from NSF/Census). The series have increased over the long sample, with similar low-points in the mid-1970s and rises in the late-2010s. A main insight of this paper is that the ratio of R&D to *value*, not sales, is the ideal moment for identifying innovation productivity, because, holding innovation productivity fixed, higher present values will increase R&D spending relative to output. Still, it is informative to understand what happened to R&D-to-sales at the micro and macro levels.
+An alternative measure of innovation effort that is sometimes used in the literature is the ratio of aggregate R&D to aggregate sales (or output). Figure B.8 shows this aggregate ratio for public firms (from Compustat) and for both public and private firms (from NSF/Census). The series have increased over the long sample, with similar low-points in the mid-1970s and rises in the late-2010s. A main insight of this paper is that the ratio of R&D to *value*, not sales, is the ideal moment for identifying innovation productivity, because, holding innovation productivity fixed, higher present values will increase R&D spending relative to output. Still, it is informative to understand what happened to R&D-to-sales at the micro and macro levels.
 
 <figure id="fig:xrdsale" data-latex-placement="H">
 <div class="center">
-<p> <embed src="../data/outputs/figures/rd_intensity_long.pdf" style="width:90.0%" /></p>
-<p><em>Notes:</em> Public firm R&amp;D intensity is the ratio of aggregate R&amp;D to aggregate sales across firms in Compustat, plotted from 1975, when Compustat R&amp;D reporting becomes consistent. Public and private R&amp;D intensity is the ratio of R&amp;D performed by businesses to GDP, as reported by the NSF. The series are the same as in Panel A of Figure <a href="#fig:publicvsprivate" data-reference-type="ref" data-reference="fig:publicvsprivate">22</a>.</p>
+<embed src="../data/outputs/figures/rd_intensity_long.pdf" style="width:90.0%" />
+<p><em>Notes:</em> Public-firm R&amp;D intensity is the ratio of aggregate R&amp;D to aggregate sales across firms in Compustat, plotted from 1975, the first year in which R&amp;D reporting was required. Public and private R&amp;D intensity is the ratio of business-performed R&amp;D to GDP, as reported by the NSF. The series are the same as in Panel A of Figure B.10.</p>
 </div>
 <figcaption>Aggregate R&amp;D intensity of public and private firms</figcaption>
 </figure>
 
-The first fact that is key to understanding trends in R&D-to-sales is that high-valuation firms tend to be high-R&D-to-sales firms. Table 3 reports estimates of cross-sectional regressions of valuations relative to sales and cashflows on R&D-to-sales ratios. There is a significant positive relationship between valuations and R&D intensities within years (specifications (2) and (5)) and this remains true within industries in the same year (specifications (3) and (6)). After removing industry-by-year means, R&D-to-sales explains 40.2% of the remaining variation in log value-to-sales and 9.0% of the remaining variation in log value-to-cashflows. This is intuitive and consistent with the logic of any standard growth model: firms with high valuations have a greater incentive to innovate, and firms with high rates of innovation will tend to have higher future cashflow growth. Put simply, high-valuation firms are high-growth firms.
+The first fact that is key to understanding trends in R&D-to-sales is that high-valuation firms tend to be high-R&D-to-sales firms. Table B.1 reports estimates of cross-sectional regressions of valuations relative to sales and cashflows on R&D-to-sales ratios. There is a significant positive relationship between valuations and R&D intensities within years (specifications (2) and (5)) and this remains true within industries in the same year (specifications (3) and (6)). After removing industry-by-year means, R&D-to-sales explains 40.2% of the remaining variation in log value-to-sales and 9.0% of the remaining variation in log value-to-cashflows. This is intuitive and consistent with the logic of any standard growth model: firms with high valuations have a greater incentive to innovate, and firms with high rates of innovation will tend to have higher future cashflow growth. Put simply, high-valuation firms are high-growth firms.
 
 +:-----------------------------------------------+:-:+:-------------:+:-----------:+:-------------:+:-----------:+:-------------:+:-:+:-------------:+:----------:+:-------------:+:----------:+:-------------:+
 | Dependent variable: | | $\log(\textrm{value}_{it}/\textrm{sales}_{it})$ | | $\log(\textrm{value}_{it}/\textrm{cashflow}_{it})$ |
@@ -1024,51 +1023,51 @@ The first fact that is key to understanding trends in R&D-to-sales is that high-
 
 : R&D intensity and valuation ratios in the cross-section of firms
 
-*Notes:* The table reports cross-sectional regressions of firm-level valuation ratios (value to sales and value-to-cashflows) on firm-level R&D-to-sales ratios. Specifications (2) and (5) control for year fixed effects. Specifications (3) and (6) control for year-by-industry fixed effects using three-digit NAICS industries. These columns exclude observations with a missing or unclassified industry code and drop singleton industry-year cells. The within $R^2$ values represent the $R^2$ values after demeaning by fixed effects (i.e., the variation explained by R&D-to-sales alone). Standard errors are clustered at the firm level.
+*Notes:* The table reports cross-sectional regressions of firm-level valuation ratios (value-to-sales and value-to-cashflows) on firm-level R&D-to-sales ratios. Specifications (2) and (5) control for year fixed effects. Specifications (3) and (6) control for year-by-industry fixed effects using three-digit NAICS industries. These columns exclude observations with a missing or unclassified industry code and drop singleton industry-year cells. The within $R^2$ values represent the $R^2$ values after demeaning by fixed effects, i.e., the variation explained by R&D-to-sales alone. Standard errors are clustered at the firm level.
 
-Second, because high-valuation firms have high R&D intensities, we should expect a similar reallocation toward firms with high R&D-to-sales ratios. Figure 21 decomposes aggregate R&D-to-sales into within-firm changes and composition changes (i.e., reallocation of sales), analogous to the valuation decompositions.[^72] The second panel shows the value-to-sales decomposition over the same period. Overall, both aggregate series rose dramatically over this period, and the decompositions attribute this to composition. From 1980--1985, as within-firm valuations were rising, within-firm R&D-to-sales was rising. Since 1985, within-firm valuations fluctuated up and down while within-firm R&D-to-sales stably declined, consistent with declining innovation productivity driving a wedge between R&D and the present value of profits within firms. Recall from Figure 20 that 1975, the starting point for the Compustat R&D series, was actually a low point for R&D-to-GDP, so a net-zero within-firm change in R&D-to-sales plausibly indicates a net-negative within-firm trend relative to the 1960s (of course, we would need micro data to verify this claim).
+Second, because high-valuation firms have high R&D intensities, we should expect a similar reallocation toward firms with high R&D-to-sales ratios. Figure B.9 decomposes aggregate R&D-to-sales into within-firm changes and composition changes (i.e., reallocation of sales), analogous to the valuation decompositions.[^72] The second panel shows the value-to-sales decomposition over the same period. Overall, both aggregate series rose dramatically over this period, and the decompositions attribute this to composition. From 1980--1985, as within-firm valuations were rising, within-firm R&D-to-sales was rising. Since 1985, within-firm valuations fluctuated up and down while within-firm R&D-to-sales stably declined, consistent with declining innovation productivity driving a wedge between R&D and the present value of profits within firms. Recall from Figure B.8 that 1975, the starting point for the Compustat R&D series, was actually a low point for R&D-to-GDP, so a net-zero within-firm change in R&D-to-sales plausibly indicates a net-negative within-firm trend relative to the 1960s (of course, we would need micro data to verify this claim).
 
 <figure id="fig:decomp_xrdsale" data-latex-placement="H">
 <div class="center">
-<p> <strong>A. R&amp;D-to-sales</strong> <strong>B. Value-to-sales</strong></p>
-<p><em>Notes:</em> Panel A decomposes aggregate R&amp;D-to-sales, the sales-weighted average of firm R&amp;D-to-sales ratios. Panel B reproduces the value-to-sales decomposition in Figure <a href="#fig:decomp_val" data-reference-type="ref" data-reference="fig:decomp_val">3</a>, cumulated from 1975. See the main text for details about the decompositions.</p>
+<p><strong>A. R&amp;D-to-sales</strong> <strong>B. Value-to-sales</strong></p>
+<p><em>Notes:</em> Panel A decomposes aggregate R&amp;D-to-sales, the sales-weighted average of firm R&amp;D-to-sales ratios. Panel B reproduces the value-to-sales decomposition in Figure 3, cumulated from 1975. See the main text for details about the decompositions.</p>
 </div>
 <figcaption>Decompositions of aggregate R&amp;D-to-sales and value-to-sales since 1975</figcaption>
 </figure>
 
 ## Additional evidence on public versus private firms 
 
-As explained in the main text, I establish two main facts about public versus private firms' R&D and M&A. The first, plotted in Panel A of Figure 22, is that there has been no detectable increase in private-firm R&D intensity compared to public-firm R&D intensity. In particular, the black line plots the aggregate R&D-to-sales ratio among public firms (i.e., in Compustat), while the green line plots the aggregate R&D-to-GDP ratio reported by the NSF, which includes both public and private firms. If the R&D intensity of private firms rose dramatically relative to that of public firms, then we would expect the latter measure to rise by much more than the former; however, the R&D-to-GDP ratio of all firms is even more stable than R&D-to-sales of public firms.
+As explained in the main text, I establish two main facts about public versus private firms' R&D and M&A. The first, plotted in Panel A of Figure B.10, is that there has been no detectable increase in private-firm R&D intensity compared to public-firm R&D intensity. In particular, the black line plots the aggregate R&D-to-sales ratio among public firms (i.e., in Compustat), while the green line plots the aggregate R&D-to-GDP ratio reported by the NSF, which includes both public and private firms. If the R&D intensity of private firms rose dramatically relative to that of public firms, then we would expect the latter measure to rise by much more than the former; however, the R&D-to-GDP ratio of all firms is even more stable than R&D-to-sales of public firms.
 
 <figure id="fig:publicvsprivate" data-latex-placement="H">
 <div class="center">
-<p> <strong>A. Public versus private R&amp;D intensity</strong> <strong>B. Public versus private acquisition shares</strong></p>
-<p><em>Notes:</em> The figure compares R&amp;D and M&amp;A across public and private firms. Panel A plots the R&amp;D intensities of public and private firms over time. Public firm R&amp;D intensity is the aggregate ratio of R&amp;D to sales across firms in Compustat. Public and private R&amp;D intensity is the ratio of total business-performed R&amp;D spending to GDP in the U.S., as reported by the NSF. Panel B plots the share of M&amp;A spending by public acquirers on public versus private targets over time. M&amp;A is defined here as mergers (purchases of the entire target). Note that these lines do not necessarily add to one, because there are other categories of targets (e.g., government).</p>
+<p><strong>A. Public versus private R&amp;D intensity</strong> <strong>B. Public versus private acquisition shares</strong></p>
+<p><em>Notes:</em> The figure compares R&amp;D and M&amp;A across public and private firms. Panel A plots the R&amp;D intensities of public and private firms over time. Public-firm R&amp;D intensity is the aggregate ratio of R&amp;D to sales across firms in Compustat. Public and private R&amp;D intensity is the ratio of total business-performed R&amp;D spending to GDP in the U.S., as reported by the NSF. Panel B plots the share of M&amp;A spending by public acquirers on public versus private targets over time. M&amp;A is defined as mergers (purchases of the entire target). Note that these lines do not necessarily add to one, because there are other categories of targets (e.g., government).</p>
 </div>
 <figcaption>Public versus private R&amp;D and M&amp;A</figcaption>
 </figure>
 
-The second fact, plotted in Panel B of Figure 22, is that there has been no increase in the share of M&A by public acquirers of private targets. Specifically, the figure plots the share of all public firms' M&A spending (in dollars) on private targets and public targets in mergers (deals in which they acquired 100% of the target).[^73] If public firms were increasingly buying private targets to grow, the share of spending on private targets would rise over time. In the data, there is no such increase---in fact, there is a slight decrease.
+The second fact, plotted in Panel B of Figure B.10, is that there has been no increase in the share of M&A by public acquirers of private targets. Specifically, the figure plots the share of all public firms' M&A spending (in dollars) on private targets and public targets in mergers (deals in which they acquired 100% of the target).[^73] If public firms were increasingly buying private targets to grow, the share of spending on private targets would rise over time. In the data, there is no such increase---in fact, there is a slight decrease.
 
 ## Additional evidence across industries 
 
 ### Decompositions across industries 
 
-Figure 23 plots the decompositions ) and ) at the industry level instead of the firm level. Panels A and B use NAICS 2-digit industry definitions and C and D use NAICS 3-digit industries. Throughout this section I retain three-digit industries with positive aggregate enterprise value in every year they appear during 1970--2020.[^74] In all plots, the amount of reallocation is much smaller than at the firm level, suggesting that most of the reallocation was a within-industry phenomenon.
+Figure B.11 plots the decompositions (2) and (4) at the industry level instead of the firm level. Panels A and B use NAICS 2-digit industry definitions and C and D use NAICS 3-digit industries. Throughout this section I retain three-digit industries with positive aggregate enterprise value in every year they appear during 1970--2020.[^74] In all plots, the amount of reallocation is much smaller than at the firm level, suggesting that most of the reallocation was a within-industry phenomenon.
 
 <figure id="fig:decomp_val_industries" data-latex-placement="H">
 <div class="center">
-<p> <strong>A. Value-to-sales, NAICS 2-digit</strong> <strong>B. Cashflow-to-value, NAICS 2-digit</strong><br />
+<p><strong>A. Value-to-sales, NAICS 2-digit</strong> <strong>B. Cashflow-to-value, NAICS 2-digit</strong><br />
 <strong>C. Value-to-sales, NAICS 3-digit</strong> <strong>D. Cashflow-to-value, NAICS 3-digit</strong></p>
-<p><em>Notes:</em> The figure plots the decompositions of changes in aggregate valuations into industry-level and compositional changes. The decompositions for value-to-sales and cashflow-to-value are as in (<a href="#eq:valsale_decomp" data-reference-type="ref" data-reference="eq:valsale_decomp">[eq:valsale_decomp]</a>) and (<a href="#eq:cfval_decomp" data-reference-type="ref" data-reference="eq:cfval_decomp">[eq:cfval_decomp]</a>), respectively, at the industry level (instead of the firm level). Panels A and B use NAICS 2-digit industry classifications while Panels C and D use NAICS 3-digit classifications. Value is market equity plus book debt less cash, and cashflows are dividends plus interest payments. Industry-level valuation ratios are winsorized at the 1% and 99% levels.</p>
+<p><em>Notes:</em> The figure plots the decompositions of changes in aggregate valuations into industry-level and compositional changes. The decompositions for value-to-sales and cashflow-to-value are as in (2) and (4), respectively, at the industry level (instead of the firm level). Panels A and B use NAICS 2-digit industry classifications while Panels C and D use NAICS 3-digit classifications. Value is market equity plus book debt less cash, and cashflows are dividends plus interest payments. Industry-level valuation ratios are winsorized at the 1% and 99% levels.</p>
 </div>
 <figcaption>Decompositions of aggregate valuations across industries</figcaption>
 </figure>
 
 Applying the firm-level decomposition in Figure 3 to this industry sample, I split the composition effect into reallocation across industries and reallocation among firms within each industry, $$
 \underbrace{\sum_{i=1}^{M}\Delta s_{it}\bar{Z}_{it}}_{\textrm{total comp. effect}} = \underbrace{\sum_{k=1}^{K}\Delta s_{kt}\sum_{i\in\mathcal{I}_{kt}}\bar{s}_{i|kt}\bar{Z}_{it}}_{\textrm{between industries}} + \underbrace{\sum_{k=1}^{K}\bar{s}_{kt}\sum_{i\in\mathcal{I}_{kt}}\Delta s_{i|k,t}\bar{Z}_{it}}_{\textrm{within industries}},
-
-$$ where $s_{i|k,t}$ is firm $i$'s share of sales or value within industry $k$, and $s_{kt}$ is the overall industry share. This substitutes in the fact that $\Delta s_{it} = \bar{s}_{i|k,t}\Delta s_{kt} + \bar{s}_{kt}\Delta s_{i|k,t}$. Table 4 shows that reallocation among firms within three-digit industries accounts for 83.7% of the composition effect for value-to-sales and 75.8% for cashflow-to-value. The corresponding two-digit shares are 99.3% and 91.7%.
+\tag{B.33}
+$$ where $s_{i|k,t}$ is firm $i$'s share of sales or value within industry $k$, and $s_{kt}$ is the overall industry share. This substitutes in the fact that $\Delta s_{it} = \bar{s}_{i|k,t}\Delta s_{kt} + \bar{s}_{kt}\Delta s_{i|k,t}$. Table B.2 shows that reallocation among firms within three-digit industries accounts for 83.7% of the composition effect for value-to-sales and 75.8% for cashflow-to-value. The corresponding two-digit shares are 99.3% and 91.7%.
 
 +:-------------------------------------+:-:+:---------:+:---------:+:-:+:---------:+:---------:+
 | | | NAICS-2 | | NAICS-3 |
@@ -1088,13 +1087,13 @@ $$ where $s_{i|k,t}$ is firm $i$'s share of sales or value within industry $k$, 
 
 : Firm-level reallocation within versus across industries, 1970--2020
 
-*Notes:* The table recomputes the firm-level decomposition in Figure 3 on the industry sample in Figure 23 according to ). The share within industry is the fraction of the total composition effect attributable to reallocation among continuing firms in the same industry. The weights are sales shares for value-to-sales and enterprise-value shares for cashflow-to-value.
+*Notes:* The table recomputes the firm-level decomposition in Figure 3 on the industry sample in Figure B.11 according to (B.33). The share within industry is the fraction of the total composition effect attributable to reallocation among continuing firms in the same industry. The weights are sales shares for value-to-sales and value shares for cashflow-to-value.
 
 ### Cross-industry regressions 
 
 This section tests whether industries differentially exposed to the decline in innovation productivity ex ante had differential responses of valuation, R&D, and M&A ex post. To measure exposure to the decline, I use an industry's initial R&D-to-sales (i.e., total reported R&D spending divided by total sales), pooled over 1975--1985. Intuitively, a sector which ex-ante relied a lot on R&D for growth would be more affected by the decline in innovation productivity than a sector with little or no R&D---indeed, a hypothetical sector with zero R&D should be totally unaffected. I then ask whether industries with higher initial R&D intensities experienced larger changes in valuations, R&D, and M&A, as measured by the average change in each outcome over 1986--2020. To ensure this average is not sensitive to the arbitrary endpoints (1986 and 2020), I measure the average change from the fitted value from a linear trend through all 35 annual observations.
 
-Table 5 shows that industries with higher initial R&D-to-sales subsequently saw larger increases in value-to-sales and M&A-to-sales and larger declines in R&D-to-value. The coefficients on value-to-sales and M&A-to-sales are less precisely estimated once I control for initial industry size and valuation. The decline in R&D-to-value remains significant. An industry with initial R&D-to-sales one percentage point higher experienced a 0.60 percentage point larger decline in R&D-to-value.
+Table B.3 shows that industries with higher initial R&D-to-sales subsequently saw larger increases in value-to-sales and M&A-to-sales and larger declines in R&D-to-value. The coefficients on value-to-sales and M&A-to-sales are less precisely estimated once I control for initial industry size and valuation. The decline in R&D-to-value remains significant. An industry with initial R&D-to-sales one percentage point higher experienced a 0.60 percentage point larger decline in R&D-to-value.
 
 +:-----------------------+:-:+:------------:+:------------:+:-:+:--------------:+:--------------:+:-:+:------------:+:-----------:+
 | Dependent variable: | | $\Delta$ value-to-sales | | $\Delta$ R&D-to-value | | $\Delta$ M&A-to-sales |
@@ -1122,7 +1121,7 @@ Table 5 shows that industries with higher initial R&D-to-sales subsequently saw
 
 *Notes:* Each observation is a NAICS 3-digit industry. The regressor is total reported R&D divided by total sales in 1975--85, in percent. Each dependent variable is the total average change from 1986--2020, measured as 34 times its annual linear time trend over this period. M&A spending sums disclosed deal values in SDC for completed mergers and asset acquisitions by U.S. public acquirers in the industry. Columns (2), (4), and (6) control for the log of average real industry sales and average industry value-to-sales in 1975--85. Parentheses give HC3 standard errors. One, two, and three stars denote significance at the 10%, 5%, and 1% levels, respectively.
 
-To see where the valuation differences came from, I apply the firm-level decomposition in ) separately within each industry. The prediction is that sectors more exposed to the productivity decline should have specifically seen more reallocation to high-valuation firms. Table 6 shows that this is indeed the case, even controlling for initial industry size and valuation. The estimated within-firm contribution is negative and less precise.
+To see where the valuation differences came from, I apply the firm-level decomposition in (2) separately within each industry. The prediction is that sectors more exposed to the productivity decline should have specifically seen more reallocation to high-valuation firms. Table B.4 shows that this is indeed the case, even controlling for initial industry size and valuation. The estimated within-firm contribution is negative and less precise.
 
 +:-----------------------+:-:+:---------------:+:---------------:+:-:+:--------------:+:--------------:+:-:+:-----------:+:------------:+
 | Dependent variable: | | Total $\Delta$ value-to-sales | | $\Delta$ composition effect | | $\Delta$ within effect |
@@ -1148,14 +1147,14 @@ To see where the valuation differences came from, I apply the firm-level decompo
 
 : Initial industry R&D intensity and the decomposition of value-to-sales
 
-*Notes:* Each observation is a NAICS 3-digit industry. The regressor is total reported R&D divided by total sales in 1975--85, in percent. The dependent variables are fitted changes over 1986--2020 in industry value-to-sales and its cumulative compositional and within-firm components from ). Composition measures reallocation of sales among continuing firms, and the within-firm component includes net entry. Within each specification, the two component coefficients sum to the coefficient on total value-to-sales. The sample, controls, and estimation procedure are as in Table 5. Parentheses give HC3 standard errors. One, two, and three stars denote significance at the 10%, 5%, and 1% levels, respectively.
+*Notes:* Each observation is a NAICS 3-digit industry. The regressor is total reported R&D divided by total sales in 1975--85, in percent. The dependent variables are fitted changes over 1986--2020 in industry value-to-sales and its cumulative compositional and within-firm components from (2). Within each specification, the two component coefficients sum to the coefficient on total value-to-sales. The sample, controls, and estimation procedure are as in Table B.3. Parentheses give HC3 standard errors. One, two, and three stars denote significance at the 10%, 5%, and 1% levels, respectively.
 
-Figure 24 illustrates the result in Table 6 by splitting the sample of industries into two bins: the upper third and lower third of initial R&D intensity. Both groups on average saw increases in total value-to-sales, all coming from composition changes and near-zero within-firm changes. But the high-R&D sectors saw substantially higher reallocation-driven increases in their valuations.
+Figure B.12 illustrates the result in Table B.4 by splitting the sample of industries into two bins: the upper third and lower third of initial R&D intensity. Both groups on average saw increases in total value-to-sales, all coming from composition changes and near-zero within-firm changes. But the high-R&D sectors saw substantially higher reallocation-driven increases in their valuations.
 
 <figure id="fig:industry_exposure_paths" data-latex-placement="H">
 <div class="center">
 <embed src="../data/outputs/figures/sorted_valuation_paths.pdf" />
-<p><em>Notes:</em> Among the 71 industries in Table <a href="#tab:xrd_val_indreg" data-reference-type="ref" data-reference="tab:xrd_val_indreg">5</a>, the solid line is the equal-weighted average of the 23 with the highest ratios of R&amp;D to sales in 1975–85. The dashed line is the corresponding average for the 23 industries with the lowest ratios. Group membership is fixed throughout. Panel A shows the change in industry value-to-sales relative to 1986. Panels B and C show the cumulative contributions of compositional change and within-firm changes.</p>
+<p><em>Notes:</em> The figure shows the components of the value-to-sales decompositions for two subsets of industries: the 23 with the highest ratios of R&amp;D to sales in 1975–85 and the 23 with the lowest. Group membership is fixed throughout. Panel A shows the change in industry value-to-sales relative to 1986. Panels B and C show the cumulative contributions of compositional change and within-firm changes.</p>
 </div>
 <figcaption>Changes in value-to-sales by initial industry R&amp;D intensity</figcaption>
 </figure>
@@ -1166,19 +1165,19 @@ Figure 24 illustrates the result in Table 6 by splitting the sample of industr
 
 ### Household final-good demand 
 
-Consider any individual household in the economy. The household chooses quantities $\{y_{ijt}\}$ of each good in order to maximize the value of its total consumption ) and ). The household takes the prices $\{p_{ijt}\}$ of these goods as given. Let $W_{ct}$ denote the total expenditure of the household on all consumption goods (to be determined in the household's dynamic consumption-saving problem). Its budget constraint is then $$
+Consider any individual household in the economy. The household chooses quantities $\{y_{ijt}\}$ of each good in order to maximize the value of its total consumption (6) and (7). The household takes the prices $\{p_{ijt}\}$ of these goods as given. Let $W_{ct}$ denote the total expenditure of the household on all consumption goods (to be determined in the household's dynamic consumption-saving problem). Its budget constraint is then $$
 W_{ct} \geq \int_0^{N_t}\sum_{i=1}^{m_{jt}}p_{ijt}y_{ijt}dj.
 $$ If we define $\hat{y}_{ij}\equiv q_{ij}y_{ij}$ and $\hat{p}_{ij}\equiv p_{ij}/q_{ij}$, then this optimization solves the static Lagrangian $$
 \mathcal{L}_{ct} = \max_{\{\hat{y}_{ijt}\}}\left\{c(\{\hat{y}_{ijt}\}) + \lambda_{ct}\left(W_{ct} - \int_0^{N_t}\sum_{i=1}^{m_{jt}}\hat{p}_{ijt}\hat{y}_{ijt}dj\right)\right\},
-$$ where $c(\{\hat{y}_{ijt}\})$ nests ) and ). Stated this way, the problem is of the same form as the standard CES optimization without quality differences. The first-order conditions are $$
+$$ where $c(\{\hat{y}_{ijt}\})$ nests (6) and (7). Stated this way, the problem is of the same form as the standard CES optimization without quality differences. The first-order conditions are $$
 \left(\frac{y_{jt}}{c_t}\right)^{-1/\eta} = \lambda_{ct}\hat{p}_{ijt}.
-
+\tag{C.3}
 $$ This implies that, within product market $j$, firms must equate quality-adjusted prices: $$
 \hat{p}_{ijt} = \hat{p}_{i'jt},
-
+\tag{C.4}
 $$ for all $i$ and $i'$ producing in the market. Denote by $p_j=\hat{p}_{ij}$ the price index for the whole product market, and note that $p_jy_j = \sum_{i=1}^{m_j}p_{ij}y_{ij}$.
 
-Given this price index, the remainder of the solution follows standard CES algebra. First, the first-order condition ) implies that, for any goods $j$ and $j'$, $$
+Given this price index, the remainder of the solution follows standard CES algebra. First, the first-order condition (C.3) implies that, for any goods $j$ and $j'$, $$
 p_{jt}^\eta y_{jt} = p_{j't}^\eta y_{j't}.
 $$ This means that the household's total expense on consumption is $$
 \int_0^{N_t}p_{j't}y_{j't}dj' = p_{jt}^\eta y_{jt}\int_0^{N_t}p_{j't}^{1-\eta}dj'.
@@ -1190,19 +1189,19 @@ $$ and hence $$
 p_{ijt} = q_{ijt}\left(\frac{y_{jt}}{c_t}\right)^{-1/\eta}p_t.
 $$ for every firm $i$ in variety $j$.
 
-This is the solution for a single household; the final step is to aggregate across households. Note that the first-order condition ) aggregates across households to $$
+This is the solution for a single household; the final step is to aggregate across households. Note that the first-order condition (C.3) aggregates across households to $$
 \left(\frac{Y_{jt}}{Y_t}\right)^{-1/\eta} = \lambda_{ct}\hat{p}_{ijt},
 $$ where $Y_{jt}$ is aggregate consumption of good $j$ and $Y_t$ is aggregate consumption of all goods. Thus, all of the steps above hold in terms of aggregates, implying the aggregate demand curve $$
 p_{ijt} = q_{ijt}\left(\frac{Y_{jt}}{Y_t}\right)^{-1/\eta}p_t.
-
+\tag{C.11}
 $$ Aggregate consumption is the numeraire, so we normalize $p_t=1$.
 
 ### Firm profit maximization 
 
-The firm's profits, and hence its pricing and production decisions, are separable across products, so it suffices to consider the profit maximization for a single product. Firms compete à la Bertrand, taking as given the demand curves ) to determine their output. A standard result in Bertrand competition is that firms may be at a corner solution if competition is sufficiently intense. Substituting the demand curve into firm $i$'s profits for product $j$ implies profits $$\begin{align}
+The firm's profits, and hence its pricing and production decisions, are separable across products, so it suffices to consider the profit maximization for a single product. Firms compete à la Bertrand, taking as given the demand curves (C.11) to determine their output. A standard result in Bertrand competition is that firms may be at a corner solution if competition is sufficiently intense. Substituting the demand curve into firm $i$'s profits for product $j$ implies profits $$\begin{align}
 \Pi_{ijt} &= \max_{p_{ijt}}\left(p_{ijt}-\frac{w_{{\rm p}t}}{a_i}\right)Y_{ijt} \\
 &= \max_{p_{jt}}\left(p_{jt}-\frac{w_{{\rm p}t}}{a_iq_{ijt}}\right)q_{ijt}Y_{ijt}.
-\end{align}$$ The second equality imposes the constraint ). The firm chooses its (quality-adjusted) price $p_{jt}=p_{ijt}/q_{ijt}$ given the qualities and prices of competitors.
+\end{align}$$ The second equality imposes the constraint (C.4). The firm chooses its (quality-adjusted) price $p_{jt}=p_{ijt}/q_{ijt}$ given the qualities and prices of competitors.
 
 First, let us consider interior solutions. This will only be possible if the producer is a monopolist, and hence $q_{ijt}Y_{ijt}=Y_{jt}=p_{jt}^{-\eta}Y_t$, so $$
 \Pi_{ijt} = \max_{p_{jt}}\left(p_{jt}-\frac{w_{{\rm p}t}}{a_iq_{ijt}}\right)p_{jt}^{-\eta}Y_t.
@@ -1240,36 +1239,36 @@ $$ We have assumed from the outset that $\lambda>a_h/a_\ell$, so $\mu_{\ell h}>1
 
 Substituting the demand curve, $p_{jt}=(Y_{jt}/Y_t)^{-1/\eta}$, and fact that only one firm produces each distinct product, $Y_{jt}=q_{ijt}Y_{ijt}$, into the definition of the markup, we have $$
 w_{{\rm p}t} = \left(\frac{L_{ijt}}{Y_t}\right)^{-1/\eta}(a_iq_{ijt})^{1-1/\eta}\mu_{ijt}^{-1}.
-
+\tag{C.27}
 $$ Because there is only one firm producing each variety $j$, we can replace $a_i$ with $a_{jt}$ and drop all other $i$ indices (e.g., $q_{ijt}=q_{jt}$). Before aggregating this expression, let us define some useful macroeconomic aggregates. Aggregate quality is defined as an average of blueprint qualities: $$
 Q_t \equiv \left(\frac{1}{N_t}\int_0^{N_t}q_{jt}^{\eta-1}dj\right)^{1/(\eta-1)}.% \\
 $$ Aggregate productivity is defined as[^76] $$
 \bar{a}_t \equiv \left(\frac{1}{N_t}\int_0^{N_t}\left(\frac{q_{jt}}{Q_t}\right)^{\eta-1}a_{jt}^{\eta-1}dj\right)^{1/(\eta-1)},
 $$ a quality-weighted average of firm-level productivity. Finally, we define two aggregates of markups, $$
 \mathcal{M}_{\eta t} \equiv \left(\frac{1}{N_t}\int_0^{N_t}\left(\frac{a_{jt}q_{jt}}{\bar{a}_tQ_t}\right)^{\eta-1}\mu_{jt}^{-\eta}dj\right)^{-1/\eta}
-
+\tag{C.30}
 $$ and $$
 \mathcal{M}_{\eta-1,t} \equiv \left(\frac{1}{N_t}\int_0^{N_t}\left(\frac{a_{jt}q_{jt}}{\bar{a}_tQ_t}\right)^{\eta-1}\mu_{jt}^{-(\eta-1)}dj\right)^{-1/(\eta-1)}.
-
+\tag{C.31}
 $$ These are averages of markups across products, with higher weight placed on blueprints with higher productivity and quality.
 
-With these objects defined, we can use the expression ) to derive two aggregate equations. First, integrating ) over $j$ and imposing market clearing $L_{{\rm p}t}=\int_0^{N_t}L_{jt}dj$, we get $$
+With these objects defined, we can use the expression (C.27) to derive two aggregate equations. First, integrating (C.27) over $j$ and imposing market clearing $L_{{\rm p}t}=\int_0^{N_t}L_{jt}dj$, we get $$
 w_{{\rm p}t} = \left(\frac{L_{{\rm p}t}}{N_tY_t}\right)^{-1/\eta}(\bar{a}_tQ_t)^{1-1/\eta}\mathcal{M}_{\eta,t}^{-1}.
-
-$$ Second, solving for $Y_{jt}$ in ) and substituting it into the definition of total output $Y_t$ ), we get $$
+\tag{C.32}
+$$ Second, solving for $Y_{jt}$ in (C.27) and substituting it into the definition of total output $Y_t$ (6), we get $$
 w_{{\rm p}t} = N_t^{1/(\eta-1)}\bar{a}_tQ_t\mathcal{M}_{\eta-1,t}^{-1}.
-
+\tag{C.33}
 $$ Now equating the right-hand sides of these expressions and solving for output, we have $$
 Y_t = N_t^{1/(\eta-1)}\bar{a}_tQ_t\Omega_tL_{{\rm p}t},
-
+\tag{C.34}
 $$ where the wedge term $\Omega_t$ is defined $$
 \Omega_t \equiv \frac{\mathcal{M}_{\eta t}^\eta}{\mathcal{M}_{\eta-1,t}^\eta}.
+\tag{C.35}
+$$ As shown in Section C.1.5 below, this wedge takes a value in $(0,1]$ and attains its maximum ($\Omega=1$) if and only if there is no cross-product markup heterogeneity ($\mu_{jt}=\mu_t$, $\forall j$). This is because heterogeneous market power distorts demand and results in a misallocation of production labor across blueprints, as in Peters (2020). I therefore refer to $\Omega$ as *static misallocation*.
 
-$$ As shown in Section 11.1.5 below, this wedge takes a value in $(0,1]$ and attains its maximum ($\Omega=1$) if and only if there is no cross-product markup heterogeneity ($\mu_{jt}=\mu_t$, $\forall j$). This is because heterogeneous market power distorts demand and results in a misallocation of production labor across blueprints, as in Peters (2020). I therefore refer to $\Omega$ as *static misallocation*.
-
-To solve for aggregate wages and the labor share of output, note that combining the expression ) with either condition ) or condition ) implies $$
+To solve for aggregate wages and the labor share of output, note that combining the expression (C.34) with either condition (C.32) or condition (C.33) implies $$
 w_{{\rm p}t} = \Lambda_t\frac{Y_t}{L_{{\rm p}t}},
-
+\tag{C.36}
 $$ where the (production) labor share of output $\Lambda_t = w_{{\rm p}t}L_{{\rm p}t}/Y_t$ has solution $$
 \Lambda_t \equiv \frac{\mathcal{M}_{\eta-1, t}^{\eta-1}}{\mathcal{M}_{\eta t}^\eta}.
 $$ Notice that, from the household demand curve, the sales share of good $j$ in total sales is $$
@@ -1280,20 +1279,20 @@ $$ The aggregate labor share is a sales-weighted average of product-level labor 
 
 ### Firm labor allocations, revenues, and profits 
 
-Let us bring back the firm-product-level indices $\{i,j\}$. The conditions ) and ) together imply labor allocations $$
+Let us bring back the firm-product-level indices $\{i,j\}$. The conditions (C.27) and (C.32) together imply labor allocations $$
 \frac{L_{ijt}}{L_{{\rm p}t}} = \frac{1}{N_t}\left(\frac{a_iq_{ijt}}{\bar{a}_tQ_t}\right)^{\eta-1}\left(\frac{\mu_{ijt}}{\mathcal{M}_{\eta t}}\right)^{-\eta}.
-
+\tag{C.40}
 $$ A product receives a higher labor allocation if it has higher quality, its producer is more productive, or its markup is lower.[^77] Now using the fact that revenue $p_{ijt}Y_{ijt} = \mu_{ijt}w_{{\rm p}t}L_{ijt}$ and the wage $w_{{\rm p}t}=\Lambda_tY_t/L_{{\rm p}t}$, it follows that the firm receives revenues $$\begin{align}
 p_{ijt}Y_{ijt} &= \mu_{ijt}\left(\frac{L_{ijt}}{L_{{\rm p}t}}\right)\Lambda_t Y_t \\
 &= \frac{1}{N_t}\left(\frac{a_iq_{ijt}}{\bar{a}_tQ_t}\right)^{\eta-1}\left(\frac{\mu_{ijt}}{\mathcal{M}_{\eta-1,t}}\right)^{-(\eta-1)}Y_t
 \end{align}$$ Fixing relative allocations, the scale of production grows with aggregate output per product $Y/N$. The corresponding profits are $$
 \Pi_{ijt} = \left(1-\frac{1}{\mu_{ijt}}\right)p_{ijt}Y_{ijt}.
-
+\tag{C.43}
 $$
 
 ### Measurement of static misallocation 
 
-Before proceeding, we must verify the claim that the wedge term $\Omega_t$, defined in ), is indeed in $(0,1]$ and equals one if and only if the labor allocations $L_{ijt}/L_{{\rm p}t}$ maximize aggregate TFP (output per worker $A_t=Y_t/L_{{\rm p}t}$). The maximum level of TFP can be written $$
+Before proceeding, we must verify the claim that the wedge term $\Omega_t$, defined in (C.35), is indeed in $(0,1]$ and equals one if and only if the labor allocations $L_{ijt}/L_{{\rm p}t}$ maximize aggregate TFP (output per worker $A_t=Y_t/L_{{\rm p}t}$). The maximum level of TFP can be written $$
 A_t^* \equiv \max_{\{L_{ijt}/L_{{\rm p}t}\}}\frac{Y_t}{L_{{\rm p}t}} = \max_{\{\hat{L}_{ijt}\}}\left(\int_0^{N_t}\left(\sum_{i=1}^{m_{jt}}a_iq_{ijt}\hat{L}_{ijt}\right)^{1-1/\eta}dj\right)^{1/(1-1/\eta)},
 $$ where $\hat{L}_{ijt}\equiv L_{ijt}/L_{{\rm p}t}$ denotes the share of production labor. Within variety $j$, it is clearly the case that all labor should be allocated to the blueprint with the highest value of $a_iq_{ijt}$, just as occurs in the decentralized equilibrium. Letting $\{a_{jt},q_{jt}\}$ denote the values for this blueprint, this means that $$
 A_t^* = \max_{\{\hat{L}_{jt}\}}\left(\int_0^{N_t}(a_{jt}q_{jt}\hat{L}_{jt})^{1-1/\eta}dj\right)^{1/(1-1/\eta)},
@@ -1305,14 +1304,14 @@ $$ Aggregating this in the same way as we did the firms' first-order conditions,
 (A_t^*)^{1/\eta}N_t^{1/\eta}(\bar{a}_tQ_t)^{1-1/\eta} = \lambda_{Lt}.
 $$ where $\bar{a}_t$ and $Q_t$ are identical to their values in the decentralized equilibrium. Dividing these two conditions implies $$
 \hat{L}_{jt}^* = \frac{1}{N_t}\left(\frac{a_{jt}q_{jt}}{\bar{a}_tQ_t}\right)^{\eta-1}.
-
+\tag{C.49}
 $$ Substituting this solution back into the demand aggregator, we get $$
 A_t^* = N_t^{1/(\eta-1)}Q_t\bar{a}_t.
 $$ Because $\{N_t,Q_t,\bar{a}_t\}$ are the same as in the decentralized equilibrium, the ratio of actual (decentralized) aggregate TFP to this maximal TFP is therefore $$
 \frac{A_t}{A_t^*} = \Omega_t.
 $$ We will necessarily have $\Omega_t\in(0,1]$, because $A_t^*\geq A_t>0$ by definition.
 
-To understand what $\Omega_t$ represents, note that $\Omega_t=1$ if and only if there is zero markup dispersion ($\mu_{jt}=\mu_t$, $\forall j$). This can be seen by noticing that the ratio of the actual labor allocation ) to the maximizing allocation ) equals $$
+To understand what $\Omega_t$ represents, note that $\Omega_t=1$ if and only if there is zero markup dispersion ($\mu_{jt}=\mu_t$, $\forall j$). This can be seen by noticing that the ratio of the actual labor allocation (C.40) to the maximizing allocation (C.49) equals $$
 \frac{\hat{L}_{jt}}{\hat{L}_{jt}^*} = \left(\frac{\mu_{jt}}{\mathcal{M}_{\eta t}}\right)^{-\eta}.
 $$ This ratio equals one for all $j$ if and only if $\mu_{jt}=\mathcal{M}_{\eta t}$ for all $j$ --- that is, if and only if all products earn the same markup.
 
@@ -1322,22 +1321,22 @@ This appendix derives the equilibrium conditions for the dynamic firm and househ
 
 ### Rescaling the firm problem 
 
-Firm $i$ maximizes the present value $V_{it}$ of its cash flows $D_{it}$, as defined in ). Because the profit maximization at the blueprint level is static (see Section 11.1.4), this objective amounts to choosing R&D and M&A policies given the optimal profits ) of each product.
+Firm $i$ maximizes the present value $V_{it}$ of its cash flows $D_{it}$, as defined in (9). Because the profit maximization at the blueprint level is static (see Section C.1.4), this objective amounts to choosing R&D and M&A policies given the optimal profits (C.43) of each product.
 
 To solve this problem, it is helpful to first establish some facts about the state-price density $\xi_t$ which prices firms.[^78] The absence of arbitrage opportunities implies that the riskfree rate $r_{ft}$ equals $$
 r_{ft} = -\mathbb{E}_t\left[\frac{d\xi_t}{\xi_t}\right]\frac{1}{dt}.
 $$ and the expected return on any firm $i$ equals $$
 r_{it} \equiv \mathbb{E}_t[dR_{it}]\frac{1}{dt} = r_{ft} - \mathbb{E}_t\left[\frac{d[\xi,V_i]_t}{\xi_tV_{it^-}}\right]\frac{1}{dt}.
-
+\tag{C.54}
 $$ Because we have assumed that markets are essentially complete, we will ultimately find that (i) $\xi_t$ is unique and given by the marginal utility of a representative household, and (ii) all expected returns $r_{it}$ equal the riskfree rate $r_{ft}$. But these intuitive results must be proven; for now, we work with the more general expected returns $r_{it}$.
 
 We can rescale the firm's problem to de-trend its growth relative to the aggregate. Everything will be rescaled by per-capita aggregate output $y_t=Y_t/L_t$. Denote rescaled variables with hats: $\hat{Z}_t\equiv Z_t/y_t$. The rescaled dividend $\hat{D}_{it}$ equals rescaled profits, $$
 \hat{\Pi}_{it} = \sum_{j=1}^{n_{it}}\hat{\Pi}_{ijt} = \sum_{j=1}^{n_{it}}(1-\mu_{ijt}^{-1})\frac{L_t}{N_t}\left(\frac{a_iq_{ijt}}{\bar{a}_tQ_t}\right)^{\eta-1}\left(\frac{\mu_{ijt}}{\mathcal{M}_{\eta-1,t}}\right)^{-(\eta-1)},
-
+\tag{C.55}
 $$ minus rescaled R&D and M&A expenditures, $$
 \hat{w}_{{\rm x}t}X_{it} = \hat{w}_{{\rm x}t}(X_{{\rm n}it}+X_{{\rm q}it}+X_{{\rm m}it}).
-
-$$ The reason for scaling by per-capita output, as opposed to total output, is that, in a balanced-growth equilibrium, the number of firms $M_t$ and blueprints $N_t$ will grow with the population, so the distribution of rescaled firm sizes (e.g., of $\hat{D}_{it}$) will be stationary. The choice to rescale the skilled wage in ), instead of the number of laborers $X_{it}$, has the same rationale.
+\tag{C.56}
+$$ The reason for scaling by per-capita output, as opposed to total output, is that, in a balanced-growth equilibrium, the number of firms $M_t$ and blueprints $N_t$ will grow with the population, so the distribution of rescaled firm sizes (e.g., of $\hat{D}_{it}$) will be stationary. The choice to rescale the skilled wage in (C.56), instead of the number of laborers $X_{it}$, has the same rationale.
 
 It follows that the rescaled value of the firm equals $$
 \hat{V}_{it} = \sup_{\{X_{{\rm n}it},X_{{\rm q}it},X_{{\rm m}it}\}}\mathbb{E}_t\left[\int_0^\infty \frac{\xi_{t+\tau}}{\xi_t}\frac{y_{t+\tau}}{y_t}\hat{D}_{i,t+\tau}d\tau\right].
@@ -1347,65 +1346,65 @@ $$ for any $T>t$. Next, multiplying both sides of this expression by $\xi_t$ and
 \int_{t_0}^t\xi_sD_{is}ds + \xi_tV_{it} = \mathbb{E}_t\left[\int_{t_0}^T\xi_sD_{is}ds + \xi_TV_{iT}\right].
 $$ Hence, the expression on the left-hand side is a martingale, and so it is also specifically a local martingale: $$
 \mathbb{E}_t\left[d\left(\int_{t_0}^t\xi_sD_{is}ds + \xi_tV_{it}\right)\right] = 0.
-$$ Evaluating this differential and using the expected return definition ) above, we have the unscaled HJB $$
+$$ Evaluating this differential and using the expected return definition (C.54) above, we have the unscaled HJB $$
 r_{it}V_{it} = D_{it} + \mathbb{E}_t[dV_{it}]\frac{1}{dt}.
 $$ In order to rescale this, note that aggregate output growth, $\dot{y}_t/y_t = g_{yt}$, is deterministic, so the covariation $d[y,\hat{V}_i]_t=0$; thus, we have the decomposition $$
 dV_{it} = d(y_t\hat{V}_{it}) = g_{yt}y_t\hat{V}_{it}dt + y_td\hat{V}_{it}.
 $$ Substituting in this decomposition and dividing everything by $y_t$, we get the rescaled HJB $$
 (r_{it} - g_{yt})\hat{V}_{it} = \sup_{\{X_{{\rm n}it},X_{{\rm q}it},X_{{\rm m}it}\}}\left\{\hat{D}_{it} + \mathbb{E}_t[d\hat{V}_{it}]\frac{1}{dt}\right\}.
-
+\tag{C.63}
 $$ Henceforth, let $\rho_{it}\equiv r_{it} - g_{yt}$, foreseeing that in equilibrium $\rho_{it}$ will equal the constant preference parameter $\rho$.
 
 ### Solving the firm problem 
 
-To solve the firm's problem ), I first note two facts that help to dramatically simplify the problem. First, note that the rescaled profits of the firm are additively separable across products, and each product's profits depends only on (i) deterministic macroeconomic aggregates (i.e., time) and (ii) the set of blueprint-specific characteristic $Z_{ij} = \{i_1,i_2,\hat{q}\}$, where $\hat{q}\equiv \log(q/Q)$ represents *relative quality*. Letting $\mathcal{Z}_{it}\equiv\{Z_{ijt}\}_{j=1}^{n_{it}}$ denote the collection of blueprint characteristics, firm profits can be written $$
+To solve the firm's problem (C.63), I first note two facts that help to dramatically simplify the problem. First, note that the rescaled profits of the firm are additively separable across products, and each product's profits depends only on (i) deterministic macroeconomic aggregates (i.e., time) and (ii) the set of blueprint-specific characteristic $Z_{ij} = \{i_1,i_2,\hat{q}\}$, where $\hat{q}\equiv \log(q/Q)$ represents *relative quality*. Letting $\mathcal{Z}_{it}\equiv\{Z_{ijt}\}_{j=1}^{n_{it}}$ denote the collection of blueprint characteristics, firm profits can be written $$
 \hat{\Pi}_{it} = \sum_{j=1}^{n_{it}} \hat{\Pi}_{ijt} \equiv \sum_{\{i_1,i_2,\hat{q}\}\in\mathcal{Z}_{it}}\pi_{i_1i_2\hat{q}t}.
-
+\tag{C.64}
 $$ The significance of this is that the profits $\pi_{i_1i_2\hat{q}t}$ are independent of each other and of firm characteristics (except $i_1$). The second useful fact, which will be proven below, is that the optimal R&D and M&A policies $\{X_{{\rm n}it},X_{{\rm q}it},X_{{\rm m}it}\}$ will be linear in the number of blueprints $n$ and, given $n$, will depend only on the firm's type $a_i=a_{i_1}$. Hence, we can define the allocations per blueprint as $x\equiv X/n$ and note that the R&D and M&A production functions can be written as linear functions of $n$. For example, for new-variety creation, we will have $x_{{\rm n}it} \equiv X_{{\rm n}it}/n_{it}$ and $$
 (1-\alpha)\varphi X_{{\rm n}it}^\varepsilon n^{1-\varepsilon} = \Phi_{\rm n}(x_{{\rm n}it})n_{it}, \quad\textrm{where}\quad \Phi_{\rm n}(x) \equiv (1-\alpha)\varphi x^\varepsilon.
 $$ Define $\{x_{{\rm q}it},x_{{\rm m}it}\}$ and $\{\Phi_{\rm q}(x),\Psi(x)\}$ analogously for quality innovation and M&A search. A consequence of linearity in $n$ is that total expenditures are linear in $n$: $$
 \hat{w}_{{\rm x}t}X_{it} = \hat{w}_{{\rm x}t}x_{it}n_{it}.
 $$ Combining these two facts implies that the rescaled dividend can be written $$
 \hat{D}_{it} = \sum_{\{i_1,i_2,\hat{q}\}\in\mathcal{Z}_{it}}(\pi_{i_1i_2\hat{q}t} - \hat{w}_{{\rm x}t}x_{i_1t}).
-
+\tag{C.67}
 $$ Like firm profits, the total firm dividend is separable across blueprint characteristics. Thus, a reasonable conjecture is that the value of the firm is also separable across blueprints: $$
 \hat{V}_{it} = \sum_{\{i_1,i_2,\hat{q}\}\in\mathcal{Z}_{it}}v_{i_1i_2\hat{q}t},
-
+\tag{C.68}
 $$ where $v_{i_1i_2\hat{q}t}$ represents the value of a single blueprint with a leader of type $a_{i_1}$, a follower of type $a_{i_2}$, and relative quality $\hat{q}$.
 
-The separability of the value function ) means that, instead of solving a system of HJB equations across firms, we can instead solve a system of HJBs across blueprint types $\{i_1,i_2,\hat{q}\}$. Let us derive this from the firm-level HJBs ). Growth in the (rescaled) firm value equals the sum of six components: $$\begin{multline}
+The separability of the value function (C.68) means that, instead of solving a system of HJB equations across firms, we can instead solve a system of HJBs across blueprint types $\{i_1,i_2,\hat{q}\}$. Let us derive this from the firm-level HJBs (C.63). Growth in the (rescaled) firm value equals the sum of six components: $$\begin{multline}
 \mathbb{E}_t[d\hat{V}_{it}]\frac{1}{dt} = \underbrace{\Phi_{\rm n}(x_{{\rm n}it})n_{it}\bar{v}_{{\rm n}it}}_{\textrm{new variety}} +\underbrace{ \Phi_{\rm q}(x_{{\rm q}it})n_{it}\bar{v}_{{\rm q}it}}_{\textrm{quality innov.}} + \underbrace{\Psi(x_{{\rm m}it})n_{it}\bar{v}_{{\rm m}it}}_{\textrm{acquisition}} \\
 - \underbrace{\sum_{j=1}^{n_{it}}\delta_{ijt}\left(\hat{V}_{it} - \hat{V}_{it}^{(-j)}\right)}_{\textrm{creative destruction}} + \underbrace{\sum_{j=1}^{n_{it}}\delta_{ijt}^\psi\left(\bar{v}_{{\rm m}ijt} - \left(\hat{V}_{it} - \hat{V}_{it}^{(-j)}\right)\right)}_{\textrm{M\&A exit}} - \underbrace{\sum_{j=1}^{n_{it}}\frac{\partial \hat{V}_{it}}{\partial\hat{q}_{ijt}}g_{Qt}}_{\textrm{quality depr.}} + \underbrace{\vphantom{\sum_{j=1}^{n_{it}}}\frac{\partial \hat{V}_{it}}{\partial t}}_{\textrm{time path}}.
 
 \end{multline}$$ The first is the expected increase in firm value from new-variety creation. If the firm succeeds, which occurs with intensity $\Phi_{\rm n}(x_{{\rm n}it})n_{it}dt$, then it expects its market value to increase by $\bar{v}_{{\rm n}it}$. The second term is analogous for quality innovation. The third term is the expected increase in value from finding and acquiring an M&A target. If the firm successfully finds a blueprint, then $\bar{v}_{{\rm m}it}$ is the surplus it expects: the value of the acquired blueprint net of the deal price it must pay. Note that the expectation $\bar{v}_{{\rm m}it}$ includes the set of blueprints that do not result in a deal, for which the surplus is zero. The fourth term is the expected loss in value from creative destruction. If a competitor improves on the quality of blueprint $j$, then the firm's value falls to some $\hat{V}_{it}^{(-j)}<\hat{V}_{it}$; each $\delta_{ijt}$ denotes the Poisson intensity with which a blueprint could be lost to creative destruction. The fifth term is the expected gain in firm value from selling a blueprint to an acquirer at a premium: the firm loses the blueprint, but receives a payout $\bar{v}_{{\rm m}ijt}$ determined in the Nash bargaining game. This occurs with intensity $\delta_{ijt}^\psi$. The sixth and final term is the depreciation in the relative quality of existing blueprints. Aggregate quality grows at a rate $\dot{Q}_t/Q_t=g_{Qt}$, so the relative quality of existing blueprints depreciates by $\dot{\hat{q}}_{ijt} = -g_{Qt}$.
 
-Substituting ) into the firm-level HJB ) implies the first-order condition for new-variety R&D $$
+Substituting (C.69) into the firm-level HJB (C.63) implies the first-order condition for new-variety R&D $$
 \hat{w}_{{\rm x}t}= \varepsilon(1-\alpha)\varphi\left(\frac{X_{{\rm n}it}}{n_{it}}\right)^{\varepsilon-1}\bar{v}_{{\rm n}it}.
 $$ Analogous first-order conditions hold for quality R&D and M&A inputs. These conditions imply the optimal policies $$\begin{align}
-
+\tag{C.71}
 x_{{\rm n}it} &\equiv \frac{X_{{\rm n}it}}{n_{it}} = \left(\frac{\varepsilon(1-\alpha)\varphi\bar{v}_{{\rm n}it}}{\hat{w}_{{\rm x}t}}\right)^{1/(1-\varepsilon)}, \\
-
+\tag{C.72}
 x_{{\rm q}it} &\equiv \frac{X_{{\rm q}it}}{n_{it}} = \left(\frac{\varepsilon\alpha\varphi\bar{v}_{{\rm q}it}}{\hat{w}_{{\rm x}t}}\right)^{1/(1-\varepsilon)}, \\
-
+\tag{C.73}
 x_{{\rm m}it} &\equiv \frac{X_{{\rm m}it}}{n_{it}} = \left(\frac{\varepsilon\psi\bar{v}_{{\rm m}it}}{\hat{w}_{{\rm x}t}}\right)^{1/(1-\varepsilon)}.
 \end{align}$$ Provided that the expected market values $\{\bar{v}_{{\rm n}it},\bar{v}_{{\rm q}it},\bar{v}_{{\rm m}it}\}$ are invariant to size $n_{it}$, these are independent of $n_{it}$, as conjectured.
 
-With these results in hand, we can implement and prove the conjecture ). Recall that, conditional on creating a new variety, the blueprint quality is drawn from the distribution $\Gamma_{\hat{q}}$ (which will be a point mass at $\hat{q}=\log\lambda$). Thus, under ), the expected value of a new variety is $$
+With these results in hand, we can implement and prove the conjecture (C.68). Recall that, conditional on creating a new variety, the blueprint quality is drawn from the distribution $\Gamma_{\hat{q}}$ (which will be a point mass at $\hat{q}=\log\lambda$). Thus, under (C.68), the expected value of a new variety is $$
 \bar{v}_{{\rm n}it} = \int_{-\infty}^\infty v_{i\varnothing\hat{q}t}\Gamma_{\hat{q}}d\hat{q}.
-
+\tag{C.74}
 $$ Recall also that quality innovations are undirected (i.e., target blueprints are chosen at random). This means that the expected present value a new blueprint through quality innovation is $$
 \bar{v}_{{\rm q}it} = \int_{-\infty}^\infty [v_{i\ell,\hat{q}+\log\lambda,t}f_{\ell\hat{q}t} + v_{ih,\hat{q}+\log\lambda,t}f_{h\hat{q}t}] d\hat{q},
-
+\tag{C.75}
 $$ where $f_{i\hat{q}t}\equiv \sum_{i_2}f_{ii_2\hat{q}t}$. In words, the firm finds a blueprint with current relative quality $\hat{q}$ and creates a new one with relative quality $\hat{q}+\log\lambda$. Finally, to solve for the expected value of M&A, we need to pin down when a deal will take place and, if it does, the deal price. If a firm with type $i$ purchases a blueprint of type $\{i_1=i',i_2,\hat{q}\}$, then the Nash bargaining solution (should it exist) is $$
 v_{{\rm m},ii'i_2\hat{q}t} = \underset{v_{\rm m}}{\operatorname{argmax}} \left\{(v_{ii_2\hat{q}t}-v_{\rm m})^\varrho(v_{\rm m}-v_{i'i_2\hat{q}t})^{1-\varrho}\right\} = \varrho v_{i'i_2\hat{q}t} + (1-\varrho)v_{ii_2\hat{q}t}.
-
+\tag{C.76}
 $$ The deal is clearly mutually beneficial if and only if $v_{ii_2\hat{q}t}>v_{i'i_2\hat{q}t}$ (if they are equal, no deal occurs, consistent with an infinitesimal fixed cost of negotiating). This will ultimately be the case if and only if there is a high-type buyer ($i=h$) and a low-type target ($i'=\ell$), because high-productivity firms obtain strictly higher profits ($\pi_{hi_2\hat{q}t}>\pi_{\ell i_2\hat{q}t}$) and will face the same risk of creative destruction ($\delta_{hi_2\hat{q}t}=\delta_{\ell i_2\hat{q}t}$, shown below).[^79] Consequently, the expected value of a new blueprint for the acquirer (net of deal price) is $$\begin{align}
 \bar{v}_{{\rm m}it} &= \varrho \int_{-\infty}^\infty\sum_{i'\in\{h,\ell\}}\sum_{i_2\in\{h,\ell,\varnothing\}}\mathbb{I}_{v_{ii_2\hat{q}t}>v_{i'i_2\hat{q}t}}(v_{ii_2\hat{q}t} - v_{i'i_2\hat{q}t})f_{i'i_2\hat{q}t}d\hat{q} \\
 &= \mathbb{I}_{i=h}\varrho f_{\ell t} \int_{-\infty}^\infty\sum_{i_2\in\{h,\ell,\varnothing\}}(v_{hi_2\hat{q}t} - v_{\ell i_2\hat{q}t})\frac{f_{\ell i_2\hat{q}t}}{f_{\ell t}}d\hat{q}.
-
+\tag{C.78}
 \end{align}$$ There is zero expected value to M&A if the acquirer is low-productivity, because no deal will ever go through. This implies $X_{{\rm m}\ell t}=0$. For a high-productivity firm, a deal will only take place if M&A search identifies a low-productivity blueprint (hence the multiplication by $f_{\ell t}=N_{\ell t}/N_t$); conditional on finding such a target, the acquirer gets $\varrho$ of the (expected) surplus.
 
-The blueprint-loss intensities $\delta_{ijt}=\delta_{i_1i_2\hat{q}t}$ in ) are pinned down by the fact that the flows of blueprints out of existing markets via quality innovation (creative destruction) must equal flows in: $$
+The blueprint-loss intensities $\delta_{ijt}=\delta_{i_1i_2\hat{q}t}$ in (C.69) are pinned down by the fact that the flows of blueprints out of existing markets via quality innovation (creative destruction) must equal flows in: $$
 \delta_{i_1i_2\hat{q}t}N_{i_1i_2\hat{q}t} = \sum_{i\in\{h,\ell\}} \bigl(\underbrace{\Phi_{\rm q}(x_{{\rm q}it})N_{it}f_{i_1i_2\hat{q}t}}_{\textrm{incumbents}} + \underbrace{\Phi_{\rm q}(x_{{\rm Eq}it})\omega_i\bar{s}L_tf_{i_1i_2\hat{q}t}}_{\textrm{new firms}}\bigr) ,
 $$ where the policies $x_{{\rm Eq}it}$ are the amount of labor each type-$a_i$ entrepreneur dedicates to quality innovation. In the next section, we will prove that these policies are identical to the incumbent firm policies $x_{{\rm q}it}$. Both terms on the right-hand side are multiplied by the densities $f_{i_1i_2\hat{q}t}=N_{i_1i_2\hat{q}t}/N_t$ because entry is random across blueprints and therefore proportional to the number of existing blueprints with those characteristics. It follows that the solution is $$
 \delta_{i_1i_2\hat{q}t} = \delta_t = \sum_{i\in\{h,\ell\}}\left(f_{it} + \omega_i\frac{\bar{s}L_t}{N_t}\right)\Phi_{{\rm q}i}(x_{{\rm q}it}),
@@ -1415,19 +1414,19 @@ $$ yielding the solution $$
 \delta_{i_1i_2\hat{q}t}^\psi = \delta_{i_1t}^\psi = \mathbb{I}_{i_1=\ell}\Psi(x_{{\rm m}ht})f_h,
 $$ which depends on the producer's type (only low types will choose to sell blueprints), but is invariant to the other blueprint characteristics $i_2$ and $\hat{q}$.
 
-Using these intensities along with the values ) through ), the HJB ) with ) can be separated into a system of $n_{it}$ HJB equations (with $i=i_1$) of the form $$\begin{multline}
+Using these intensities along with the values (C.74) through (C.78), the HJB (C.63) with (C.69) can be separated into a system of $n_{it}$ HJB equations (with $i=i_1$) of the form $$\begin{multline}
 \underbrace{\rho_{it}v_{ii_2\hat{q}t}}_{\textrm{discount}} = \underbrace{\pi_{ii_2\hat{q}t} - \hat{w}_{{\rm x}t}x_{it}}_{\textrm{cash flow}} + \underbrace{\Phi_{\rm n}(x_{{\rm n}it})\bar{v}_{{\rm n}it}}_{\textrm{new variety}} +\underbrace{ \Phi_{\rm q}(x_{{\rm q}it})\bar{v}_{{\rm q}it}}_{\textrm{quality innov.}} + \underbrace{\Psi(x_{{\rm m}it})\bar{v}_{{\rm m}it}}_{\textrm{acquisition}} \\
 - \underbrace{\vphantom{\frac{\partial v_{ii_2\hat{q}t}}{\partial\hat{q}}} \delta_tv_{ii_2\hat{q}t}}_{\textrm{creative destr.}} + \underbrace{\vphantom{\frac{\partial v_{ii_2\hat{q}t}}{\partial\hat{q}}} \mathbb{I}_{i=\ell}\Psi(x_{{\rm m}ht})f_{ht}(1-\varrho)(v_{hi_2\hat{q}t}- v_{\ell i_2\hat{q}t})}_{\textrm{M\&A exit}} - \underbrace{\frac{\partial v_{ii_2\hat{q}t}}{\partial\hat{q}}g_{Qt}}_{\textrm{quality depr.}} + \underbrace{\vphantom{\frac{\partial v_{ii_2\hat{q}t}}{\partial\hat{q}}} \frac{\partial v_{ii_2\hat{q}t}}{\partial t}}_{\textrm{time path}}.
 
 \end{multline}$$ Fixing time $t$, the whole system of HJBs for blueprint values therefore constitutes an exactly identified system across $\{i_1,i_2,\hat{q}\}\in\{h,\ell\}\times\{h,\ell,\varnothing\}\times\mathbb{R}$. This cross-section is still infinite-dimensional because the quality distribution spans $\mathbb{R}$. However, we can reduce it to a finite-dimensional system by using the fact that the profit coefficients $\pi_{i_1i_2\hat{q}t}$ are multiplicatively separable across market structure and quality: $$
 \pi_{i_1i_2\hat{q}t} = \pi_{i_1i_2t}e^{(\eta-1)\hat{q}}.
-
+\tag{C.84}
 $$ Thus, a reasonable conjecture is that the value of a blueprint takes the separable form $$
 v_{i_1i_2\hat{q}t} = v_{i_1i_2t}^{\rm P}e^{(\eta-1)\hat{q}} + v_{i_1t}^{\rm G},
-
-$$ where $v_{i_1i_2t}^{\rm P}e^{(\eta-1)\hat{q}}$ is naturally interpreted as the present value of the blueprint's future profits and $v_{i_1t}^{\rm G}$ the present value of growth opportunities. Substituting ) into ) and collecting terms in $e^{(\eta-1)\hat{q}}$ implies, for each pair $\{i_1,i_2\}$, the two sets of equations $$
+\tag{C.85}
+$$ where $v_{i_1i_2t}^{\rm P}e^{(\eta-1)\hat{q}}$ is naturally interpreted as the present value of the blueprint's future profits and $v_{i_1t}^{\rm G}$ the present value of growth opportunities. Substituting (C.85) into (C.83) and collecting terms in $e^{(\eta-1)\hat{q}}$ implies, for each pair $\{i_1,i_2\}$, the two sets of equations $$
 (\rho_{it}+\delta_t+(\eta-1)g_{Qt})v_{i_1i_2t}^{\rm P} = \pi_{i_1i_2t} + \mathbb{I}_{i_1=\ell}\Psi(x_{{\rm m}ht})f_{ht}(1-\varrho)(v_{hi_2t}^{\rm P}- v_{\ell i_2t}^{\rm P}) + \frac{\partial v_{i_1i_2t}^{\rm P}}{\partial t}
-
+\tag{C.86}
 $$ and, using the first-order conditions for R&D and M&A expenditures, $$\begin{multline}
 (\rho_{it} + \delta_t)v_{i_1t}^{\rm G} = (1-\varepsilon)(\Phi_{\rm n}(x_{{\rm n}it})\bar{v}_{{\rm n}it} +\Phi_{\rm q}(x_{{\rm q}it})\bar{v}_{{\rm q}it} + \Psi(x_{{\rm m}it})\bar{v}_{{\rm m}it}) \\
 + \mathbb{I}_{i=\ell}\Psi(x_{{\rm m}ht})f_{ht}(1-\varrho)(v_{ht}^{\rm G}- v_{\ell t}^{\rm G}) + \frac{\partial v_{i_1t}^{\rm G}}{\partial t}.
@@ -1443,7 +1442,7 @@ $$ and, using the first-order conditions for R&D and M&A expenditures, $$\begin{
 
 ### Aggregate economic growth 
 
-We can combine firms' policies with the expression for aggregate output ) to compute aggregate economic growth and its components. The growth rate of aggregate output per capita equals $$
+We can combine firms' policies with the expression for aggregate output (C.34) to compute aggregate economic growth and its components. The growth rate of aggregate output per capita equals $$
 g_{yt} = \frac{1}{\eta-1}g_{Nt} + g_{Qt} + g_{\bar{a}t} + g_{\Omega t} + g_{l_pt}.
 $$ It will turn out that only the first two terms, the growth rates of the number of varieties ($g_{Nt}=\dot{N}_t/N_t$) and aggregate quality ($g_{Qt}=\dot{Q}_t/Q_t$), are needed to characterize the equilibrium. Growth in new varieties is given by $$
 g_{Nt} = \sum_{i\in\{h,\ell\}}\Phi_{\rm n}(x_{{\rm n}it})\left(f_{it}+\omega_i\bar{s}\frac{L_t}{N_t}\right).
@@ -1465,17 +1464,17 @@ I formalize the assumption that individuals within a household make decisions as
 
 Let us index the individuals within a family by $k$. At any time $t$, we can partition the family into those individuals who are currently alive ($k\in[0,\varpi_t]$) and those that will be born in a future period ($k\in(\varpi_t,\infty)$). The flow utility of the family is the total utility of living members at time $t$: $$
 u_t \equiv \int_0^{\varpi_t}u(c_{kt},l_{kt})dk,
-
-$$ where the individual utility functions are given by ). The family is a dynasty, valuing the utility of future generations and discounting it at the same rate $\rho$ with which they discount their own. Hence, the family chooses individual consumption and labor policies $\{c_{kt},l_{pkt},l_{xkt},x_{{\rm En}kt},x_{{\rm Eq}kt}\}$ and portfolio policies $\{\alpha_t\}$ (defined below) for all times $t$ and all individuals $k$ (born and unborn) to maximize the total expected family utility $$
+\tag{C.97}
+$$ where the individual utility functions are given by (5). The family is a dynasty, valuing the utility of future generations and discounting it at the same rate $\rho$ with which they discount their own. Hence, the family chooses individual consumption and labor policies $\{c_{kt},l_{pkt},l_{xkt},x_{{\rm En}kt},x_{{\rm Eq}kt}\}$ and portfolio policies $\{\alpha_t\}$ (defined below) for all times $t$ and all individuals $k$ (born and unborn) to maximize the total expected family utility $$
 U_t \equiv \max_{\{c_{k,t+\tau},l_{k,t+\tau},x_{k,t+\tau}\}}\left\{\int_0^\infty e^{-\rho \tau}u_{t+\tau}d\tau\right\},
-
-$$ where, again, family flow utility is defined by ).
+\tag{C.98}
+$$ where, again, family flow utility is defined by (C.97).
 
 A consequence of this setting is that, for any $\varpi_t\in(0,L_t]$, each family will represent a fully diversified mass of individuals in which the proportions of each labor and entrepreneurial type equal the overall population proportions ($\bar{s}$ and $\omega$). All families will therefore be symmetric and the equilibrium decisions at the individual level will be the same for all $\varpi_t$. Without loss of generality, then, we can set $\varpi_t=L_t$ and solve the problem of a representative family composed of all individuals in the economy.
 
 ### Optimal household policies 
 
-Even in the presence of yet-nonexistent cohorts in the household's maximization, the derivation of the household's HJB equation is standard. Under $\varpi_t=L_t$, the utility maximand ) can be written recursively as $$
+Even in the presence of yet-nonexistent cohorts in the household's maximization, the derivation of the household's HJB equation is standard. Under $\varpi_t=L_t$, the utility maximand (C.98) can be written recursively as $$
 U_t = \int_t^Te^{-\rho(s-t)}u_sds + e^{-\rho(T-t)}U_T,
 $$ for any $T\geq t$ (I suppress the maximization for convenience). Now, multiplying this equation by $e^{-\rho t}$ and adding $\int_{t_0}^te^{-\rho s}u_sds$ for some $t_0<t$ to both sides, we get $$
 \int_{t_0}^te^{-\rho s}u_sds + e^{-\rho t}U_t = \int_{t_0}^Te^{-\rho s}u_sds + e^{-\rho T}U_T.
@@ -1483,7 +1482,7 @@ $$ This equation means the expression on the left-hand side is a martingale; the
 \frac{d}{dt}\left(\int_{t_0}^te^{-\rho s}u_sds + e^{-\rho t}U_t\right) = 0.
 $$ Evaluating this expression and bringing back the maximization implies the HJB equation $$
 \rho U_t = \sup_{\alpha_t,\{c_{kt},l_{kt},x_{kt}\}}\left\{u_t + \dot{U}_t\right\}.
-
+\tag{C.102}
 $$ To solve this, we must express $U_t$ as a function of the state variables of the household.
 
 The first state variable of the household is its total financial wealth $W_t$. The household accumulates wealth through three endogenous sources of income. The first is labor income,[^80] $$
@@ -1504,45 +1503,45 @@ $$ consistent with the fact that all tradable wealth in the economy is held in c
 
 The second state variable of the household captures expected growth in off-balance-sheet wealth, such as future labor income. We will prove that aggregate output $Y_t$ and time $t$ are sufficient information to summarize this state. Consider, as an example, the present value of aggregate income from production labor: $$
 H_{{\rm p}t} \equiv \int_0^\infty e^{-\int_0^\tau r_{f,t+\tau'}d\tau'}w_{p,t+\tau}L_{p,t+\tau}d\tau.
-$$ We showed in Section 11.1.3 that total income $w_{{\rm p}t}L_{{\rm p}t}=\Lambda_tY_t$ for labor share $\Lambda_t$ a deterministic function of time. Thus, the present value of production-labor income can be stated as $$
+$$ We showed in Section C.1.3 that total income $w_{{\rm p}t}L_{{\rm p}t}=\Lambda_tY_t$ for labor share $\Lambda_t$ a deterministic function of time. Thus, the present value of production-labor income can be stated as $$
 H_{{\rm p}t} = Y_t \int_0^\infty e^{-\int_0^\tau (r_{f,t+\tau'}-g_{Y,t+\tau'})d\tau'}\Lambda_{t+\tau}d\tau = Y_th_p(t),
 $$ the product of aggregate output and a deterministic function of time. Similar arguments can be made for human wealth from skilled labor and new-firm creation. Unlike wealth $W_t$, which has an endogenous accumulation equation, the household takes aggregate output and its growth rate $\dot{Y}_t/Y_t=g_{Yt}$ as given.
 
-To solve the HJB equation ), I first conjecture that $U_t$ is a function of wealth, aggregate output, and time, implying that $$
+To solve the HJB equation (C.102), I first conjecture that $U_t$ is a function of wealth, aggregate output, and time, implying that $$
 \rho U_t = \sup_{\alpha_t,\{c_{kt},l_{kt},x_{kt}\}}\left\{u_t + \frac{\partial U_t}{\partial W_t}\dot{W}_t + \frac{\partial U_t}{\partial Y_t}\dot{Y}_t + \frac{\partial U_t}{\partial t}\right\}.
-
+\tag{C.112}
 $$ Consistent with the absence of systematic risks, the first-order condition for the allocation $\alpha_t$ implies the return restriction $$
 r_{Vt} = r_{ft},
 $$ as otherwise there would be an arbitrage opportunity. The first-order conditions for consumption are $$
 c_{kt}^{-1} = \frac{\partial U_t}{\partial W_t},
-
+\tag{C.114}
 $$ which implies that all individuals consume the same amount $c_{kt}=c_t=C_t/L_t$. The first-order conditions for production laborers are $$
 \chi l_{{\rm p}kt}^{1/\zeta} = \frac{\partial U_t}{\partial W_t}w_{{\rm p}t},
-
+\tag{C.115}
 $$ which, similarly, implies that $l_{{\rm p}kt}=l_{{\rm p}t}$. Likewise, for skilled laborers, we have $$
 \chi l_{{\rm x}kt}^{1/\zeta} = \frac{\partial U_t}{\partial W_t}w_{{\rm x}t},
-
+\tag{C.116}
 $$ so $l_{{\rm x}kt}=l_{{\rm x}t}$. Finally, the first-order conditions for type-$a_i$ entrepreneurial effort into each technology is $$
 w_{{\rm x}t} = \varepsilon(1-\alpha)\varphi x_{{\rm En}it}^{\varepsilon-1}\bar{v}_{{\rm n}it}y_t \quad\textrm{and}\quad w_{{\rm x}t} = \varepsilon\alpha\varphi x_{{\rm Eq}it}^{\varepsilon-1}\bar{v}_{{\rm q}it}y_t.
-
+\tag{C.117}
 $$ Entrepreneurs weigh the expected market value of their investment against the foregone skilled wage they would have received if they had instead worked for an incumbent. Dividing these by $y_t$ implies that the entrepreneurs have exactly the same first-order conditions as incumbents, and therefore the exact same R&D policies conditional on type.
 
 Next, conjecture that the solution to the value function along the equilibrium path is $$
 U_t = k(t)L_t + \frac{L_t}{\rho-g_L}\log\left(\frac{W_t+Y_th(t)}{L_t}\right)
-
+\tag{C.118}
 $$ for some functions $k(t)$ and $h(t)$ of time. In line with the intuition above, the function $h(t)$ will be such that $Y_th(t)$ represents the present value of non-financial wealth. Foreseeing this, let us define total wealth as $$
 \overline{W}_t \equiv W_t+Y_th(t).
-$$ It will prove to be the case that $\overline{W}_t$ equals the present value of total consumption. Now substitute the conjecture ) into the first-order conditions ) through ). We then have per capita consumption $$
+$$ It will prove to be the case that $\overline{W}_t$ equals the present value of total consumption. Now substitute the conjecture (C.118) into the first-order conditions (C.114) through (C.116). We then have per capita consumption $$
 c_t = (\rho-g_L)\frac{\overline{W}_t}{L_t},
-
-$$ the standard result for a unit EIS. Combining this with the market-clearing condition $c_t=Y_t/L_t$, the labor supply first-order conditions ) and ) imply $$
+\tag{C.120}
+$$ the standard result for a unit EIS. Combining this with the market-clearing condition $c_t=Y_t/L_t$, the labor supply first-order conditions (C.115) and (C.116) imply $$
 l_{{\rm p}t} = \left(\chi^{-1}\frac{w_{{\rm p}t}}{Y_t/L_t}\right)^\zeta \quad\textrm{and}\quad l_{{\rm x}t} = \left(\chi^{-1}\frac{w_{{\rm x}t}}{Y_t/L_t}\right)^\zeta.
-$$ These labor supply curves can be combined with the labor demand curves from firms to solve for labor hours and wages. For production labor, we have the aggregate demand curve ) with $L_{{\rm p}t}=(1-\bar{s})l_{{\rm p}t}L_t$, implying the solution $$
+$$ These labor supply curves can be combined with the labor demand curves from firms to solve for labor hours and wages. For production labor, we have the aggregate demand curve (C.36) with $L_{{\rm p}t}=(1-\bar{s})l_{{\rm p}t}L_t$, implying the solution $$
 l_{{\rm p}t} = \left(\frac{\Lambda_t}{\chi(1-\bar{s})l_{{\rm p}t}}\right)^\zeta = \left(\frac{\Lambda_t}{\chi(1-\bar{s})}\right)^{\frac{\zeta}{1+\zeta}}.
-
-$$ For skilled labor, the policies ) through ) imply total demand from incumbents $$
+\tag{C.122}
+$$ For skilled labor, the policies (C.71) through (C.73) imply total demand from incumbents $$
 \int_0^{M_t}X_{it}di = \sum_{i\in\{h,\ell\}}f_{it}(x_{{\rm n}it}+x_{{\rm q}it}+x_{{\rm m}it})N_t = \hat{w}_{{\rm x}t}^{-1/(1-\varepsilon)}\kappa_t^{\rm inc}N_t,
-$$ where, from ) to ), the object $$
+$$ where, from (C.71) to (C.73), the object $$
 \kappa_t^{\rm inc} \equiv \sum_{i\in\{h,\ell\}}f_{it}\hat{w}_{{\rm x}t}^{1/(1-\varepsilon)}(x_{{\rm n}it}+x_{{\rm q}it}+x_{{\rm m}it})
 $$ is independent of the wage $\hat{w}_{{\rm x}t}$. Recall that labor hours $l_{{\rm x}t}$ include hours supplied to both incumbents and private entrepreneurial efforts. Thus, the total skilled labor supply that must meet this demand is total hours $\bar{s}l_{{\rm x}t}L_t$ minus entrepreneurial hours $$
 \int_0^{L_t}(x_{{\rm En}kt}+x_{{\rm Eq}kt})dk = \sum_{i\in\{h,\ell\}}\omega_i(x_{{\rm n}it}+x_{{\rm q}it})\bar{s}L_t = \hat{w}_{{\rm x}t}^{-1/(1-\varepsilon)}\kappa_t^{\rm ent}\bar{s}L_t,
@@ -1552,13 +1551,13 @@ $$ Now equate aggregate labor supply with demand, $$
 (\chi^{-1}\hat{w}_{{\rm x}t})^\zeta\bar{s}L_t - \hat{w}_{{\rm x}t}^{-1/(1-\varepsilon)}\kappa_t^{\rm ent}\bar{s}L_t = \hat{w}_{{\rm x}t}^{-1/(1-\varepsilon)}\kappa_t^{\rm inc}N_t,
 $$ and solve for the wage: $$
 \hat{w}_{{\rm x}t} = \left(\chi^\zeta\left(\kappa_t^{\rm ent} + \kappa_t^{\rm inc}\frac{N_t}{\bar{s}L_t}\right)\right)^{\frac{1-\varepsilon}{1+\zeta(1-\varepsilon)}}.
-
+\tag{C.128}
 $$ Substituting this back into the supply curve gives $$
 l_{{\rm x}t} = (\chi^{-1}\hat{w}_{{\rm x}t})^\zeta.
-
+\tag{C.129}
 $$
 
-To verify the conjecture, substitute the optimal policies above and the conjecture ) into the HJB ). First, note that the utility flow becomes $$
+To verify the conjecture, substitute the optimal policies above and the conjecture (C.118) into the HJB (C.112). First, note that the utility flow becomes $$
 u_t = L_t\left(\log(\rho-g_L) + \log\frac{\overline{W}_t}{L_t} - (1-\bar{s})\chi\frac{l_{{\rm p}t}^{1+1/\zeta}}{1+1/\zeta} - \bar{s}\chi\frac{l_{{\rm x}t}^{1+1/\zeta}}{1+1/\zeta}\right),
 $$ where the labor supply terms are functions of time only. Second, note that $W_t=V_t$. Thus, the HJB becomes $$\begin{multline}
 (\rho - g_L)k(t) = \log(\rho-g_L) - (1-\bar{s})\chi\frac{l_{{\rm p}t}^{1+1/\zeta}}{1+1/\zeta} - \bar{s}\chi\frac{l_{{\rm x}t}^{1+1/\zeta}}{1+1/\zeta} \\
@@ -1566,7 +1565,7 @@ $$ where the labor supply terms are functions of time only. Second, note that $W
 
 \end{multline}$$ Because the ratio $V_t/Y_t$ is a function of time only (proven formally in the next section), so too are the ratios $$
 \frac{V_t}{\overline{W}_t} = \frac{V_t/Y_t}{V_t/Y_t+h(t)} \quad\textrm{and}\quad \frac{Y_th(t)}{\overline{W}_t} = \frac{h(t)}{V_t/Y_t+h(t)}.
-$$ This confirms the form of the conjecture ). However, the ordinary differential equation ) only characterizes $k(t)$ in terms of the function $h(t)$. The next section computes $h(t)$ analytically. In all parts of the paper, including the transition path, the specific functional form of $k(t)$ turns out to be irrelevant, because policies and resource allocations do not explicitly depend on $k(t)$. All that matters is that it exists, which ) confirms.
+$$ This confirms the form of the conjecture (C.118). However, the ordinary differential equation (C.131) only characterizes $k(t)$ in terms of the function $h(t)$. The next section computes $h(t)$ analytically. In all parts of the paper, including the transition path, the specific functional form of $k(t)$ turns out to be irrelevant, because policies and resource allocations do not explicitly depend on $k(t)$. All that matters is that it exists, which (C.131) confirms.
 
 ### State-price density and asset prices 
 
@@ -1576,19 +1575,19 @@ $$ where, again, per-capita consumption $c_t$ equals per-capita output $y_t$. Th
 \frac{\dot{\xi}_t}{\xi_t} = -\rho - g_{yt}.
 $$ By the absence of arbitrage, the riskfree rate is equal to $$
 r_{ft} = -\frac{\dot{\xi}_t}{\xi_t} = \rho + g_{yt},
-$$ and all risk premia are equal to zero. Hence, the growth-adjusted discount rate applied to each firm, described in Appendix 11.2.1, is $$
+$$ and all risk premia are equal to zero. Hence, the growth-adjusted discount rate applied to each firm, described in Appendix C.2.1, is $$
 \rho_{it} = r_{ft} - g_{yt} = \rho.
 $$
 
-We can use this discount rate to compute $h(t)$ in ). Note that the present value of aggregate consumption equals $$
+We can use this discount rate to compute $h(t)$ in (C.118). Note that the present value of aggregate consumption equals $$
 \int_0^\infty e^{-\int_0^\tau r_{f,t+\tau'}d\tau'}C_{t+\tau}d\tau = C_t\int_0^\infty e^{-(\rho-g_L)\tau}d\tau = \frac{C_t}{\rho-g_L} = \overline{W}_t,
 $$ where the last equation follows from the household's optimal consumption policy. Total wealth $\overline{W}_t$ is the present value of consumption. Using the definition of total wealth and solving for $h(t)$, we get $$
 h(t) = \frac{1}{\rho-g_L} - \frac{V_t}{Y_t},
-
+\tag{C.138}
 $$ where $$
 \frac{V_t}{Y_t} = \frac{1}{L_t}\int_0^{M_t}\hat{V}_{it}di = \frac{N_t}{L_t}\int_{-\infty}^\infty\sum_{i_1\in\{h,\ell\}}\sum_{i_2\in\{h,\ell,\varnothing\}}v_{i_1i_2\hat{q}t}f_{i_1i_2\hat{q}t}d\hat{q},
-
-$$ which is indeed a function of time only. Substituting ) and ) back into ) characterizes the solution for $k(t)$, with terminal condition $\lim_{t\to\infty}k(t)$ equal to the constant solution in the balanced-growth equilibrium.
+\tag{C.139}
+$$ which is indeed a function of time only. Substituting (C.138) and (C.139) back into (C.131) characterizes the solution for $k(t)$, with terminal condition $\lim_{t\to\infty}k(t)$ equal to the constant solution in the balanced-growth equilibrium.
 
 ## Distribution 
 
@@ -1613,7 +1612,7 @@ It is straightforward to combine this drift with the jumps across characteristic
 - \delta_tN_{i\varnothing\hat{q}t} - \mathbb{I}_{i=\ell}\Psi_{ht}f_{ht}N_{i\varnothing\hat{q}t}.
 \end{multline}$$ Dividing by $N_t$ and using the fact that $\dot{f}_{Zt} = \dot{N}_{Zt}/N_t-(\dot{N}_t/N_t)f_{Zt}$ implies the KFE $$
 \dot{f}_{i\varnothing\hat{q}t} + g_{Nt}f_{i\varnothing\hat{q}t} = \frac{\partial f_{i\varnothing\hat{q}t}}{\partial \hat{q}}g_{Qt} + \Phi_{{\rm n}it}(f_{it} + \nu_{it})\Gamma_{\hat{q}} + (\mathbb{I}_{i=h}-\mathbb{I}_{i=\ell})\Psi_{ht}f_{ht}f_{\ell\varnothing\hat{q}t} - \delta_tf_{i\varnothing\hat{q}t}.
-
+\tag{C.145}
 $$ Similarly, for a same-type leader-follower pair $i_1=i_2=i$, and letting $-i\equiv\{h,\ell\}\setminus\{i\}$, we have blueprint flows $$\begin{multline}
 \dot{N}_{ii\hat{q}t} = \frac{\partial f_{ii\hat{q}t}}{\partial \hat{q}}g_{Qt}N_t + \Phi_{{\rm q}it}(N_{it} + \omega_i\bar{s}L_t)(f_{ii,\hat{q}-\log\lambda,t}+f_{i,-i,\hat{q}-\log\lambda,t}+f_{i\varnothing,\hat{q}-\log\lambda,t}) \\
 + \mathbb{I}_{i=h}\Psi_{ht}N_{ht}f_{\ell h\hat{q}t} - \delta_tN_{ii\hat{q}t} - \mathbb{I}_{i=\ell}\Psi_{ht}f_{ht}N_{\ell\ell\hat{q}t},
@@ -1628,11 +1627,11 @@ $$ Similarly, for a same-type leader-follower pair $i_1=i_2=i$, and letting $-i\
 \dot{f}_{i,-i,\hat{q}t} + g_{Nt}f_{i,-i,\hat{q}t} = \frac{\partial f_{i,-i,\hat{q}t}}{\partial \hat{q}}g_{Qt} + \Phi_{{\rm q}it}(f_{it} + \nu_{it})(f_{-ii,\hat{q}-\log\lambda,t}+f_{-i,-i,\hat{q}-\log\lambda,t}+f_{-i\varnothing,\hat{q}-\log\lambda,t}) \\
 + \mathbb{I}_{i=h}\Psi_{ht}f_{ht}f_{\ell\ell\hat{q}t} - \delta_tf_{i,-i,\hat{q}t} - \mathbb{I}_{i=\ell}\Psi_{ht}f_{ht}f_{\ell h\hat{q}t}.
 
-\end{multline}$$ Given R&D and M&A policies, the KFEs ), ), and ) fully characterize the time path of the blueprint distribution.
+\end{multline}$$ Given R&D and M&A policies, the KFEs (C.145), (C.147), and (C.149) fully characterize the time path of the blueprint distribution.
 
 We can aggregate these KFEs to characterize the evolution of the total blueprint share across firm types $f_{it}$. Specifically, integrating the KFEs for $i_1=h$ across qualities and summing over follower types implies[^83] $$
 \dot{f}_{ht} + g_{Nt}f_{ht} = \Phi_{{\rm n}ht}(f_{ht} + \nu_{ht}) + \Phi_{{\rm q}ht}(f_{ht} + \nu_{ht}) + \Psi_{ht}f_{ht}f_{\ell t} - \delta_tf_{ht}.
-
+\tag{C.150}
 $$ Substituting in $g_{Nt}$ and $\delta_t$ implies $$
 \dot{f}_{ht} = (\Phi_{{\rm n}ht} + \Phi_{{\rm q}ht})(f_{ht} + \nu_{ht})f_{\ell t} - (\Phi_{{\rm n}\ell t} + \Phi_{{\rm q}\ell t})(f_{\ell t} + \nu_{\ell t})f_{ht} + \Psi_{ht}f_{ht}f_{\ell t}.
 $$ This expression gives some insight into why equilibria are stable and eventually converge to a balanced-growth path in which both types maintain positive market share. If low-productivity firms have all the market share ($f_{\ell t}=1$), then $$
@@ -1714,47 +1713,47 @@ Every firm begins its life with one product, so the initial condition is $m(n|a_
 
 \end{multline}$$ The solution to this differential-difference equation is the function $$
 m(n|a_i,\tau) = \frac{(\bar{\Phi}_i-\bar{\delta}_i)e^{-(\bar{\Phi}_i-\bar{\delta}_i)\tau}}{\bar{\Phi}_i-\bar{\delta}_ie^{-(\bar{\Phi}_i - \bar{\delta}_i)\tau}}\left(\frac{\bar{\Phi}_i(1-e^{-(\bar{\Phi}_i-\bar{\delta}_i)\tau})}{\bar{\Phi}_i - \bar{\delta}_ie^{-(\bar{\Phi}_i-\bar{\delta}_i)\tau}}\right)^{n-1}.
-
-$$ This solution can be derived via the probability-generating function of Kendall (1948), as laid out in Luttmer (2011) and Klette and Kortum (2004). Alternatively, one could verify this solution by simply substituting ) into the conditional KFEs ).
+\tag{D.9}
+$$ This solution can be derived via the probability-generating function of Kendall (1948), as laid out in Luttmer (2011) and Klette and Kortum (2004). Alternatively, one could verify this solution by simply substituting (D.9) into the conditional KFEs (D.8).
 
 ### Distribution of age and type 
 
 Aggregating the KFEs for $m_i(n,\tau)$ over $n$ for any $\tau>0$, we have $$
 g_Nm_i(\tau) = -\frac{\partial m_i(\tau)}{\partial \tau} - \bar{\delta}_i m_i(1,\tau).
-
+\tag{D.10}
 $$ Dividing by $m_i(\tau)$ and integrating over $\tau$ implies that the solution to this is $$
 m_i(\tau) = \kappa_i\exp\left\{-\left(g_N\tau + \bar{\delta}_i\int_0^\tau m(1|a_i,\tau')d\tau'\right)\right\},
-
-$$ for some constants of integration $\kappa_i$. Using the conditional size distribution ) at $n=1$, $$
+\tag{D.11}
+$$ for some constants of integration $\kappa_i$. Using the conditional size distribution (D.9) at $n=1$, $$
 m(1|a_i,\tau) = \frac{(\bar{\Phi}_i-\bar{\delta}_i)e^{-(\bar{\Phi}_i-\bar{\delta}_i)\tau}}{\bar{\Phi}_i-\bar{\delta}_ie^{-(\bar{\Phi}_i-\bar{\delta}_i)\tau}},
-$$ the integral in ) evaluates to $$
+$$ the integral in (D.11) evaluates to $$
 \bar{\delta}_i\int_0^\tau m(1|a_i,\tau')d\tau' = \log(|\bar{\Phi}_i - \bar{\delta}_ie^{-(\bar{\Phi}_i-\bar{\delta}_i)\tau'}|)\bigl\rvert_0^\tau = \log\left(\frac{\bar{\Phi}_i - \bar{\delta}_ie^{-(\bar{\Phi}_i-\bar{\delta}_i)\tau}}{\bar{\Phi}_i-\bar{\delta}_i}\right).
 $$ If $\bar{\Phi}_i>\bar{\delta}_i$ (type-$a_i$ firms grow on average), then this grows asymptotically to a constant $\log(\bar{\Phi}_i/(\bar{\Phi}_i-\bar{\delta}_i))$. If $\bar{\Phi}_i<\bar{\delta}_i$, then this can be written as $$
 \bar{\delta}_i\int_0^\tau m(1|a_i,\tau')d\tau' = \log\left(\frac{\bar{\delta}_i e^{(\bar{\delta}_i-\bar{\Phi}_i)\tau} - \bar{\Phi}_i}{\bar{\delta}_i-\bar{\Phi}_i}\right) = (\bar{\delta}_i-\bar{\Phi}_i)\tau + \log\left(\frac{\bar{\delta}_i - \bar{\Phi}_ie^{-(\bar{\delta}_i-\bar{\Phi}_i)\tau}}{\bar{\delta}_i-\bar{\Phi}_i}\right),
 $$ which asymptotically grows linearly with $\tau$.
 
-The last step in solving for $m_i(\tau)$ is finding the constants $\kappa_i$ in ). These expressions need to integrate to the total firm-type shares $m_i=\int_0^\infty m_i(\tau)d\tau$, so it must be that $$
+The last step in solving for $m_i(\tau)$ is finding the constants $\kappa_i$ in (D.11). These expressions need to integrate to the total firm-type shares $m_i=\int_0^\infty m_i(\tau)d\tau$, so it must be that $$
 \kappa_i = \frac{m_i}{\bar{m}_i}, \quad\textrm{where}\quad \bar{m}_i \equiv \int_0^\infty \exp\left\{-\left(g_N\tau + \bar{\delta}_i\int_0^\tau m(1|a_i,\tau')d\tau'\right)\right\} d\tau.
 $$ To solve for $m_i$, and thus for $m_i(\tau)$, note first that, at $\tau=0$, we have $$
 m_i(\tau=0) = \kappa_i = \frac{m_i}{\bar{m}_i},
-
+\tag{D.16}
 $$ and hence the conditional share of type-$a_i$ firms at $\tau=0$ is $$
 m(a_i|\tau=0) = \frac{m_i(\tau=0)}{m_h(\tau=0)+m_\ell(\tau=0)} = \frac{m_i/\bar{m}_i}{m_h/\bar{m}_h+m_\ell/\bar{m}_\ell}.
 $$ Second, note that the conditional share at $\tau=0$ is also equal to the relative rates of entry: $$
 m(a_i|\tau=0) = \frac{\omega_i(\Phi_{{\rm n}i}+\Phi_{{\rm q}i})}{\omega_h(\Phi_{{\rm n}h}+\Phi_{{\rm q}h})+\omega_\ell(\Phi_{{\rm n}\ell}+\Phi_{{\rm q}\ell})}.
 $$ Equating these two expressions and solving for $m_i$ implies $$
 m_i = \frac{\omega_i(\Phi_{{\rm n}i}+\Phi_{{\rm q}i})\bar{m}_i}{\omega_h(\Phi_{{\rm n}h}+\Phi_{{\rm q}h})\bar{m}_h+\omega_\ell(\Phi_{{\rm n}\ell}+\Phi_{{\rm q}\ell})\bar{m}_\ell}.
-$$ Substituting this back into ), we have $$
+$$ Substituting this back into (D.16), we have $$
 \kappa_i = \frac{m_i}{\bar{m}_i} = \frac{\omega_i(\Phi_{{\rm n}i}+\Phi_{{\rm q}i})}{\omega_h(\Phi_{{\rm n}h}+\Phi_{{\rm q}h})\bar{m}_h+\omega_\ell(\Phi_{{\rm n}\ell}+\Phi_{{\rm q}\ell})\bar{m}_\ell},
 $$ and hence a closed-form solution for $m_i(\tau)$.
 
-Finally by Bayes' rule, we can multiply the conditional distribution ) with the marginal distribution ) to get the solution $m_i(n,\tau)$.
+Finally by Bayes' rule, we can multiply the conditional distribution (D.9) with the marginal distribution (D.11) to get the solution $m_i(n,\tau)$.
 
 ## Derivation of firm entry and exit rates 
 
 The firm entry rate $\mathcal{E}_{\rm entry}$ is defined as the flow of new firms being created relative to the number of incumbent firms: $$
 \mathcal{E}_{{\rm entry},t} = \frac{\sum_{i\in\{h,\ell\}}(\Phi_{{\rm n}it}+\Phi_{{\rm q}it})\omega_i\bar{s}L_t}{M_t} = \frac{N_t}{M_t}\sum_{i\in\{h,\ell\}}(\Phi_{{\rm n}it}+\Phi_{{\rm q}it})\nu_{it}.
-
+\tag{D.21}
 $$ The ratio $N_t/M_t$ can be computed from the marginal distribution $m_t(n)=\sum_i\int_0^\infty m_{it}(n,\tau)d\tau$: $$
 \frac{N_t}{M_t} = \sum_{n=1}^\infty nm_t(n).
 $$ The exit rate is likewise defined as the flow of firms exiting relative to the number of incumbent firms: $$
@@ -1773,10 +1772,10 @@ Consider the case $\bar{\Phi}_i>\bar{\delta}_i$. To compute the Pareto tail coef
 g_Nm_i(n) = \bar{\Phi}_i[(n-1)m_i(n-1) - nm_i(n)] + \bar{\delta}_i[(n+1)m_i(n+1) - nm_i(n)].
 $$ Multiplying both sides by $M_t/N_t$, we can rewrite this in terms of the firm-product distribution $$
 g_N\frac{1}{n}p_i(n) = \bar{\Phi}_i[p_i(n-1) - p_i(n)] + \bar{\delta}_i[p_i(n+1) - p_i(n)].
-
+\tag{D.27}
 $$ Multiplying both sides by $n/p_i(n)$ and taking limits as $n\to\infty$, we then get the tail coefficient $$
 \theta_i = \frac{g_N}{\bar{\Phi}_i-\bar{\delta}_i}.
-$$ If instead $\bar{\Phi}_i<\bar{\delta}_i$, then the tail is thinner than Pareto. We instead have $p_i(n)\stackrel{\rm lim}{\sim}(\bar{\Phi}_i/\bar{\delta}_i)^nn^{-g_N/(\bar{\delta}_i-\bar{\Phi}_i)}$. One can verify this by dividing ) by $p_i(n)$, substituting this in, and taking $n\to\infty$. As shown in Luttmer (2011), the tail index for the entire distribution of firms (i.e., including both high and low types) is $$
+$$ If instead $\bar{\Phi}_i<\bar{\delta}_i$, then the tail is thinner than Pareto. We instead have $p_i(n)\stackrel{\rm lim}{\sim}(\bar{\Phi}_i/\bar{\delta}_i)^nn^{-g_N/(\bar{\delta}_i-\bar{\Phi}_i)}$. One can verify this by dividing (D.27) by $p_i(n)$, substituting this in, and taking $n\to\infty$. As shown in Luttmer (2011), the tail index for the entire distribution of firms (i.e., including both high and low types) is $$
 \theta = \min\{\theta_h,\theta_\ell\} = \min\left\{\frac{g_N}{[\bar{\Phi}_h-\bar{\delta}_h]^+},\frac{g_N}{[\bar{\Phi}_\ell-\bar{\delta}_\ell]^+}\right\} = \theta_h.
 $$ High-productivity firms grow faster than low-productivity firms on average (see Proposition 1), so they dominate the tail.
 
@@ -1928,7 +1927,7 @@ The distribution of firm sales, profits, valuations, and other variables is comp
 
 ### Dimension reduction and state space
 
-While Appendix 12 shows that we can analytically solve for the firm distribution over the states $\{a_i,n,\tau\}$, this distribution does not contain enough information to infer the distributions of sales, profits, or valuations. For that, we also need to know the distribution over possible combinations of blueprint characteristics $\{i_{2j},\hat{q}_{jt}\}_{j=1}^n$ for every $n$ and $a_i$. The dimensionality of this space is far too large to solve numerically: for a grid of $n$ with $n_{\rm max}$ points and a grid of $\hat{q}$ with $2K+1$ points, there are $\sum_{n=1}^{n_{\rm max}}2(3(2K+1))^n$ possibilities. To resolve this problem, I first show that we can collapse a firm's quality into just three sufficient statistics, then approximate the distribution of these statistics over the firm lifecycle via simulation.
+While Appendix D shows that we can analytically solve for the firm distribution over the states $\{a_i,n,\tau\}$, this distribution does not contain enough information to infer the distributions of sales, profits, or valuations. For that, we also need to know the distribution over possible combinations of blueprint characteristics $\{i_{2j},\hat{q}_{jt}\}_{j=1}^n$ for every $n$ and $a_i$. The dimensionality of this space is far too large to solve numerically: for a grid of $n$ with $n_{\rm max}$ points and a grid of $\hat{q}$ with $2K+1$ points, there are $\sum_{n=1}^{n_{\rm max}}2(3(2K+1))^n$ possibilities. To resolve this problem, I first show that we can collapse a firm's quality into just three sufficient statistics, then approximate the distribution of these statistics over the firm lifecycle via simulation.
 
 Each firm has $n=\sum_{i_2\in\{h,\ell,\varnothing\}}n_{i_2}$ blueprints. Define the average quality of blueprints within the firm with followers $i_2$ as $$
 \tilde{q}_{i_2} \equiv \frac{1}{n_{i_2}}\sum_{j=1}^{n_{i_2}}e^{(\eta-1)\hat{q}_j}.
@@ -1948,7 +1947,7 @@ $$ where the maximum age $\tau_{\rm max}$ is chosen such that the truncated mass
 
 ### Initialization
 
-At the beginning of its lifecycle ($\tau=0$), each firm begins with a single product $n_{i_2}=1$ for some $i_2$ that has its own initial relative quality $\hat{q}_{i_20}$. A share $\Phi_{{\rm n}i}/(\Phi_{{\rm n}i}+\Phi_{{\rm q}i})$ of these entrants will begin with a blueprint of type $i_2=\varnothing$, for which the relative quality is $\hat{q}_{\varnothing0}=\log\lambda$. A share $\Phi_{{\rm q}i}f_h/(\Phi_{{\rm n}i}+\Phi_{{\rm q}i})$ will possess type $i_2=h$ with relative quality $\hat{q}_{h0}\sim f_{hi_2,\hat{q}-\log\lambda}/f_h$. And the remaining entrants will have type $i_2=\ell$ with analogous quality. Numerically, to be able to draw $\hat{q}_{i_20}$ from the given quality distributions, I create piecewise CDFs over the discretized support for $\hat{q}$ and invert simulated qualities from a set of uniform random variables. Each $\hat{q}_{i_20}$ implies a corresponding starting point $\{\tilde{q}_{i_20}\}$, with $\tilde{q}_{i_20}=0$ for those $i_2$ with $n_{i_2}=0$. For each firm, we store the values $\{\tilde{q}_{i_20},n_{i_20}\}_{i_2}$ .
+At the beginning of its lifecycle ($\tau=0$), each firm begins with a single product $n_{i_2}=1$ for some $i_2$ that has its own initial relative quality $\hat{q}_{i_20}$. A share $\Phi_{{\rm n}i}/(\Phi_{{\rm n}i}+\Phi_{{\rm q}i})$ of these entrants will begin with a blueprint of type $i_2=\varnothing$, for which the relative quality is $\hat{q}_{\varnothing0}=\log\lambda$. A share $\Phi_{{\rm q}i}f_h/(\Phi_{{\rm n}i}+\Phi_{{\rm q}i})$ will possess type $i_2=h$ with relative quality $\hat{q}_{h0}\sim \sum_{i'}f_{hi',\hat{q}-\log\lambda}/f_h$. And the remaining entrants will have type $i_2=\ell$ with analogous quality. Numerically, to be able to draw $\hat{q}_{i_20}$ from the given quality distributions, I create piecewise CDFs over the discretized support for $\hat{q}$ and invert simulated qualities from a set of uniform random variables. Each $\hat{q}_{i_20}$ implies a corresponding starting point $\{\tilde{q}_{i_20}\}$, with $\tilde{q}_{i_20}=0$ for those $i_2$ with $n_{i_2}=0$. For each firm, we store the values $\{\tilde{q}_{i_20},n_{i_20}\}_{i_2}$ .
 
 ### Simulation of firm characteristics
 
@@ -1960,7 +1959,7 @@ $$ is the number of type-$\varnothing$ blueprints added and $$
 J_{\varnothing,t+\Delta t}^-\sim\mathrm{Poisson}((\delta+\mathbb{I}_{i_1=\ell}\Psi_hf_h)n_{\varnothing t}\Delta t),
 $$ is the number of type-$\varnothing$ blueprints lost. Changes in $n_h$ and $n_\ell$ are simulated accordingly. The average quality of the portfolio of monopoly products then evolves approximately according to the discretized law of motion $$
 \tilde{q}_{\varnothing,t+\Delta t} = \frac{1}{n_{\varnothing,t+\Delta t}}\left(n_{\varnothing t}\tilde{q}_{\varnothing t}e^{ - (\eta-1)g_Q\Delta t} + \tilde{q}_{\varnothing t}^+J_{\varnothing,t+\Delta t}^+ - \tilde{q}_{\varnothing t}^-J_{\varnothing,t+\Delta t}^-\right).
-
+\tag{E.34}
 $$ The first term on the right-hand side is the current average quality, after depreciation. The second term is the change in average quality from new blueprints: $$
 \tilde{q}_{\varnothing t}^+J_{\varnothing,t+\Delta t}^+ \equiv \sum_{j=1}^{J_{\varnothing,t+\Delta t}^+}e^{(\eta-1)\hat{q}_{\varnothing jt}^{\rm new}},
 $$ where the new blueprints' qualities are drawn independently from the distribution $$
@@ -1968,7 +1967,7 @@ $$ where the new blueprints' qualities are drawn independently from the distribu
 \mathbb{I}_{\hat{q}=\log\lambda} & \quad\textrm{with probability }\Phi_{{\rm n}i}/(\Phi_{{\rm n}i}+\mathbb{I}_{i=h}\Psi_hf_{\ell\varnothing}), \\
 f_{\ell\varnothing\hat{q}|\ell\varnothing} & \quad\textrm{with probability }\mathbb{I}_{i=h}\Psi_hf_{\ell\varnothing}/(\Phi_{{\rm n}i}+\mathbb{I}_{i=h}\Psi_hf_{\ell\varnothing}).
 \end{cases}
-$$ The third and final term in ) captures the change from lost blueprints, with $\tilde{q}_{\varnothing t}^-$ representing the average quality of those blueprints. The exact distribution from which $\tilde{q}_{\varnothing t}^-$ is drawn requires knowledge of the entire current quality distribution $\{\hat{q}_{\varnothing jt}\}_{j=1}^{n_{\varnothing t}}$. Because it is infeasible to keep track of all of these qualities (as explained above), I approximate the average quality of a lost blueprint with the average quality of all blueprints: $\tilde{q}_{\varnothing t}^-\approx \tilde{q}_{\varnothing t}$. This approximation has two appealing properties. First, it means that the change in total quality from product loss will on average be correct for all firms. Second, the approximation will be nearly exact for firms with large $n$ (and these large firms get the most weight in macroeconomic moments). I confirm that this approximation does not introduce significant error by verifying that simulation-implied moments that depend on the quality distribution do not differ significantly from the exact equilibrium moments computed before the simulation.
+$$ The third and final term in (E.34) captures the change from lost blueprints, with $\tilde{q}_{\varnothing t}^-$ representing the average quality of those blueprints. The exact distribution from which $\tilde{q}_{\varnothing t}^-$ is drawn requires knowledge of the entire current quality distribution $\{\hat{q}_{\varnothing jt}\}_{j=1}^{n_{\varnothing t}}$. Because it is infeasible to keep track of all of these qualities (as explained above), I approximate the average quality of a lost blueprint with the average quality of all blueprints: $\tilde{q}_{\varnothing t}^-\approx \tilde{q}_{\varnothing t}$. This approximation has two appealing properties. First, it means that the change in total quality from product loss will on average be correct for all firms. Second, the approximation will be nearly exact for firms with large $n$ (and these large firms get the most weight in macroeconomic moments). I confirm that this approximation does not introduce significant error by verifying that simulation-implied moments that depend on the quality distribution do not differ significantly from the exact equilibrium moments computed before the simulation.
 
 The procedure for simulating the blueprint counts and average qualities for the other two types $i_2\in\{h,\ell\}$ is analogous to this one, with the appropriate changes to the Poisson intensities and the quality distributions.
 
@@ -1980,7 +1979,7 @@ Starting at some initial time $t_0$, a transition-path equilibrium begins with a
 
 The relevant state space for a transition path includes both the balanced-growth states $\{i_1,i_2,\hat{q}\}$ and the new time dimension $t\geq t_0$. Numerically, we can discretize this time grid into increments $\Delta t$ as $$
 t\in\{t_{\rm min},t_{\rm min}+\Delta t,\dots,t_{\rm max}-\Delta t,t_{\rm max}\},
-$$ where $t_{\rm min}=t_0$ and $t_{\rm max}$ is sufficiently large that the economy has converged near the new steady state. The solution method then takes as its terminal condition ($t=t_{\rm max}$) the balanced-growth equilibrium, solved as described in Appendix 13.1 above.
+$$ where $t_{\rm min}=t_0$ and $t_{\rm max}$ is sufficiently large that the economy has converged near the new steady state. The solution method then takes as its terminal condition ($t=t_{\rm max}$) the balanced-growth equilibrium, solved as described in Appendix E.1 above.
 
 ### Overview of solution algorithm
 
@@ -2004,7 +2003,7 @@ HJBs are solved backward, starting from the known terminal values $\{v_{i_1i_2t_
 (\rho + \delta_t + (\eta-1)g_{Qt})v_{i_1i_2t}^{\rm P} = \pi_{i_1i_2t} + \mathbb{I}_{i_1=\ell}\Psi_{ht}f_{ht}(1-\varrho)(v_{hi_2t}^{\rm P}-v_{\ell i_2t}^{\rm P}) + \frac{\partial}{\partial t}v_{i_1i_2t}^{\rm P}.
 $$ Approximating the time derivative with a forward difference implies, at iteration $k$, $$
 v_{i_1i_2t}^{{\rm P},k} = \frac{v_{i_1i_2,t+\Delta t}^{{\rm P},k}/\Delta t + \pi_{i_1i_2t}^{k-1} + \mathbb{I}_{i_1=\ell}\Psi_{ht}^{k-1}f_{ht}^{k-1}(1-\varrho)v_{hi_2t}^{{\rm P},k}}{1/\Delta t + \rho + \delta_t^{k-1} + (\eta-1)g_{Qt}^{k-1} + \mathbb{I}_{i_1=\ell}\Psi_{ht}^{k-1}f_{ht}^{k-1}(1-\varrho)}.
-$$ Like in Appendix 13.1, the value of growth opportunities $v_t^{\rm G} = [v_{ht}^{\rm G}\quad v_{\ell t}^{\rm G}]^\top$ solves the two-by-two linear system $$
+$$ Like in Appendix E.1, the value of growth opportunities $v_t^{\rm G} = [v_{ht}^{\rm G}\quad v_{\ell t}^{\rm G}]^\top$ solves the two-by-two linear system $$
 C_t^{{\rm G},k}v_t^{{\rm G},k} = \tilde{v}_t^{{\rm G},k},
 $$ where (suppressing $k$ superscripts for the moment) $$
 \tilde{v}_t^{\rm G} = \begin{bmatrix}
@@ -2030,7 +2029,7 @@ $$ Discretizing this expression over time with a forward difference implies that
 f_{h,t+\Delta t}^k = f_{ht}^k + \left((\Phi_{{\rm n}ht}^k+\Phi_{{\rm q}ht}^k)(\nu_h^k + f_{ht}^k) + \Psi_{ht}^kf_{ht}^k(1-f_{ht}^k) - (\delta_t^k + g_{Nt}^k)f_{ht}^k\right)\Delta t.
 $$
 
-Finally, by the same reasoning as for the total blueprint shares, we can discretize the full system of KFEs over the grids for $t$ and $\hat{q}$ and solve forward in similar fashion. As in the balanced-growth case, we must make two numerical adjustments to ensure products are not lost at the boundaries of the quality grid. First, we must eliminate the loss from quality depreciation at $\hat{q}_{\rm min}$; second, we must eliminate the loss from quality improvements in the uppermost set of qualities. See Appendix 13.1 for specifics.
+Finally, by the same reasoning as for the total blueprint shares, we can discretize the full system of KFEs over the grids for $t$ and $\hat{q}$ and solve forward in similar fashion. As in the balanced-growth case, we must make two numerical adjustments to ensure products are not lost at the boundaries of the quality grid. First, we must eliminate the loss from quality depreciation at $\hat{q}_{\rm min}$; second, we must eliminate the loss from quality improvements in the uppermost set of qualities. See Appendix E.1 for specifics.
 
 For the distribution of monopoly products ($i_1=i$, $i_2=\varnothing$), we have $$\begin{multline}
 f_{i\varnothing\hat{q},t+\Delta t}^k = f_{i\varnothing\hat{q}t}^k + \biggl((f_{i\varnothing,\hat{q}+\log\lambda/m,t}^k-\mathbb{I}_{\hat{q}>\hat{q}_{\rm min}}f_{i\varnothing\hat{q}t}^k)\frac{g_{Qt}}{\log\lambda/m} + \Phi_{{\rm n}it}^k(\nu_{it}^k + f_{it}^k)\mathbb{I}_{\hat{q}=\log\lambda} \\
@@ -2059,9 +2058,9 @@ $$ where $||\cdot||$ is the Euclidean norm, $\mathrm{dim}(t) \equiv 1+(t_{\rm ma
 
 The simulation of firms along the transition path consists of two steps: first, simulate a panel of firms along the balanced-growth path; and then, simulate that panel of firms forward under the transition-path equilibrium, adding a new cohort of firms at each time step.
 
-In the first step, we can first simulate a cohort of firms using the simulation method in Appendix 13.2 above. For each type, I simulate a panel from entry $\tau=0$ to a future age $\tau_{{\rm max}\ell}=100$ and $\tau_{{\rm max}h}=500$. For ages $\tau>\tau_{{\rm max}i}$, I draw them directly from the closed-form distribution $m(n|a_i,\tau)$ in Appendix 12, and, for small-$n$ firms, simulate their portfolio quality by running the birth--death process backward in time. Given these panels, I then assign population weights such that the panel represents the true distribution $m_i(\tau)$.
+In the first step, we can first simulate a cohort of firms using the simulation method in Appendix E.2 above. For each type, I simulate a panel from entry $\tau=0$ to a future age $\tau_{{\rm max}\ell}=100$ and $\tau_{{\rm max}h}=500$. For ages $\tau>\tau_{{\rm max}i}$, I draw them directly from the closed-form distribution $m(n|a_i,\tau)$ in Appendix D, and, for small-$n$ firms, simulate their portfolio quality by running the birth--death process backward in time. Given these panels, I then assign population weights such that the panel represents the true distribution $m_i(\tau)$.
 
-In the second step, we simulate this panel forward in time $t\in\{t_0,\dots,t_{\rm end}-\Delta t,t_{\rm end}\}$. The method for simulating a firm forward and for drawing a cohort of new firms is, again, the same as in Appendix 13.2 above, the only difference being that at each point in time we now use the updated equilibrium path of the distribution, aggregates, and firm policies and values. Firms exit the panel when they lose their last blueprint. At each time step, I draw a new cohort of entrants of each type, each starting with a single blueprint drawn as in Appendix 13.2, and assign them population weights corresponding to the entry flow $(\Phi_{{\rm n}it}+\Phi_{{\rm q}it})\omega_i\bar{s}L_t\Delta t$ from ).
+In the second step, we simulate this panel forward in time $t\in\{t_0,\dots,t_{\rm end}-\Delta t,t_{\rm end}\}$. The method for simulating a firm forward and for drawing a cohort of new firms is, again, the same as in Appendix E.2 above, the only difference being that at each point in time we now use the updated equilibrium path of the distribution, aggregates, and firm policies and values. Firms exit the panel when they lose their last blueprint. At each time step, I draw a new cohort of entrants of each type, each starting with a single blueprint drawn as in Appendix E.2, and assign them population weights corresponding to the entry flow $(\Phi_{{\rm n}it}+\Phi_{{\rm q}it})\omega_i\bar{s}L_t\Delta t$ from (D.21).
 
 # Details of model estimation 
 
@@ -2077,15 +2076,15 @@ $$ Standard asymptotic results imply that the (estimated) covariance matrix of p
 \hat{\Omega} = (J^\top \Sigma^{-1} J)^{-1}.
 $$ Standard errors are then given by the square root of the diagonal elements of $\hat{\Omega}$: $$
 \textrm{SE}(\hat{\Theta}) = \sqrt{\textrm{diag}(\hat{\Omega})}.
-$$ Numerically, I approximate the derivatives in $J$ using a double-sided finite difference with increments equal to 0.0625% of each estimated parameter value (of $\lambda-1$ for $\lambda$). I use the delta method to translate the standard error of $z$ into the standard error of $a_h/a_\ell$. I discuss the computation of the matrix $\Sigma$ in Section 14.2 below.
+$$ Numerically, I approximate the derivatives in $J$ using a double-sided finite difference with increments equal to 0.0625% of each estimated parameter value (of $\lambda-1$ for $\lambda$). I use the delta method to translate the standard error of $z$ into the standard error of $a_h/a_\ell$. I discuss the computation of the matrix $\Sigma$ in Section F.2 below.
 
 ### Transition path
 
-In the transition estimation, the vector of parameters $\{\varphi_\infty/\varphi_0,\kappa_\varphi,t_{\rm mid}\}$ are estimated to minimize the unweighted sum of squared errors between the model's path ) in R&D-to-value and the 46 annual data observations over 1975--2020. The parameters are fit via Gauss-Newton steps, each solving the full transition. The standard errors reported in the main text are computed with a Newey-West sandwich estimator which accounts for serial correlation in annual residuals (specifically, Bartlett kernel with three lags and a small-sample correction $T/(T-3)$). I compute the numerical derivatives of the model's R&D-to-value path with respect to the three parameters via centered finite differences, each solving the full transition.
+In the transition estimation, the vector of parameters $\{\varphi_\infty/\varphi_0,\kappa_\varphi,t_{\rm mid}\}$ are estimated to minimize the unweighted sum of squared errors between the model's path (53) in R&D-to-value and the 46 annual data observations over 1975--2020. The parameters are fit via Gauss-Newton steps, each solving the full transition. The standard errors reported in the main text are computed with a Newey-West sandwich estimator which accounts for serial correlation in annual residuals (specifically, Bartlett kernel with three lags and a small-sample correction $T/(T-3)$). I compute the numerical derivatives of the model's R&D-to-value path with respect to the three parameters via centered finite differences, each solving the full transition.
 
 ## Computation of empirical moments and standard errors 
 
-As explained in Section 4.2, I estimate seven parameters on the balanced-growth path from seven moments in micro and macro data. The moments themselves are computed as described in the main text. The four moments depending on value, sales, profits, R&D, and M&A are computed using the CRSP/Compustat and SDC Platinum samples described in Appendix 9. Sales, profits, R&D, and M&A are flows over the fiscal year, whereas firm value is measured at the fiscal year end. Profits in profit-to-sales ratios are defined as sales minus cost of goods sold. Value-to-sales and profit-to-sales ratios are computed using data from 1965--1975. R&D-to-value and M&A-to-value must be computed in later samples because, as explained in Appendix 9, R&D reporting begins in 1975 and M&A transaction data begin in 1978.
+As explained in Section 4.2, I estimate seven parameters on the balanced-growth path from seven moments in micro and macro data. The moments themselves are computed as described in the main text. The four moments depending on value, sales, profits, R&D, and M&A are computed using the CRSP/Compustat and SDC Platinum samples described in Appendix A. Sales, profits, R&D, and M&A are flows over the fiscal year, whereas firm value is measured at the fiscal year end. Profits in profit-to-sales ratios are defined as sales minus cost of goods sold. Value-to-sales and profit-to-sales ratios are computed using data from 1965--1975. R&D-to-value and M&A-to-value must be computed in later samples because, as explained in Appendix A, R&D reporting begins in 1975 and M&A transaction data begin in 1978.
 
 Output growth is the annualized percentage growth rate of real per capita quarterly GDP, as reported by the BEA. Specifically, from year $t$ to $t+0.25$ (i.e., across quarters), annualized growth equals $g_{y,t+0.25} = (y_{t+0.25}/y_t)^4 - 1$. The firm exit rate is computed from the Business Dynamics Statistics (BDS) as $(M_{t-1}+M_t^{\rm new}-M_t)/M_{t-1}$, where $M_t$ is the number of employer firms and $M_t^{\rm new}$ the number with age zero. Note that this measure includes exits due to acquisitions, as in the model.
 
@@ -2099,7 +2098,7 @@ $$ Thus, we can infer the coefficient $\theta$ as $$
 \theta = 1 - \frac{\log(s_L(\bar{L})/s_L(\underline{L}))}{\log(\bar{L}/\underline{L})}.
 $$ I compute this in the Business Dynamics Statistics, which reports the employment shares for employment bins in each year; I use $\underline{L}=5000$ and $\bar{L}=10000$. The empirical moment used in the estimation is then the average of annual estimates $1/\hat{\theta}_t$ from 1978--1985.
 
-In the model, I measure each moment in the same way as in the data. Flows are accumulated over a year and values are measured at its end, in both cases for firms that survive to the end of the year; likewise, M&A includes only deals by acquirers that survive. In the exit and entry rates, $M_t^{\rm new}$ is the number of firms born during the year that survive to its end. The dispersion moments are computed from the simulated firms (Appendix 13.2), applying the same winsorization.
+In the model, I measure each moment in the same way as in the data. Flows are accumulated over a year and values are measured at its end, in both cases for firms that survive to the end of the year; likewise, M&A includes only deals by acquirers that survive. In the exit and entry rates, $M_t^{\rm new}$ is the number of firms born during the year that survive to its end. The dispersion moments are computed from the simulated firms (Appendix E.2), applying the same winsorization.
 
 Because some of the moments must use non-overlapping samples or time periods, I compute the empirical covariance matrix of moments $\Sigma$ in blocks, setting the unavailable off-diagonal elements to zero.[^89] For aggregate value-to-sales and the standard deviation of profit-to-sales, I estimate the $2\times2$ covariance matrix by bootstrap. Specifically, I resample firms from Compustat within each year from 1965--1975, 1000 times, recomputing the moments each time, then compute the covariance of these sampled moments. Likewise, for aggregate R&D-to-value and M&A-to-value, I estimate a $2\times2$ matrix from 1975--1985. Another $2\times2$ block contains the covariances of the two BDS moments (the exit rate and the inverse employment tail) over the overlapping period of 1979--1985 from the off-diagonals. Finally, the diagonal element corresponding to output growth equals its own squared standard error across quarters.
 
@@ -2107,11 +2106,10 @@ Because some of the moments must use non-overlapping samples or time periods, I 
 
 ### Identification of balanced-growth path
 
-As further evidence of identification, Figure 25 plots the effect of changing model parameters on the corresponding identifying moments in the estimation of the balanced-growth equilibrium. In each case, the parameter on the x-axis is changed and all other parameters are held fixed at their estimated values. The direction of these local changes confirm the intuition for identification given in the main text.[^90]
+As further evidence of identification, Figure F.13 plots the effect of changing model parameters on the corresponding identifying moments in the estimation of the balanced-growth equilibrium. In each case, the parameter on the x-axis is changed and all other parameters are held fixed at their estimated values. The direction of these local changes confirm the intuition for identification given in the main text.[^90]
 
 <figure id="fig:momsversusparams" data-latex-placement="t">
 <div class="center">
-<p></p>
 <table>
 <tbody>
 <tr>
@@ -2129,14 +2127,14 @@ As further evidence of identification, Figure 25 plots the effect of changing m
 
 Section 4.3 presents the equilibrium R&D-to-value ratio under the special case of inelastic labor supply ($\zeta=0$). Here I derive this in the more general case of elastic labor supply ($\zeta\geq0$). The total amount of R&D spending equals $$\begin{align}
 w_{{\rm x}t}X_{{\rm r}t} &= w_{{\rm x}t}N_t\sum_{i\in\{h,\ell\}} f_{it}(x_{{\rm n}it}+x_{{\rm q}it}) \\
-&= w_{{\rm x}t}^{-\frac{\varepsilon}{1-\varepsilon}}(\varepsilon\varphi_t)^{\frac{1}{1-\varepsilon}}N_t\biggl(\sum\nolimits_{i\in\{h,\ell\}} f_{it}\left(((1-\alpha)\bar{v}_{{\rm n}it})^{\frac{1}{1-\varepsilon}}+(\alpha\bar{v}_{{\rm q}it})^{\frac{1}{1-\varepsilon}}\right)\biggr).
+&= w_{{\rm x}t}^{-\frac{\varepsilon}{1-\varepsilon}}(\varepsilon\varphi_t)^{\frac{1}{1-\varepsilon}}N_t\biggl(\sum\nolimits_{i\in\{h,\ell\}} f_{it}\left(((1-\alpha)\bar{v}_{{\rm n}it})^{\frac{1}{1-\varepsilon}}+(\alpha\bar{v}_{{\rm q}it})^{\frac{1}{1-\varepsilon}}\right)\biggr)y_t.
 \end{align}$$ Substituting in the equilibrium wage and dividing by value then implies $$\begin{multline}
 \frac{w_{{\rm x}t}X_{{\rm r}t}}{V_t} = \underbrace{\varphi^{1+\frac{\zeta\varepsilon}{1+\zeta(1-\varepsilon)}} \vphantom{\biggr)^{-\varepsilon}} }_{\textrm{prod.}} 
 \times \underbrace{\frac{\bar{v}_{{\rm r}t}}{V_t/N_t}\left(\frac{\bar{v}_{{\rm r}t}}{y_t}\right)^{\frac{\zeta\varepsilon}{1+\zeta(1-\varepsilon)}} \vphantom{\biggr)^{-\varepsilon}} }_{\textrm{values}} \\
 \times \underbrace{\varepsilon^{1+\frac{\zeta\varepsilon}{1+\zeta(1-\varepsilon)}}\biggl(\left(\frac{\bar{v}_{{\rm e}t}}{\bar{v}_{{\rm r}t}}\right)^\frac{1}{1-\varepsilon}+\frac{N_t}{\bar{s}L_t}\biggl(1+f_{ht}\left(\frac{\psi}{\varphi}\frac{\bar{v}_{{\rm m}ht}}{\bar{v}_{{\rm r}t}}\right)^{\frac{1}{1-\varepsilon}}\biggr)\biggr)^{-\frac{\varepsilon}{1+\zeta(1-\varepsilon)}}}_{\textrm{substitution between factors and technologies}},
 \end{multline}$$ where $$\begin{align}
-\bar{v}_{{\rm r}t} &\equiv \biggl(\sum\nolimits_{i\in\{h,\ell\}}f_{it}\left([(1-\alpha)\bar{v}_{{\rm n}it}]^{\frac{1}{1-\varepsilon}}+[\alpha\bar{v}_{{\rm q}it}]^{\frac{1}{1-\varepsilon}}\right)\biggr)^{1-\varepsilon},\\
-\bar{v}_{{\rm e}t} &\equiv \biggl(\sum\nolimits_{i\in\{h,\ell\}}\omega_i\left([(1-\alpha)\bar{v}_{{\rm n}it}]^{\frac{1}{1-\varepsilon}}+[\alpha\bar{v}_{{\rm q}it}]^{\frac{1}{1-\varepsilon}}\right)\biggr)^{1-\varepsilon}.
+\bar{v}_{{\rm r}t} &\equiv \biggl(\sum\nolimits_{i\in\{h,\ell\}}f_{it}\left([(1-\alpha)\bar{v}_{{\rm n}it}]^{\frac{1}{1-\varepsilon}}+[\alpha\bar{v}_{{\rm q}it}]^{\frac{1}{1-\varepsilon}}\right)\biggr)^{1-\varepsilon}y_t,\\
+\bar{v}_{{\rm e}t} &\equiv \biggl(\sum\nolimits_{i\in\{h,\ell\}}\omega_i\left([(1-\alpha)\bar{v}_{{\rm n}it}]^{\frac{1}{1-\varepsilon}}+[\alpha\bar{v}_{{\rm q}it}]^{\frac{1}{1-\varepsilon}}\right)\biggr)^{1-\varepsilon}y_t.
 \end{align}$$ This reduces to the equation in the main text if $\zeta=0$. Thus, if we again apply the intuition that $\Delta\log\bar{v}_{\rm r}\approx \Delta\log(V_t/N_t)$ and that the substitution term is insensitive to parameter changes, we have $$\begin{align}
 \Delta\log\frac{w_{{\rm x}t}X_{{\rm r}t}}{V_t} &\approx \left(\frac{1+\zeta}{1+\zeta(1-\varepsilon)}\right)\Delta\log\varphi_t + \left(\frac{\zeta\varepsilon}{1+\zeta(1-\varepsilon)}\right)\Delta\log\frac{\bar{v}_{{\rm r}t}}{y_t}, \\
 &= 1.2\times\Delta\log\varphi_t + 0.2\times\Delta\log\frac{\bar{v}_{{\rm r}t}}{y_t},
@@ -2144,7 +2142,6 @@ w_{{\rm x}t}X_{{\rm r}t} &= w_{{\rm x}t}N_t\sum_{i\in\{h,\ell\}} f_{it}(x_{{\rm 
 
 <figure id="fig_app:transest_sensitivity" data-latex-placement="t">
 <div class="center">
-<p></p>
 <table>
 <tbody>
 <tr>
@@ -2153,20 +2150,20 @@ w_{{\rm x}t}X_{{\rm r}t} &= w_{{\rm x}t}N_t\sum_{i\in\{h,\ell\}} f_{it}(x_{{\rm 
 </tr>
 </tbody>
 </table>
-<p><em>Notes:</em> The figure plots the aggregate R&amp;D-to-value ratio in the data and along five model transitions. In each model transition, the parameter named in the legend changes and all other parameters remain fixed at their pre-transition values.</p>
+<p><em>Notes:</em> The figure plots the aggregate R&amp;D-to-value ratio in the data and along five hypothetical model transitions. In each model transition, the parameter named in the legend changes and all other parameters remain fixed at their pre-transition values.</p>
 </div>
 <figcaption>Sensitivity of R&amp;D-to-value to other parameter shifts</figcaption>
 </figure>
 
-Figure 26 illustrates this intuition. The figure plots the response of aggregate R&D-to-value to various alternative parameter shifts in the model, some of which have been proposed as explanations for other secular trends over this period. Each shift follows the logistic path ), with the same midpoint and speed as $\varphi_t$, and I scale each one to match a separate historical change in the data. The first is a decline in discount rates $\rho$, estimated to match the 1.02 pp decline in $r_{ft}-g_{yt}$ since the 1960s. The second is a rise in M&A productivity $\psi$, estimated to match the 2.5$\times$ increase in M&A-to-R&D. The third is a decline in the creative destruction share $\alpha$, estimated to match the 2.74 pp decline in the firm exit rate. And he fourth is a rise in the productivity gap $a_h/a_\ell$, which I increase up to the upper bound $\lambda$.[^91] None of these shifts can explain the decline in R&D-to-value. The intuition is as just laid out above. In fact, some of these shifts, like the rise in M&A or the decline in discount rates, even cause R&D-to-value to *increase*, in part because of the positive labor-supply effects.
+Figure F.14 illustrates this intuition. The figure plots the response of aggregate R&D-to-value to various alternative parameter shifts in the model, some of which have been proposed as explanations for other secular trends over this period. Each shift follows the logistic path (53), with the same midpoint and speed as $\varphi_t$, and I scale each one to match a separate historical change in the data. The first is a decline in discount rates $\rho$, estimated to match the 1.02 pp decline in $r_{ft}-g_{yt}$ since the 1960s. The second is a rise in M&A productivity $\psi$, estimated to match the 2.5$\times$ increase in M&A-to-R&D. The third is a decline in the creative destruction share $\alpha$, estimated to match the 2.74 pp decline in the firm exit rate. And he fourth is a rise in the productivity gap $a_h/a_\ell$, which I increase up to the upper bound $\lambda$.[^91] None of these shifts can explain the decline in R&D-to-value. The intuition is as just laid out above. In fact, some of these shifts, like the rise in M&A or the decline in discount rates, even cause R&D-to-value to *increase*, in part because of the positive labor-supply effects.
 
 # Additional model results 
 
 ## Joint transition of $\varphi_t$ and $\psi_t$ 
 
-Section 5 shows that the baseline transition misses the M&A wave of the late 1990s. Here I add a transition in M&A search productivity $\psi_t$. Starting from $\psi_0$, $\log\psi_t$ follows a temporary Gaussian-shaped wave plus a permanent shift that phases in around the same date. I estimate the wave's center, width, and amplitude and the size of the permanent shift jointly with the three parameters of $\varphi_t$ in ). The targets are R&D-to-value (1975--2020) and M&A-to-R&D (1980--2020, Figure 9), with each series' squared errors divided by its total variation. To see the effect of the interaction, I also fit $\psi_t$ alone to M&A-to-R&D, holding $\varphi_t$ fixed at $\varphi_0$.
+Section 5 shows that the baseline transition misses the M&A wave of the late 1990s. Here I add a transition in M&A search productivity $\psi_t$. Starting from $\psi_0$, $\log\psi_t$ follows a temporary Gaussian-shaped wave plus a permanent shift that phases in around the same date. I estimate the wave's center, width, and amplitude and the size of the permanent shift jointly with the three parameters of $\varphi_t$ in (53). The targets are R&D-to-value (1975--2020) and M&A-to-R&D (1980--2020, Figure 9), with each series' squared errors divided by its total variation. To see the effect of the interaction, I also fit $\psi_t$ alone to M&A-to-R&D, holding $\varphi_t$ fixed at $\varphi_0$.
 
-Figure 27 shows the estimates. The joint fit matches the M&A wave: $\psi_t$ peaks around 2000, about 60% above its initial value, then settles about 15% below it. The estimated decline in innovation productivity is almost unchanged ($\varphi_\infty/\varphi_0=0.50$, versus $0.52$ baseline). On its own, the change in $\psi_t$ cannot explain the decline in R&D-to-value, which instead rises by about 18%.
+Figure G.15 shows the estimates. The joint fit matches the M&A wave: $\psi_t$ peaks around 2000, about 60% above its initial value, then settles about 15% below it. The estimated decline in innovation productivity is almost unchanged ($\varphi_\infty/\varphi_0=0.50$, versus $0.52$ baseline). On its own, the change in $\psi_t$ cannot explain the decline in R&D-to-value, which instead rises by about 18%.
 
 <figure id="fig_app:joint_psi_paths" data-latex-placement="H">
 <div class="center">
@@ -2176,31 +2173,31 @@ Figure 27 shows the estimates. The joint fit matches the M&A wave: $\psi_t$ pea
 <figcaption>Joint transition of <span class="math inline"><em>φ</em><sub><em>t</em></sub></span> and <span class="math inline"><em>ψ</em><sub><em>t</em></sub></span>: Estimated paths and targeted series</figcaption>
 </figure>
 
-Figure 28 shows that the implications of these three transitions---$\varphi_t$ only, $\psi_t$ only, and both---for all aggregate series considered in the main text. On its own, rising M&A productivity implies counterfactual increases in growth, interest rates, entry, and exit. The joint transitions look very similar to $\varphi_t$ alone (except that it now matches the M&A wave), corroborating the claim in the main text that the timing of the wave was less important than the cumulative amount over the full sample.
+Figure G.16 shows that the implications of these three transitions---$\varphi_t$ only, $\psi_t$ only, and both---for all aggregate series considered in the main text. On its own, rising M&A productivity implies counterfactual increases in growth, interest rates, entry, and exit. The joint transitions look very similar to $\varphi_t$ alone (except that it now matches the M&A wave), corroborating the claim in the main text that the timing of the wave was less important than the cumulative amount over the full sample.
 
 <figure id="fig_app:joint_psi_series" data-latex-placement="H">
 <div class="center">
 <embed src="../model/outputs/figures/joint_phi_psi/joint_aggregate_series.pdf" style="width:85.0%" />
-<p><em>Notes:</em> The figure plots aggregate series in the data and the three model transitions in Figure <a href="#fig_app:joint_psi_paths" data-reference-type="ref" data-reference="fig_app:joint_psi_paths">27</a>. The data series are as in Section <a href="#sec:transitionresults" data-reference-type="ref" data-reference="sec:transitionresults">5</a>.</p>
+<p><em>Notes:</em> The figure plots aggregate series in the data and the three model transitions in Figure G.15. The data series are as in Section 5.</p>
 </div>
 <figcaption>Joint transition of <span class="math inline"><em>φ</em><sub><em>t</em></sub></span> and <span class="math inline"><em>ψ</em><sub><em>t</em></sub></span>: Aggregate series</figcaption>
 </figure>
 
-Figure 29 shows the value-to-sales decomposition for the data, $\varphi_t$ only, and the joint transition. Overall, the results are similar. Interestingly, the temporary rise in $\psi_t$ reproduces the sharp rise in the compositional change in the data around the same period. This is in line with the observation made in Section 1: the timing of the M&A wave coincided with the period of the most reallocation toward high-valuation firms, consistent with M&A driving the compositional change.
+Figure G.17 shows the value-to-sales decomposition for the data, $\varphi_t$ only, and the joint transition. Overall, the results are similar. Interestingly, the temporary rise in $\psi_t$ reproduces the sharp rise in the compositional change in the data around the same period. This is in line with the observation made in Section 1: the timing of the M&A wave coincided with the period of the most reallocation toward high-valuation firms, consistent with M&A driving the compositional change.
 
 <figure id="fig_app:joint_psi_decomp" data-latex-placement="H">
 <div class="center">
 <embed src="../model/outputs/figures/joint_phi_psi/decomp_valsale_levels.pdf" />
-<p><em>Notes:</em> The figure repeats the decomposition in Figure <a href="#fig:results_valsale_decomp" data-reference-type="ref" data-reference="fig:results_valsale_decomp">8</a> for the data (Panel A), the baseline transition (Panel B), and the joint transition (Panel C).</p>
+<p><em>Notes:</em> The figure repeats the decomposition in Figure 8 for the data (Panel A), the baseline transition (Panel B), and the joint transition (Panel C).</p>
 </div>
 <figcaption>Joint transition of <span class="math inline"><em>φ</em><sub><em>t</em></sub></span> and <span class="math inline"><em>ψ</em><sub><em>t</em></sub></span>: Decomposition of value-to-sales</figcaption>
 </figure>
 
 ## Joint transition of $\varphi_t$ and $\rho_t$ 
 
-Section 5 shows that the baseline transition does not explain the spike in real interest rates around 1980. Here I add a transition in the discount rate $\rho_t$. Starting from $\rho_0$, $\rho_t$ rises to a peak in the month of the empirical peak (late 1981) and then decays to a new long-run level. I estimate the peak, the long-run level, and the speeds of the rise and decay jointly with the three parameters of $\varphi_t$ in ). The targets are R&D-to-value (1975--2020) and the change in the real interest rate since 1960 (Figure 11). The estimated path matches the peak change in the real rate and its average change over 2015--2019 exactly. To see the effect of the interaction, I also fit $\rho_t$ alone to the real interest rate, holding $\varphi_t$ fixed at $\varphi_0$.
+Section 5 shows that the baseline transition does not explain the spike in real interest rates around 1980. Here I add a transition in the discount rate $\rho_t$. Starting from $\rho_0$, $\rho_t$ rises to a peak in the month of the empirical peak (late 1981) and then decays to a new long-run level. I estimate the peak, the long-run level, and the speeds of the rise and decay jointly with the three parameters of $\varphi_t$ in (53). The targets are R&D-to-value (1975--2020) and the change in the real interest rate since 1960 (Figure 11). The estimated path matches the peak change in the real rate and its average change over 2015--2019 exactly. To see the effect of the interaction, I also fit $\rho_t$ alone to the real interest rate, holding $\varphi_t$ fixed at $\varphi_0$.
 
-Figure 30 shows the estimates. The discount rate rises to 8.1% in late 1981 and falls to about 1% by 2020. The estimated decline in innovation productivity is again almost unchanged ($\varphi_\infty/\varphi_0=0.51$ versus $0.52$). On its own, the change in $\rho_t$ raises R&D-to-value by about 10%.[^92]
+Figure G.18 shows the estimates. The discount rate rises to 8.1% in late 1981 and falls to about 1% by 2020. The estimated decline in innovation productivity is again almost unchanged ($\varphi_\infty/\varphi_0=0.51$ versus $0.52$). On its own, the change in $\rho_t$ raises R&D-to-value by about 10%.[^92]
 
 <figure id="fig_app:joint_rho_paths" data-latex-placement="H">
 <div class="center">
@@ -2210,24 +2207,24 @@ Figure 30 shows the estimates. The discount rate rises to 8.1% in late 1981 and
 <figcaption>Joint transition of <span class="math inline"><em>φ</em><sub><em>t</em></sub></span> and <span class="math inline"><em>ρ</em><sub><em>t</em></sub></span>: Estimated paths and targeted series</figcaption>
 </figure>
 
-Figure 31 shows the other aggregate series. A change in the discount rate $\rho_t$ alone implies a counterfactual rise in growth, entry, and exit. The joint estimation shows that changing $\rho_t$ ultimately only quantitatively affects one series: the aggregate value-to-sale ratio. With the rise and fall in interest rates, value-to-sales falls from 1960 to 1980 then subsequently rises above its $\varphi_t$-only value. interest-rate changes therefore do help explain the time series of value-to-sales.
+Figure G.19 shows the other aggregate series. A change in the discount rate $\rho_t$ alone implies a counterfactual rise in growth, entry, and exit. The joint estimation shows that changing $\rho_t$ ultimately only quantitatively affects one series: the aggregate value-to-sale ratio. With the rise and fall in interest rates, value-to-sales falls from 1960 to 1980 then subsequently rises above its $\varphi_t$-only value. interest-rate changes therefore do help explain the time series of value-to-sales.
 
 In interpreting this experiment, one should note that the assumption of perfect foresight is consequential for this result, and likely mitigates the true importance of interest rates. Under perfect foresight, investors fully foresaw the full rise and decline in interest rates. That means, for example, that in late 1981, they knew that short rates would be about 4 pp lower in 1990, and so they discounted cashflows accordingly. This is at odds with the basic observation that long-term yields were also very high in the 1980s, which suggests investors did not fully anticipate the rate decline. If this were the case in the model, then value-to-sales would have hit a lower trough around 1980.
 
 <figure id="fig_app:joint_rho_series" data-latex-placement="H">
 <div class="center">
 <embed src="../model/outputs/figures/joint_phi_rho/joint_aggregate_series.pdf" style="width:85.0%" />
-<p><em>Notes:</em> The figure plots aggregate series in the data and the three model transitions in Figure <a href="#fig_app:joint_rho_paths" data-reference-type="ref" data-reference="fig_app:joint_rho_paths">30</a>. The data series are as in Section <a href="#sec:transitionresults" data-reference-type="ref" data-reference="sec:transitionresults">5</a>.</p>
+<p><em>Notes:</em> The figure plots aggregate series in the data and the three model transitions in Figure G.18. The data series are as in Section 5.</p>
 </div>
 <figcaption>Joint transition of <span class="math inline"><em>φ</em><sub><em>t</em></sub></span> and <span class="math inline"><em>ρ</em><sub><em>t</em></sub></span>: Aggregate series</figcaption>
 </figure>
 
-Figure 32 shows the main implication of the rise and fall of $\rho_t$. When pure-discount-rate changes coincide with the decline in innovation productivity, not only does aggregate value-to-sales fall and rise like in the data, but it specifically comes from within-firm changes. This is intuitive, given that discount rates drive firm-level valuations.
+Figure G.20 shows the main implication of the rise and fall of $\rho_t$. When pure-discount-rate changes coincide with the decline in innovation productivity, not only does aggregate value-to-sales fall and rise like in the data, but it specifically comes from within-firm changes. This is intuitive, given that discount rates drive firm-level valuations.
 
 <figure id="fig_app:joint_rho_decomp" data-latex-placement="H">
 <div class="center">
 <embed src="../model/outputs/figures/joint_phi_rho/decomp_valsale_levels.pdf" />
-<p><em>Notes:</em> The figure repeats the decomposition in Figure <a href="#fig:results_valsale_decomp" data-reference-type="ref" data-reference="fig:results_valsale_decomp">8</a> for the data (Panel A), the baseline transition (Panel B), and the joint transition (Panel C).</p>
+<p><em>Notes:</em> The figure repeats the decomposition in Figure 8 for the data (Panel A), the baseline transition (Panel B), and the joint transition (Panel C).</p>
 </div>
 <figcaption>Joint transition of <span class="math inline"><em>φ</em><sub><em>t</em></sub></span> and <span class="math inline"><em>ρ</em><sub><em>t</em></sub></span>: Decomposition of value-to-sales</figcaption>
 </figure>
@@ -2236,7 +2233,7 @@ Figure 32 shows the main implication of the rise and fall of $\rho_t$. When pur
 
 ## Systematic risk and risk aversion 
 
-Consider the assumption ) with unit EIS and risk aversion $\gamma\geq1$ (Duffie and Epstein 1992). Letting $Z_t=e^{z_t}$, we have $$
+Consider the assumption (58) with unit EIS and risk aversion $\gamma\geq1$ (Duffie and Epstein 1992). Letting $Z_t=e^{z_t}$, we have $$
 \frac{dZ_t}{Z_{t^-}} = \left(\kappa_z(\bar{z} - z_t) + \frac{1}{2}\sigma_z^2\right)dt + \sigma_zdB_t + (e^{-\zeta_z}-1)dJ_t.
 $$ For all values of $Z_t$, the static production allocations across firms will be the same as in the case without systematic risk, and aggregate output will equal $$
 Y_t = N_t^{1/(\eta-1)}Q_t\bar{a}_tZ_t\Omega_tL_{{\rm p}t}.
@@ -2288,11 +2285,11 @@ b_z = -\frac{\kappa_z}{\kappa_z+\rho-g_L} \in (-1, 0).
 $$ Collecting constants, we get an ordinary differential equation for $a_z'(t)$. This verifies the conjectured value function and completes the household's problem.
 
 To price firms, it is useful to first derive an expression for the law of motion of the state-price density $\xi$ of the representative household. Using the results of Paron (2022), we have $$
-\frac{d\xi_t}{\xi_t} = -r_{ft}dt - (\gamma+(\gamma-1)b_z)\sigma_zdB_t + (e^{(\gamma+(\gamma-1)b_z)\zeta_z}-1)(dJ_t-p_zdt).
+\frac{d\xi_t}{\xi_{t^-}} = -r_{ft}dt - (\gamma+(\gamma-1)b_z)\sigma_zdB_t + (e^{(\gamma+(\gamma-1)b_z)\zeta_z}-1)(dJ_t-p_zdt).
 $$ By the absence of arbitrage, it must be that $$
-r_{ft}dt = -\mathbb{E}_t\frac{d\xi_t}{\xi_t},
+r_{ft}dt = -\mathbb{E}_t\frac{d\xi_t}{\xi_{t^-}},
 $$ and that $$
-\mathbb{E}_t[dR_t]-r_{ft}dt = (\nu - p_z(1-e^{-\zeta_z})) dt = -\mathbb{E}_t\frac{d[\xi,Y]_t}{\xi_tY_t},
+\mathbb{E}_t[dR_t]-r_{ft}dt = (\nu - p_z(1-e^{-\zeta_z})) dt = -\mathbb{E}_t\frac{d[\xi,Y]_t}{\xi_{t^-}Y_{t^-}},
 $$ both of which are consistent with the results above.
 
 Finally, let us assess the consequences of risk and risk aversion for firms' valuations and decisions. Recall that the value of the firm equals $$
@@ -2302,8 +2299,8 @@ $$ which we can scale by $y_t$ to get $$
 $$ where the scaled dividend equals $$
 \hat{D}_{it} = \sum_{j=1}^n\pi_{ijt} - \hat{w}_{{\rm x}t}x_{it}n_{it},
 $$ and is thus independent of $y$ and $Z$. After some algebra, this expression can be rewritten $$
-\int_{\underline{\tau}}^0(\xi_{t+\tau}y_{t+\tau})\hat{D}_{i,t+\tau}d\tau + (\xi_ty_t)\hat{V}_{it} = \mathbb{E}_t\left[\int_{\underline{\tau}}^{\bar{\tau}}(\xi_{t+\tau}y_{t+\tau})\hat{D}_{i,t+\tau}d\tau\right] + \mathbb{E}_t\left[(\xi_{t+\bar{\tau}}y_{t+\bar{\tau}})\hat{V}_{i,t+\bar{\tau}}\right],
-$$ for any $\underline{\tau}<0$ and $\bar{\tau}>0$, so the expression on the left-hand side is a martingale. It is hence a local martingale, and has zero expected drift: $$
+\int_{t_0}^t(\xi_sy_s)\hat{D}_{is}ds + (\xi_ty_t)\hat{V}_{it} = \mathbb{E}_t\left[\int_{t_0}^{T}(\xi_sy_s)\hat{D}_{is}ds\right] + \mathbb{E}_t\left[(\xi_Ty_T)\hat{V}_{iT}\right],
+$$ for any $t_0<t$ and $T>t$, so the expression on the left-hand side is a martingale. It is hence a local martingale, and has zero expected drift: $$
 0 = \xi_ty_t\hat{D}_{it}dt + \mathbb{E}_t[d(\xi_ty_t\hat{V}_{it})].
 $$ Conjecturing that $\hat{V}$ is independent of $\xi$ and $y$, this expression can be rewritten $$
 0 = \hat{D}_{it}dt + \mathbb{E}_t\left[\frac{d(\xi_ty_t)}{\xi_ty_t}\right]\hat{V}_{it} + \mathbb{E}_t[d\hat{V}_{it}].
@@ -2384,21 +2381,21 @@ $$ Among the $m_{jt}$ producing firms, those with higher quality-adjusted produc
 
 The question that remains is which firms will choose to produce and which will decide not to operate. That is, what determines $m_{jt}$? A firm will choose to produce ($Y_{ijt}>0$) if and only if it will earn positive profits, or, equivalently, a markup greater than one: $$
 \frac{\eta m_{jt}}{\eta m_{jt}-1}\frac{a_iq_{ijt}}{\overline{aq}_{jt}} > 1.
-
+\tag{H.60}
 $$ Under our parameterization $\lambda>a_h/a_\ell$, the markups of producers are exactly ranked by their quality rankings. Consequently, the equilibrium number of producers $m$ is the number such that (i) the $m$th highest-quality firm earns a positive markup and (ii) the $(m+1)$th highest-quality firm would have a negative markup if it decided to produce.
 
 This intuition can be used to find all possible equilibrium market structures. First, note that, given any set of potential producers, a unique equilibrium exists with a finite number of producing firms. Formally, there exists a finite $\bar{m}\in\mathbb{R}$ such that, for any combination of high- and low-productivity blueprint holders, no product market will ever have $m_{jt}>\bar{m}$ producing firms. This maximum occurs when the lowest-quality firm is high-productivity and all higher-quality blueprint holders are low-productivity (since, given $m$, this maximizes $a_iq_{ijt}/\overline{aq}_{jt}$ for the worst firm). In this case, the necessary condition for participation is $$
 \frac{\eta m}{\eta m-1}\frac{1}{m}\left(1 + \frac{a_h}{a_\ell}\sum_{k=1}^{m-1}\lambda^{-k}\right) > 1,
 $$ or, evaluating this sum, $$
 \frac{a_h}{a_\ell}\frac{\lambda^{-1}-\lambda^{-m}}{1-\lambda^{-1}} > m - \frac{\eta+1}{\eta}.
-
-$$ The maximum number of possible producers is then the value of $\bar{m}$ that makes this an equality.[^97] Under the parameter estimates for the main model, we would have $3<\bar{m}<4$, as ) is satisfied for $m=3$ but not for $m=4$. Thus, under baseline estimates, up to 3 firms can produce a given good in equilibrium.
+\tag{H.62}
+$$ The maximum number of possible producers is then the value of $\bar{m}$ that makes this an equality.[^97] Under the parameter estimates for the main model, we would have $3<\bar{m}<4$, as (H.62) is satisfied for $m=3$ but not for $m=4$. Thus, under baseline estimates, up to 3 firms can produce a given good in equilibrium.
 
 From the fact of finite $m<\bar{m}$, we could, in principle, characterize all possible market structures and their evolution in response to successful R&D and M&A. Still, one can see how the dimensionality in this Cournot world is potentially much larger than in the Bertrand world. For every new market structure we add into the model, we must add states to the HJBs and KFEs. This is, in principle, feasible, but does not add much to the model. Moreover, it adds an additional step to estimating the model: for each set of parameters, one must re-solve for the possible set of markets, which will change as $\{\eta,\lambda,a_h/a_\ell\}$ change.
 
 ## Life-cycle productivity dynamics 
 
-Suppose that, with Poisson intensity $p_{h\ell}$, high-productivity firms become low-productivity firms indefinitely. In this case, blueprint characteristics are still summarized by $\{i_1,i_2,\hat{q}\}$, and we make the following alterations to the equilibrium conditions in Appendix 11. Of course, blueprints with high-type leaders ($i_1=h$) transition to low-type leaders ($i_1=\ell$) with intensity $p_{h\ell}$. Likewise, for any blueprint with a high-type follower ($i_2=h$), the follower may become low-productivity ($i_2=\ell$) with intensity $p_{h\ell}$. These possibilities mean that the HJB equations ) and ) become $$\begin{multline}
+Suppose that, with Poisson intensity $p_{h\ell}$, high-productivity firms become low-productivity firms indefinitely. In this case, blueprint characteristics are still summarized by $\{i_1,i_2,\hat{q}\}$, and we make the following alterations to the equilibrium conditions in Appendix C. Of course, blueprints with high-type leaders ($i_1=h$) transition to low-type leaders ($i_1=\ell$) with intensity $p_{h\ell}$. Likewise, for any blueprint with a high-type follower ($i_2=h$), the follower may become low-productivity ($i_2=\ell$) with intensity $p_{h\ell}$. These possibilities mean that the HJB equations (C.86) and (C.87) become $$\begin{multline}
 (\rho+\delta_t+(\eta-1)g_{Qt})v_{i_1i_2t}^{\rm P} = \pi_{i_1i_2t} + \mathbb{I}_{i_1=\ell}\Psi(x_{{\rm m}ht})f_{ht}(1-\varrho)(v_{hi_2t}^{\rm P}- v_{\ell i_2t}^{\rm P}) + \frac{\partial v_{i_1i_2t}^{\rm P}}{\partial t} \\
 + p_{h\ell}(\mathbb{I}_{i_2=h}(v_{i_1\ell t}^{\rm P}-v_{i_1ht}^{\rm P}) + \mathbb{I}_{i_1=h}(v_{\ell i_2t}^{\rm P}-v_{h i_2t}^{\rm P})),
 
@@ -2406,7 +2403,7 @@ Suppose that, with Poisson intensity $p_{h\ell}$, high-productivity firms become
 (\rho + \delta_t)v_{i_1t}^{\rm G} = (1-\varepsilon)(\Phi_{\rm n}(x_{{\rm n}it})\bar{v}_{{\rm n}it} +\Phi_{\rm q}(x_{{\rm q}it})\bar{v}_{{\rm q}it} + \Psi(x_{{\rm m}it})\bar{v}_{{\rm m}it}) \\
 + \mathbb{I}_{i=\ell}\Psi(x_{{\rm m}ht})f_{ht}(1-\varrho)(v_{ht}^{\rm G}- v_{\ell t}^{\rm G}) + \frac{\partial v_{i_1t}^{\rm G}}{\partial t} - p_{h\ell}\mathbb{I}_{i_1=h}(v_{ht}^{\rm G}-v_{\ell t}^{\rm G}).
 
-\end{multline}$$ The second and only other alteration we must make is to the KFEs ), ), and ), which become $$\begin{multline}
+\end{multline}$$ The second and only other alteration we must make is to the KFEs (C.145), (C.147), and (C.149), which become $$\begin{multline}
 \dot{f}_{i\varnothing\hat{q}t} + g_{Nt}f_{i\varnothing\hat{q}t} = \frac{\partial f_{i\varnothing\hat{q}t}}{\partial \hat{q}}g_{Qt} + \Phi_{{\rm n}it}(f_{it} + \nu_{it})\Gamma_{\hat{q}} \\
 + (\mathbb{I}_{i=h}-\mathbb{I}_{i=\ell})\Psi_{ht}f_{ht}f_{\ell\varnothing\hat{q}t} - (\delta_t+p_{h\ell}\mathbb{I}_{i=h})f_{i\varnothing\hat{q}t}+ p_{h\ell}\mathbb{I}_{i=\ell}f_{h\varnothing\hat{q}t},
 
@@ -2642,19 +2639,19 @@ Wilson, Daniel J. 2009. "BEGGAR THY NEIGHBOR? THE IN-STATE, OUT-OF-STATE, AND AG
 
 [^20]: When converted to annual TFP growth per researcher, my estimated decline in research productivity is smaller than most estimates in Bloom et al. (2020) and close to ability-adjusted estimates implied by Ekerdt and Wu (Forthcoming).
 
-[^21]: The series is filtered with a two-sided moving average to help with visualization and, specifically, to smooth out the M&A wave of the late 1990s. Appendix 10.1.2 reports and analyzes the unfiltered series.
+[^21]: The series is filtered with a two-sided moving average to help with visualization and, specifically, to smooth out the M&A wave of the late 1990s. Appendix B.1.2 reports and analyzes the unfiltered series.
 
 [^22]: Acquisitions of assets may include acquisitions of ideas and product lines---the focus of this paper---or purchases of resources like physical capital. These cannot be disentangled in the SDC data.
 
-[^23]: See Appendix 10.2 for a derivation.
+[^23]: See Appendix B.2 for a derivation.
 
-[^24]: I also show how the decomposition ) can be constructed from the Haltiwanger (1997) decomposition that is commonly used in macroeconomics, and how the adjustments I make help to address econometric biases that emerge in this class of decomposition when studying secular change in valuations.
+[^24]: I also show how the decomposition (2) can be constructed from the Haltiwanger (1997) decomposition that is commonly used in macroeconomics, and how the adjustments I make help to address econometric biases that emerge in this class of decomposition when studying secular change in valuations.
 
 [^25]: This is consistent with the findings of Doidge et al. (2017) and Eckbo and Lithell (2023) that the U.S. public listing gap is in part explained by the increasing M&A of public targets by public acquirers. In other words, the "missing firms" in public markets are still operating under the ownership of public acquirers.
 
 [^26]: Note that this assumption is not the same as a decentralized economy with perfect consumption insurance (complete markets), because entrepreneurial decisions would be distorted by a moral hazard problem from redistributing private gains (Jones 2022a). One could consider an economy without consumption insurance, but then the distribution of households would become a state variable. The assumption of a family, in contrast, yields essentially complete markets without distorting private incentives for firm creation.
 
-[^27]: It is common in endogenous-growth models to put the good-specific product quality $q_{ijt}$ into the production function ) instead of the demand function ). These are isomorphic assumptions.
+[^27]: It is common in endogenous-growth models to put the good-specific product quality $q_{ijt}$ into the production function (10) instead of the demand function (7). These are isomorphic assumptions.
 
 [^28]: To ensure a unique equilibrium, I assume that firms indifferent between producing and not producing (i.e., with zero profits) do not produce. This can be justified by an infinitesimal fixed operating cost.
 
@@ -2690,11 +2687,11 @@ Wilson, Daniel J. 2009. "BEGGAR THY NEIGHBOR? THE IN-STATE, OUT-OF-STATE, AND AG
 
 [^44]: That is, I use the fact that ${\rm emp.~share}(L\geq10{\rm k})=(10{\rm k}/5{\rm k})^{1-\theta}\times{\rm emp.~share}(L\geq5{\rm k})$.
 
-[^45]: See Appendix 14.3 for a derivation of this and for a discussion of the general case with $\zeta>0$.
+[^45]: See Appendix F.3 for a derivation of this and for a discussion of the general case with $\zeta>0$.
 
 [^46]: For this reason, it is largely irrelevant whether skilled labor can be perfectly substituted between M&A and R&D (as I have assumed in this model) or cannot be substituted between these tasks at all.
 
-[^47]: Appendix 14.3 explains why these labor-supply effects are negligible in response to changes in $\varphi_t$.
+[^47]: Appendix F.3 explains why these labor-supply effects are negligible in response to changes in $\varphi_t$.
 
 [^48]: This time path corresponds to the estimates $\varphi_\infty=0.519\times\varphi_0=0.023$, $\kappa_\varphi=0.39$, and $t_{\rm mid}=1990.88$. The standard errors of the estimates, SE$(\{\varphi_\infty/\varphi_0,\kappa_\varphi,t_{\rm mid}\})=\{0.0219,0.09,0.57\}$, are small, especially for the terminal value.
 
@@ -2712,13 +2709,13 @@ Wilson, Daniel J. 2009. "BEGGAR THY NEIGHBOR? THE IN-STATE, OUT-OF-STATE, AND AG
 
 [^55]: In the data, I infer the real rate from monthly realized returns on short-term bonds, measured using the federal funds rate and realized one-month-ahead inflation in the personal consumption expenditures (PCE) price index. In the spirit of Beeler and Campbell (2012), I regress the annualized realized log return on the current nominal rate and the latest available one-month and twelve-month inflation rates. I use this approach because survey expectations (e.g., the Survey of Professional Forecasters) do not go back far enough.
 
-[^56]: For example, if the valuation boom came from a decline in aggregate risk or increased savings demand from abroad (which would raise the wealth of U.S. investors relative to the rest of the world), then agents might still be better off from a welfare perspective.
+[^56]: For example, if the valuation boom came from a decline in aggregate risk or increased savings demand from abroad (which would raise the wealth of U.S. investors relative to the rest of the world), then agents might still be better off.
 
 [^57]: $k(t)$ also includes effects of growth and of current and future labor disutility on welfare.
 
 [^58]: $\kappa_z>0$ implies that disasters are followed by recoveries, as in Nakamura et al. (2013).
 
-[^59]: As Appendix 16.1 shows, keeping an EIS of one is essential for tractability with aggregate shocks. If the EIS is not one, then the blueprint distribution is no longer constant, but depends on the history of $z_t$.
+[^59]: As Appendix H.1 shows, keeping an EIS of one is essential for tractability with aggregate shocks. If the EIS is not one, then the blueprint distribution is no longer constant, but depends on the history of $z_t$.
 
 [^60]: Adding capital adjustment costs or assuming goods producers choose investment are straightforward.
 
@@ -2758,7 +2755,7 @@ Wilson, Daniel J. 2009. "BEGGAR THY NEIGHBOR? THE IN-STATE, OUT-OF-STATE, AND AG
 
 [^78]: At this point, $\{\xi_t\}$ may or may not be unique; but market completeness will imply that it is.
 
-[^79]: The formal proof of this is stated in the proof of Proposition 1 in Appendix 11.6
+[^79]: The formal proof of this is stated in the proof of Proposition 1 in Appendix C.6
 
 [^80]: Note that $l_{{\rm x}t}$ represents hours supplied to both incumbent firms and private entrepreneurial efforts, so we must subtract out entrepreneurial labor hours $x_{{\rm En}kt}$ and $x_{{\rm Eq}kt}$.
 
@@ -2784,7 +2781,7 @@ Wilson, Daniel J. 2009. "BEGGAR THY NEIGHBOR? THE IN-STATE, OUT-OF-STATE, AND AG
 
 [^91]: We cannot easily conduct a counterfactual in which $\lambda$ transitions because then we would need to keep track of the historical distributions of quality gaps and their effects on blueprint profits and valuations. This would dramatically expand the state space.
 
-[^92]: This counterfactual exercise should be interpreted with care, because it is possible that $\rho$ could permanently fall so low that it violates the transversality condition for some firms. Whether this occurs can also depend on whether $\rho$ will rise again at some point in the distant future. Crucially, the baseline estimates do not violate any firm's transversality condition.
+[^92]: This counterfactual exercise should be interpreted with care, because it is possible that $\rho$ could permanently fall so low that it violates the transversality condition for some firms, or for the representative household's consumption claim (which requires $\rho>g_L$). Whether this occurs can also depend on whether $\rho$ will rise again at some point in the distant future. Crucially, the baseline estimates in the main text do not violate any of these transversality conditions.
 
 [^93]: Here we are using the fact that, as before, the planner will allocate equal consumption to everyone. We also take as given the optimal labor allocations, which are unchanged and lead to average disutility $l_t^{1+1/\zeta}=(1-\bar{s})l_{\text{p}t}^{1+1/\zeta}+\bar{s}l_{\text{x}t}^{1+1/\zeta}$.
 
