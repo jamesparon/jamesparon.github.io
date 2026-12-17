@@ -138,6 +138,14 @@ Verify live: `curl -s -o /dev/null -w "%{http_code}\n" https://jamesparon.github
 - **Custom column types** (`\newcolumntype{Y}{...}` used in `tabular`) make
   pandoc drop the table and leave its `\ref` unnumbered ("Table presents…");
   `_normalize_tables` maps them to `c`.
+- **`\autoref`/`\cref`/`\Cref`** print only with their name ("Figure 3") when the
+  main `.aux` is uploaded; without it pandoc gives a bare "3" or a blank.
+- **Tables can vanish silently** (`\makebox` wrappers, `@{}` in `\multicolumn`
+  are handled; overlap stays high either way). Compare the count of `<table` in
+  `content/<slug>.html` with `\begin{table}` in the tex.
+- **`algorithm`/`algorithmic` boxes** become a titled nested list (`_algorithms`);
+  pandoc alone drops their titles and loop conditions.
+- **natbib `\cite`** is textual ("Hoover (1941)"), so `fix_tex` maps it to `\citet`.
 - **Path macros in `\input`** (`\newcommand{\alarpath}{../experiment/}` then
   `\input{\alarpath tables/x.tex}`) are expanded by `flatten`; the files must be
   uploaded at that relative path.

@@ -125,6 +125,8 @@ def _normalize_tables(t: str) -> str:
     t = re.sub(r"\\begin\{tabu\}(?:\s*to\s*[^\{]*?)?\{([^}]*)\}",
                lambda m: r"\begin{tabular}{" + re.sub(r"X(\[[^\]]*\])?", "l", m.group(1)) + "}", t)
     t = t.replace(r"\end{tabu}", r"\end{tabular}")
+    # pandoc drops a table whose \multicolumn column spec contains @{}
+    t = re.sub(r"(\\multicolumn\{\d+\}\{)(?:@\{\})?([lcr|]+)(?:@\{\})?\}", r"\1\2}", t)
     # Custom column types (\newcolumntype{Y}{...}) make pandoc give up on the
     # table, which also leaves its \label unnumbered; treat them as centered.
     custom = "".join(sorted(set(re.findall(r"\\newcolumntype\{([A-Za-z])\}", t))))
@@ -151,11 +153,42 @@ def _blockarray(m: re.Match) -> str:
     return r"\begin{array}{" + m.group(1) + "}" + body + r"\end{array}"
 
 
+def _algorithms(t: str) -> str:
+    """algpseudocode boxes -> "Algorithm n: title" plus a nested numbered list.
+
+    Pandoc keeps only the \\State text, losing the title and loop conditions.
+    """
+    count = 0
+
+    def box(m: re.Match) -> str:
+        nonlocal count
+        count += 1
+        title = []
+        body = re.sub(r"\\label\{[^}]*\}", "", m.group(1))
+        body = _replace_macro(body, "caption", 1, lambda a: title.append(a[0]) or "")
+        body = re.sub(r"\\(begin|end)\{algorithmic\}(\[\d*\])?", "", body)
+        opened, closed = r"\begin{enumerate}", r"\end{enumerate}"
+        for cmd, word in (("For", "for"), ("ForAll", "for all"), ("While", "while"), ("If", "if")):
+            body = _replace_macro(body, cmd, 1, lambda a, w=word: rf"\item \textbf{{{w}}} {a[0]}: {opened}")
+        body = re.sub(r"\\Repeat\b", lambda _: rf"\item \textbf{{repeat}}: {opened}", body)
+        body = _replace_macro(body, "Until", 1, lambda a: rf"{closed} \item \textbf{{until}} {a[0]}")
+        body = re.sub(r"\\End(For|While|If)\b", lambda _: closed, body)
+        body = re.sub(r"\\State\b", lambda _: r"\item ", body)
+        name = f"Algorithm {count}" + (f": {title[0]}" if title else "")
+        return f"\n\n\\textbf{{{name}}}\n\n{opened}{body.strip()}{closed}\n\n"
+    return re.sub(r"\\begin\{algorithm\}(?:\[[^\]]*\])?(.*?)\\end\{algorithm\}", box, t, flags=re.S)
+
+
 def fix_tex(t: str) -> str:
     """Neutralize constructs pandoc's LaTeX reader can't parse or mis-handles."""
     t = re.sub(r"\\cite[a-zA-Z]*<[^>]*>", r"\\cite", t)      # \cite<see>{k} -> \cite{k}
     # apacite textual citations pandoc drops -> natbib \citet (author (year))
     t = re.sub(r"\\(shortciteA|citeA|citeN)\b", r"\\citet", t)
+    # natbib's \cite is textual, "Hoover (1941)"; pandoc would print "(Hoover 1941)"
+    if re.search(r"(?m)^[^%\n]*\\usepackage(\[[^\]]*\])?\{natbib\}", t):
+        t = re.sub(r"\\cite(?=\s*[\[{])", r"\\citet", t)
+    # hand-made parentheses "(see \citealt{a,b} for reviews)" -> one \citep
+    t = re.sub(r"\(([^()\[\]\\]*?)\s*\\citealt\{([^}]*)\}\s*([^()\[\]\\]*)\)", r"\\citep[\1][\3]{\2}", t)
     # pandoc can't resolve label keys with spaces (\label{tab:duration averages})
     t = re.sub(r"\\(label|ref|eqref|autoref|cref|Cref)\{([^}]*\s[^}]*)\}",
                lambda m: "\\" + m.group(1) + "{" + re.sub(r"\s+", "_", m.group(2).strip()) + "}", t)
@@ -166,7 +199,9 @@ def fix_tex(t: str) -> str:
     t = re.sub(r"(?:\\mbox|\\text)?\{\\sc\s+([^{}]*)\}", r"\\textsc{\1}", t)
     t = re.sub(r"\\cmidrule(\([^)]*\))?\s*\{[^}]*\}", "", t)  # partial rules leak as cells
     t = re.sub(r"\\cline\{[^}]*\}", "", t)
+    t = _algorithms(t)
     t = _normalize_tables(t)
+    t = _unwrap_n(t, "makebox", 0)                           # \makebox[w][c]{T} -> T
     t = _unwrap_n(t, "resizebox", 2)                         # \resizebox{w}{h}{T} -> T
     t = _unwrap_n(t, "scalebox", 1)                          # \scalebox{s}{T} -> T
     t = _unwrap_n(t, "adjustbox", 1)
@@ -213,8 +248,9 @@ def _replace_macro(t: str, cmd: str, nargs: int, fn) -> str:
     return "".join(out)
 
 
-def aux_labels(main: Path) -> dict[str, str]:
-    """Label -> number as printed in the PDF, from the .aux files of its build.
+def aux_labels(main: Path) -> dict[str, tuple[str, str]]:
+    """Label -> (number as printed in the PDF, kind such as "figure"), from the
+    .aux files of its build.
 
     Optional: upload <main>.aux (and the .aux of each \\externaldocument, e.g.
     an online appendix) beside the main .tex. Pandoc doesn't number equations,
@@ -227,33 +263,55 @@ def aux_labels(main: Path) -> dict[str, str]:
     for prefix, name in [*docs, ("", main.stem)]:   # the paper's own labels win
         aux = main.parent / f"{name}.aux"
         if aux.exists():
-            for m in re.finditer(r"\\newlabel\{([^}]+)\}\{\{([^{}]*)\}", aux.read_text(errors="ignore")):
-                labels[prefix + m.group(1)] = m.group(2)
+            text = aux.read_text(errors="ignore")
+            # kind: cleveref's "@cref" twin if there is one, else hyperref's anchor (figure.caption.1)
+            kinds = dict(re.findall(r"\\newlabel\{([^}]+)@cref\}\{\{\[([a-z]*)\]", text))
+            for m in re.finditer(r"(?m)^\\newlabel\{([^}]+)\}\{\{([^{}]*)\}(.*)$", text):
+                key, num, rest = m.groups()
+                anchor = re.search(r"\{([a-z]+)\*?\.[^{}]*\}\{[^{}]*\}\}\s*$", rest)
+                labels[prefix + key] = (num, kinds.get(key) or (anchor.group(1) if anchor else ""))
     return labels
 
 
-def resolve_refs(t: str, labels: dict[str, str]) -> str:
-    """\\ref{x} -> 34, \\eqref{x} -> (34) for labels the .aux knows, and \\tag
-    each labeled display with its number so the reader can see which is (34)."""
+def _named_ref(cmd: str, keys: list[str], labels: dict[str, tuple[str, str]]) -> str | None:
+    """\\autoref/\\cref/\\Cref -> "Figure 3", "Sections 2.1 and 2.2" as the PDF prints them."""
+    if not keys or any(k not in labels for k in keys):
+        return None
+    kind = labels[keys[0]][1]
+    kind = "section" if kind in ("subsection", "subsubsection") else kind
+    if not kind:
+        return None
+    nums = [f"({labels[k][0]})" if kind == "equation" and cmd != "autoref" else labels[k][0] for k in keys]
+    name = kind if cmd == "cref" or (cmd == "autoref" and kind == "section") else kind.capitalize()
+    joined = nums[0] if len(nums) == 1 else ", ".join(nums[:-1]) + " and " + nums[-1]
+    return f"{name}{'s' if len(nums) > 1 else ''}~{joined}"
+
+
+def resolve_refs(t: str, labels: dict[str, tuple[str, str]]) -> str:
+    """\\ref{x} -> 34, \\eqref{x} -> (34), \\autoref/\\cref{x} -> Figure 34 for
+    labels the .aux knows, and \\tag each labeled display with its number so the reader can see which is (34)."""
     def tag(m: re.Match) -> str:
         env, body = m.group(1), m.group(2)
         if env == "equation":   # tag the whole display (its label may sit in a split)
             ks = [k for k in re.findall(r"\\label\{([^}]+)\}", body) if k in labels]
             if ks and not re.search(r"\\(tag|nonumber|notag)\b", body):
-                body = body.rstrip() + f"\\tag{{{labels[ks[0]]}}}\n"
+                body = body.rstrip() + f"\\tag{{{labels[ks[0]][0]}}}\n"
         else:                   # multi-row displays: tag each labeled row
             body = re.sub(r"\\label\{([^}]+)\}", lambda k: k.group(0) + (
-                f"\\tag{{{labels[k.group(1)]}}}" if k.group(1) in labels else ""), body)
+                f"\\tag{{{labels[k.group(1)][0]}}}" if k.group(1) in labels else ""), body)
         return f"\\begin{{{env}}}{body}\\end{{{env}}}"
     if labels:
         t = re.sub(r"\\begin\{(equation|align|eqnarray|gather)\}(.*?)\\end\{\1\}", tag, t, flags=re.S)
 
     def sub(m: re.Match) -> str:
-        num = labels.get(m.group(2))
-        if num is None:
+        cmd, key = m.group(1), m.group(2)
+        if cmd in ("autoref", "cref", "Cref"):
+            return _named_ref(cmd, [k.strip() for k in key.split(",")], labels) or m.group(0)
+        if key not in labels:
             return m.group(0)
-        return f"({num})" if m.group(1) == "eqref" else num
-    return re.sub(r"\\(ref|eqref)\*?\{([^}]+)\}", sub, t)
+        num = labels[key][0]
+        return f"({num})" if cmd == "eqref" else num
+    return re.sub(r"\\(ref|eqref|autoref|cref|Cref)\*?\{([^}]+)\}", sub, t)
 
 
 def pandoc(main: str, cwd: Path, to: str, extra: list[str]) -> str:
@@ -322,7 +380,9 @@ def clean_md(md: str) -> str:
     md = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", md)                # images
     md = re.sub(r"\{width=\"[^\"]*\"[^}]*\}", "", md)
     md = _strip_common(md)
-    md = re.sub(r"[ \t]{2,}", " ", md)
+    # collapse runs of spaces, but keep the indent of nested list items
+    md = re.sub(r"(?m)^[ \t]{2,}(?!(?:\d+\.|[a-z]\.|-)\s)(?=\S)", " ", md)
+    md = re.sub(r"(?<=\S)[ \t]{2,}", " ", md)
     md = re.sub(r"\n{3,}", "\n\n", md)
     return md.strip() + "\n"
 
