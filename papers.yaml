@@ -16,13 +16,13 @@ papers:
   authors:
   - Tim de Silva
   - James D. Paron
-  date: '2026-08-21'
-  date_display: August 21, 2026
+  date: '2026-12-17'
+  date_display: December 17, 2026
   keywords: []
   jel: []
   pdf: pdfs/Depopulation.pdf
   legacy_pdf: Depopulation.pdf
-  tex_dir: Depopulation
+  tex_dir: depopulation/Paper
   tex_main: main.tex
   status: working
 - slug: wealth-of-stagnation
