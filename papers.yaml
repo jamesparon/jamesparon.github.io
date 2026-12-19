@@ -72,8 +72,8 @@ papers:
   - Howard Kung
   - Hanno Lustig
   - James D. Paron
-  date: 2026-06
-  date_display: June 2026
+  date: 2026-12
+  date_display: December 2026
   keywords:
   - Artificial intelligence
   - productivity growth
@@ -89,7 +89,7 @@ papers:
   - O33
   pdf: pdfs/TreasuryAI.pdf
   legacy_pdf: TreasuryAI.pdf
-  tex_dir: treasury-ai
+  tex_dir: treasury-ai/paper
   tex_main: bonds_long_ai.tex
   status: working
 - slug: representativeness
