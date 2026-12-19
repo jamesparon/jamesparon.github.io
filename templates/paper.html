@@ -3,6 +3,7 @@
 {{ head_meta | safe }}
 <script>
 window.MathJax = {
+  loader: {load: ['ui/lazy']},  // typeset only the equations on screen
   tex: {
     inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']],
     tags: 'none',
@@ -26,7 +27,27 @@ window.MathJax = {
   options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre'] }
 };
 </script>
-<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<script>
+// Load MathJax on the reader's first scroll, tap, mouse move or key press, not
+// at page load. Typesetting ~2,000 equations at load makes Google's renderer
+// fail ("Something went wrong" in URL Inspection and the Rich Results Test, so
+// Request indexing fails). Google doesn't interact with pages, so it indexes
+// the page with each equation as TeX text.
+(function () {
+  var events = ['scroll', 'wheel', 'mousemove', 'pointerdown', 'touchstart', 'keydown'];
+  var loaded = false;
+  function load() {
+    if (loaded) return;
+    loaded = true;
+    events.forEach(function (e) { removeEventListener(e, load, true); });
+    var s = document.createElement('script');
+    s.src = 'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js';
+    s.async = true;
+    document.head.appendChild(s);
+  }
+  events.forEach(function (e) { addEventListener(e, load, {capture: true, passive: true}); });
+})();
+</script>
 {% endblock %}
 {% block content %}
 <article class="paper">

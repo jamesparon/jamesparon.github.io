@@ -160,6 +160,13 @@ Verify live: `curl -s -o /dev/null -w "%{http_code}\n" https://jamesparon.github
   not an error: Google serves the canonical copy. The sitemap lists only
   canonical URLs (no legacy PDFs, no `index.md`); that's the duplicate signal
   GitHub Pages allows. See `write_robots`.
+- **MathJax loads on first interaction** (scroll, tap, mouse move, key), with
+  `ui/lazy`. Typesetting ~2,000 equations at page load made Google's renderer
+  fail ("Something went wrong" in URL Inspection and the Rich Results Test), so
+  Request indexing failed for the biggest papers. Google doesn't interact, so it
+  indexes the TeX as text. Don't switch back to loading at page load. Plain lazy
+  mode alone isn't enough: off-screen math becomes empty placeholders in the
+  page Google renders. See `templates/paper.html`.
 - **Figure images are not published** (only captions); the PDF is authoritative.
 - **`sources/` is deleted after each update.** You can only regenerate a paper's
   content by re-uploading its sources. To fix a small committed-content artifact
