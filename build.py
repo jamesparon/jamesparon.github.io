@@ -499,10 +499,7 @@ def build():
     (OUT / ".nojekyll").write_text("")  # serve artifact as-is, no Jekyll processing
 
     # robots.txt / sitemap.xml / llms.txt / llms-full.txt
-    legacy = [p["legacy_pdf"] for p in papers if p.get("legacy_pdf")]
-    if cv and cv.get("legacy_pdf"):
-        legacy.append(cv["legacy_pdf"])
-    write_robots(OUT, legacy)
+    write_robots(OUT)
     sitemap_urls[0] = (f"{SITE_URL}/", max(page_days))   # home lists every paper
     write_sitemap(OUT, sitemap_urls)
     write_llms(OUT, site, papers)
@@ -510,27 +507,22 @@ def build():
     print(f"Built {len(papers)} papers -> {OUT}")
 
 
-def write_robots(out: Path, legacy_pdfs: list[str]):
-    """Keep search engines off files that duplicate a canonical URL.
+def write_robots(out: Path):
+    """Allow every crawler everywhere; list the sitemap.
 
-    GitHub Pages can't send a Link: rel=canonical header, and PDFs / markdown
-    have no <head>, so duplicates can only be steered with robots.txt (else
-    Search Console reports "Duplicate without user-selected canonical"):
-      - legacy root PDFs (/CMPS.pdf) duplicate /papers/<slug>/paper.pdf; they
-        stay served so old links work, but no crawler needs them;
-      - /papers/<slug>/index.md duplicates the HTML page; search engines skip
-        it, AI crawlers (their own groups below, or *) still read it.
+    Never Disallow duplicates (legacy root PDFs, index.md) here: Google says
+    not to use robots.txt for canonicalization, because it may still index a
+    disallowed URL without its content ("Indexed, though blocked by
+    robots.txt"). "Duplicate without user-selected canonical" for those URLs
+    is not an error: Google serves the other copy. The sitemap, which lists
+    only canonical URLs, is the duplicate signal GitHub Pages allows.
     """
-    no_legacy = [f"Disallow: /{f}$" for f in legacy_pdfs]
-    search_bots = ["Googlebot", "Bingbot", "Applebot", "DuckDuckBot"]
     ai_bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-Web",
                "anthropic-ai", "PerplexityBot", "Perplexity-User", "Google-Extended",
                "Applebot-Extended", "Bytespider", "CCBot"]
-    lines = ["User-agent: *", "Allow: /", *no_legacy, ""]
-    lines += [f"User-agent: {b}" for b in search_bots]
-    lines += ["Allow: /", *no_legacy, "Disallow: /papers/*/index.md$", ""]
+    lines = ["User-agent: *", "Allow: /", ""]
     for bot in ai_bots:
-        lines += [f"User-agent: {bot}", "Allow: /", *no_legacy, ""]
+        lines += [f"User-agent: {bot}", "Allow: /", ""]
     lines.append(f"Sitemap: {SITE_URL}/sitemap.xml")
     (out / "robots.txt").write_text("\n".join(lines) + "\n")
 

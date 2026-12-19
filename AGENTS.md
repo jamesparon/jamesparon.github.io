@@ -153,11 +153,13 @@ Verify live: `curl -s -o /dev/null -w "%{http_code}\n" https://jamesparon.github
   an online appendix's `.aux` prints "(?)" and "??". Check the final PDF for these
   (`pdftotext paper.pdf - | grep -c '??'`) and ask the user before publishing it.
   Also check the shared `.bib` is the version the PDF was built with.
-- **Duplicate URLs are steered with robots.txt**, since GitHub Pages can't send
-  canonical headers: legacy root PDFs are disallowed for all crawlers (still
-  served for old links), and `index.md` is disallowed for search engines and
-  kept out of the sitemap (AI crawlers still read it). This answers Search
-  Console's "Duplicate without user-selected canonical". See `write_robots`.
+- **Never use robots.txt to hide duplicate URLs** (legacy root PDFs, `index.md`).
+  Google may index a disallowed URL without its content ("Indexed, though
+  blocked by robots.txt"), and it warns against robots.txt for canonicalization.
+  Search Console's "Duplicate without user-selected canonical" on those URLs is
+  not an error: Google serves the canonical copy. The sitemap lists only
+  canonical URLs (no legacy PDFs, no `index.md`); that's the duplicate signal
+  GitHub Pages allows. See `write_robots`.
 - **Figure images are not published** (only captions); the PDF is authoritative.
 - **`sources/` is deleted after each update.** You can only regenerate a paper's
   content by re-uploading its sources. To fix a small committed-content artifact
